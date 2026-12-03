@@ -1,0 +1,40 @@
+{
+    "experiment": "ex017_e12_snapshot_error_fixed_trajectory",
+    "method": "SVRG_random",
+    "inner_start": "snapshot",
+    "sampling": "random_reshuffle",
+    "seed": 2,
+    "eta": 0.001105363616263384,
+    "rho": 0.4999999999991358,
+    "target_rho": 0.5,
+    "reg_lambda": 0.9155984380710358,
+    "lambda_ratio": 0.03,
+    "K": 7311,
+    "epochs": 100,
+    "batch_size": 1,
+    "evaluation_point": "snapshot z_s",
+    "L": 31.43554637377223,
+    "mu": 0.9155984380710358,
+    "N_train": 7311,
+    "N_test": 813,
+    "d": 22,
+    "f_star": 0.5518739974784975,
+    "terminated": false,
+    "torch": "2.11.0+cu128",
+    "snapshot_rule": "uniform_random",
+    "snapshot_rng_seed": [
+        2,
+        1
+    ],
+    "trajectory": "SVRG_random (snapshot)",
+    "candidates": [
+        "random",
+        "random_actual",
+        "final",
+        "average"
+    ],
+    "eval_rng_seed": 1000005,
+    "eval_random_points": 1,
+    "approx_error_definition": "E(z) = ||g_bar - grad f(z)||^2, g_bar = mean of minibatch gradients at w^k (k=0..K-1)",
+    "decomposition": "E = noise_term + snapshot_term + cross_term, m = mean_k grad f(w^k)"
+}

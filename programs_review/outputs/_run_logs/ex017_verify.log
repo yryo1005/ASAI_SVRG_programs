@@ -1,0 +1,1013 @@
+# ex017 本実行の前の確認の実行ログ（2026-12-02）
+===== ex017_m.log
+L = 31.435546, lambda = 0.915598
+タスク数: 2，並列プロセス数: 1
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/mushroom/SVRG_random/inner_snapshot_random_reshuffle_rho298.4_eta1.049767e-02_lambda9.155984e-01_K7311_epochs3/0
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/mushroom/SVRG_random/inner_snapshot_uniform_with_replacement_rho298.4_eta1.049767e-02_lambda9.155984e-01_K7311_epochs3/0
+全ての学習が終了しました．
+	Command being timed: "/home/user/workspace/ASAI_SVRG_programs/.venv_pytorch/bin/python ex017_e12_snapshot_error_fixed_trajectory/mushroom/train.py --rhos 298.4 --samplings random_reshuffle uniform_with_replacement --seeds 0 --epochs 3 --workers 1 --output-root ../outputs/_verify/ex017/mushroom"
+	User time (seconds): 66.00
+	System time (seconds): 0.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 896752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 105
+	Minor (reclaiming a frame) page faults: 228683
+	Voluntary context switches: 641
+	Involuntary context switches: 3621
+	Swaps: 0
+	File system inputs: 21709
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+===== ex017_m2.log
+L = 31.435546, lambda = 0.915598
+タスク数: 2，並列プロセス数: 2
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/mushroom/SVRG_random/inner_snapshot_random_reshuffle_rho298.4_eta1.049767e-02_lambda9.155984e-01_K7311_epochs3/0
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/mushroom/SVRG_random/inner_snapshot_uniform_with_replacement_rho298.4_eta1.049767e-02_lambda9.155984e-01_K7311_epochs3/0
+全ての学習が終了しました．
+===== ex017_c.log
+タスク数: 1，並列プロセス数: 1，ω の記録: True
+SVRG snapshot bs=128 seed=0 ep1:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   1%|          | 2/391 [00:00<00:25, 15.25it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   1%|▏         | 5/391 [00:00<00:20, 19.19it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   2%|▏         | 9/391 [00:00<00:15, 24.50it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   3%|▎         | 13/391 [00:00<00:13, 27.15it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   4%|▍         | 16/391 [00:00<00:13, 26.79it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   5%|▌         | 20/391 [00:00<00:12, 28.56it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   6%|▌         | 24/391 [00:00<00:13, 28.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   7%|▋         | 27/391 [00:01<00:12, 28.52it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   8%|▊         | 31/391 [00:01<00:11, 30.07it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   9%|▉         | 35/391 [00:01<00:11, 32.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  10%|▉         | 39/391 [00:01<00:10, 33.54it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  11%|█         | 43/391 [00:01<00:10, 34.80it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  12%|█▏        | 47/391 [00:01<00:09, 35.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  13%|█▎        | 51/391 [00:01<00:09, 36.29it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  14%|█▍        | 55/391 [00:01<00:09, 35.55it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  15%|█▌        | 59/391 [00:01<00:09, 35.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  16%|█▌        | 63/391 [00:02<00:09, 35.59it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  17%|█▋        | 67/391 [00:02<00:08, 36.09it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  18%|█▊        | 71/391 [00:02<00:08, 36.28it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  19%|█▉        | 75/391 [00:02<00:08, 36.56it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  20%|██        | 79/391 [00:02<00:08, 36.26it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  21%|██        | 83/391 [00:02<00:08, 36.25it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  22%|██▏       | 87/391 [00:02<00:08, 36.63it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  23%|██▎       | 91/391 [00:02<00:08, 36.94it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  24%|██▍       | 95/391 [00:02<00:08, 36.74it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  25%|██▌       | 99/391 [00:02<00:07, 36.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  26%|██▋       | 103/391 [00:03<00:07, 37.38it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  27%|██▋       | 107/391 [00:03<00:07, 37.35it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  28%|██▊       | 111/391 [00:03<00:07, 36.53it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  29%|██▉       | 115/391 [00:03<00:07, 36.85it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  30%|███       | 119/391 [00:03<00:07, 36.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  31%|███▏      | 123/391 [00:03<00:07, 36.14it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  32%|███▏      | 127/391 [00:03<00:07, 36.54it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  34%|███▎      | 131/391 [00:03<00:07, 36.78it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  35%|███▍      | 135/391 [00:03<00:06, 36.76it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  36%|███▌      | 139/391 [00:04<00:06, 36.66it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  37%|███▋      | 143/391 [00:04<00:06, 36.46it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  38%|███▊      | 147/391 [00:04<00:06, 36.40it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  39%|███▊      | 151/391 [00:04<00:06, 36.47it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  40%|███▉      | 155/391 [00:04<00:06, 36.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  41%|████      | 159/391 [00:04<00:06, 35.68it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  42%|████▏     | 163/391 [00:04<00:06, 36.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  43%|████▎     | 167/391 [00:04<00:06, 36.50it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  44%|████▎     | 171/391 [00:04<00:06, 36.65it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  45%|████▍     | 175/391 [00:05<00:05, 36.53it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  46%|████▌     | 179/391 [00:05<00:05, 36.36it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  47%|████▋     | 183/391 [00:05<00:05, 36.09it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  48%|████▊     | 187/391 [00:05<00:05, 35.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  49%|████▉     | 191/391 [00:05<00:05, 35.65it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  50%|████▉     | 195/391 [00:05<00:05, 36.02it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  51%|█████     | 199/391 [00:05<00:05, 36.29it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  52%|█████▏    | 203/391 [00:05<00:05, 36.23it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  53%|█████▎    | 207/391 [00:05<00:05, 35.22it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  54%|█████▍    | 211/391 [00:06<00:05, 35.86it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  55%|█████▍    | 215/391 [00:06<00:04, 36.06it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  56%|█████▌    | 219/391 [00:06<00:04, 34.97it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  57%|█████▋    | 223/391 [00:06<00:04, 35.52it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  58%|█████▊    | 227/391 [00:06<00:04, 35.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  59%|█████▉    | 231/391 [00:06<00:04, 35.65it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  60%|██████    | 235/391 [00:06<00:04, 35.76it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  61%|██████    | 239/391 [00:06<00:04, 35.79it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  62%|██████▏   | 243/391 [00:06<00:04, 35.63it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  63%|██████▎   | 247/391 [00:07<00:04, 35.92it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  64%|██████▍   | 251/391 [00:07<00:03, 35.59it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  65%|██████▌   | 255/391 [00:07<00:03, 35.97it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  66%|██████▌   | 259/391 [00:07<00:03, 35.95it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  67%|██████▋   | 263/391 [00:07<00:03, 36.04it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  68%|██████▊   | 267/391 [00:07<00:03, 35.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  69%|██████▉   | 271/391 [00:07<00:03, 35.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  70%|███████   | 275/391 [00:07<00:03, 36.36it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  71%|███████▏  | 279/391 [00:07<00:03, 36.35it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  72%|███████▏  | 283/391 [00:08<00:02, 36.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  73%|███████▎  | 287/391 [00:08<00:02, 36.56it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  74%|███████▍  | 291/391 [00:08<00:02, 36.46it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  75%|███████▌  | 295/391 [00:08<00:02, 35.95it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  76%|███████▋  | 299/391 [00:08<00:02, 35.02it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  77%|███████▋  | 303/391 [00:08<00:02, 33.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  79%|███████▊  | 307/391 [00:08<00:02, 32.96it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  80%|███████▉  | 311/391 [00:08<00:02, 32.96it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  81%|████████  | 315/391 [00:09<00:02, 31.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  82%|████████▏ | 319/391 [00:09<00:02, 32.38it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  83%|████████▎ | 323/391 [00:09<00:02, 32.37it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  84%|████████▎ | 327/391 [00:09<00:01, 32.75it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  85%|████████▍ | 331/391 [00:09<00:01, 32.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  86%|████████▌ | 335/391 [00:09<00:01, 33.06it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  87%|████████▋ | 339/391 [00:09<00:01, 32.24it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  88%|████████▊ | 343/391 [00:09<00:01, 32.30it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  89%|████████▊ | 347/391 [00:10<00:01, 32.21it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  90%|████████▉ | 351/391 [00:10<00:01, 31.66it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  91%|█████████ | 355/391 [00:10<00:01, 31.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  92%|█████████▏| 359/391 [00:10<00:01, 31.93it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  93%|█████████▎| 363/391 [00:10<00:00, 31.49it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  94%|█████████▍| 367/391 [00:10<00:00, 31.24it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  95%|█████████▍| 371/391 [00:10<00:00, 31.74it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  96%|█████████▌| 375/391 [00:10<00:00, 31.90it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  97%|█████████▋| 379/391 [00:11<00:00, 31.25it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  98%|█████████▊| 383/391 [00:11<00:00, 31.53it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  99%|█████████▉| 387/391 [00:11<00:00, 32.04it/s][A
+SVRG snapshot bs=128 seed=0 ep1: 100%|██████████| 391/391 [00:11<00:00, 32.37it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep2:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   1%|          | 4/391 [00:00<00:10, 35.41it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   2%|▏         | 8/391 [00:00<00:10, 36.15it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   3%|▎         | 12/391 [00:00<00:10, 36.06it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   4%|▍         | 16/391 [00:00<00:10, 36.78it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   5%|▌         | 20/391 [00:00<00:10, 36.18it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   6%|▌         | 24/391 [00:00<00:10, 35.65it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   7%|▋         | 28/391 [00:00<00:10, 35.90it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   8%|▊         | 32/391 [00:00<00:09, 36.52it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   9%|▉         | 36/391 [00:00<00:09, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  10%|█         | 40/391 [00:01<00:09, 36.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  11%|█▏        | 44/391 [00:01<00:09, 36.69it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  12%|█▏        | 48/391 [00:01<00:09, 36.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  13%|█▎        | 52/391 [00:01<00:09, 36.58it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  14%|█▍        | 56/391 [00:01<00:09, 36.91it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  15%|█▌        | 60/391 [00:01<00:08, 36.86it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  16%|█▋        | 64/391 [00:01<00:08, 36.68it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  17%|█▋        | 68/391 [00:01<00:09, 35.74it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  18%|█▊        | 72/391 [00:01<00:08, 35.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  19%|█▉        | 76/391 [00:02<00:08, 35.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  20%|██        | 80/391 [00:02<00:08, 35.93it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  21%|██▏       | 84/391 [00:02<00:08, 36.03it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  23%|██▎       | 88/391 [00:02<00:08, 36.10it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  24%|██▎       | 92/391 [00:02<00:08, 36.42it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  25%|██▍       | 96/391 [00:02<00:08, 36.72it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  26%|██▌       | 100/391 [00:02<00:07, 36.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  27%|██▋       | 104/391 [00:02<00:07, 37.03it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  28%|██▊       | 108/391 [00:02<00:07, 37.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  29%|██▊       | 112/391 [00:03<00:07, 37.28it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  30%|██▉       | 116/391 [00:03<00:07, 37.32it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  31%|███       | 120/391 [00:03<00:07, 37.23it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  32%|███▏      | 124/391 [00:03<00:07, 36.60it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  33%|███▎      | 128/391 [00:03<00:07, 35.89it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  34%|███▍      | 132/391 [00:03<00:07, 36.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  35%|███▍      | 136/391 [00:03<00:06, 36.60it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  36%|███▌      | 140/391 [00:03<00:06, 36.38it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  37%|███▋      | 144/391 [00:03<00:06, 36.66it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  38%|███▊      | 148/391 [00:04<00:06, 36.88it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  39%|███▉      | 152/391 [00:04<00:06, 36.73it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  40%|███▉      | 156/391 [00:04<00:06, 36.67it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  41%|████      | 160/391 [00:04<00:06, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  42%|████▏     | 164/391 [00:04<00:06, 35.76it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  43%|████▎     | 168/391 [00:04<00:06, 35.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  44%|████▍     | 172/391 [00:04<00:06, 35.82it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  45%|████▌     | 176/391 [00:04<00:05, 35.97it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  46%|████▌     | 180/391 [00:04<00:05, 36.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  47%|████▋     | 184/391 [00:05<00:05, 35.63it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  48%|████▊     | 188/391 [00:05<00:05, 35.96it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  49%|████▉     | 192/391 [00:05<00:05, 35.88it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  50%|█████     | 196/391 [00:05<00:05, 36.15it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  51%|█████     | 200/391 [00:05<00:05, 36.06it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  52%|█████▏    | 204/391 [00:05<00:05, 35.96it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  53%|█████▎    | 208/391 [00:05<00:05, 36.22it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  54%|█████▍    | 212/391 [00:05<00:04, 36.44it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  55%|█████▌    | 216/391 [00:05<00:04, 36.48it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  56%|█████▋    | 220/391 [00:06<00:04, 36.36it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  57%|█████▋    | 224/391 [00:06<00:04, 36.32it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  58%|█████▊    | 228/391 [00:06<00:04, 36.56it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  59%|█████▉    | 232/391 [00:06<00:04, 36.43it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  60%|██████    | 236/391 [00:06<00:04, 35.70it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  61%|██████▏   | 240/391 [00:06<00:04, 35.29it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  62%|██████▏   | 244/391 [00:06<00:04, 35.69it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  63%|██████▎   | 248/391 [00:06<00:03, 36.02it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  64%|██████▍   | 252/391 [00:06<00:03, 35.64it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  65%|██████▌   | 256/391 [00:07<00:03, 36.02it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  66%|██████▋   | 260/391 [00:07<00:03, 36.09it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  68%|██████▊   | 264/391 [00:07<00:03, 36.40it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  69%|██████▊   | 268/391 [00:07<00:03, 36.41it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  70%|██████▉   | 272/391 [00:07<00:03, 36.43it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  71%|███████   | 276/391 [00:07<00:03, 36.34it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  72%|███████▏  | 280/391 [00:07<00:03, 36.18it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  73%|███████▎  | 284/391 [00:07<00:02, 36.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  74%|███████▎  | 288/391 [00:07<00:02, 36.25it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  75%|███████▍  | 292/391 [00:08<00:02, 36.26it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  76%|███████▌  | 296/391 [00:08<00:02, 36.62it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  77%|███████▋  | 300/391 [00:08<00:02, 35.88it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  78%|███████▊  | 304/391 [00:08<00:02, 36.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  79%|███████▉  | 308/391 [00:08<00:02, 36.09it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  80%|███████▉  | 312/391 [00:08<00:02, 36.05it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  81%|████████  | 316/391 [00:08<00:02, 35.99it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  82%|████████▏ | 320/391 [00:08<00:01, 35.99it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  83%|████████▎ | 324/391 [00:08<00:01, 36.10it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  84%|████████▍ | 328/391 [00:09<00:01, 36.14it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  85%|████████▍ | 332/391 [00:09<00:01, 36.22it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  86%|████████▌ | 336/391 [00:09<00:01, 35.58it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  87%|████████▋ | 340/391 [00:09<00:01, 35.60it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  88%|████████▊ | 344/391 [00:09<00:01, 36.08it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  89%|████████▉ | 348/391 [00:09<00:01, 36.50it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  90%|█████████ | 352/391 [00:09<00:01, 36.51it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  91%|█████████ | 356/391 [00:09<00:00, 36.72it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  92%|█████████▏| 360/391 [00:09<00:00, 36.69it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  93%|█████████▎| 364/391 [00:10<00:00, 36.77it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  94%|█████████▍| 368/391 [00:10<00:00, 36.49it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  95%|█████████▌| 372/391 [00:10<00:00, 36.57it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  96%|█████████▌| 376/391 [00:10<00:00, 36.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  97%|█████████▋| 380/391 [00:10<00:00, 36.31it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  98%|█████████▊| 384/391 [00:10<00:00, 36.40it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  99%|█████████▉| 388/391 [00:10<00:00, 36.11it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep3:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   1%|          | 3/391 [00:00<00:16, 22.96it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   2%|▏         | 6/391 [00:00<00:16, 23.70it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   2%|▏         | 9/391 [00:00<00:16, 23.80it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   3%|▎         | 12/391 [00:00<00:15, 24.79it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   4%|▍         | 15/391 [00:00<00:15, 24.07it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   5%|▍         | 18/391 [00:00<00:15, 24.68it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   5%|▌         | 21/391 [00:00<00:15, 24.61it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   6%|▌         | 24/391 [00:00<00:14, 25.18it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   7%|▋         | 27/391 [00:01<00:14, 25.36it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   8%|▊         | 30/391 [00:01<00:14, 24.46it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   8%|▊         | 33/391 [00:01<00:14, 24.42it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   9%|▉         | 36/391 [00:01<00:14, 24.14it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  10%|▉         | 39/391 [00:01<00:15, 23.39it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  11%|█         | 42/391 [00:01<00:14, 24.58it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  12%|█▏        | 45/391 [00:01<00:13, 25.01it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  12%|█▏        | 48/391 [00:01<00:13, 25.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  13%|█▎        | 51/391 [00:02<00:13, 24.72it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  14%|█▍        | 54/391 [00:02<00:13, 25.55it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  15%|█▍        | 57/391 [00:02<00:13, 24.50it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  15%|█▌        | 60/391 [00:02<00:13, 24.67it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  16%|█▌        | 63/391 [00:02<00:12, 25.36it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  17%|█▋        | 66/391 [00:02<00:12, 25.08it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  18%|█▊        | 69/391 [00:02<00:13, 24.69it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  18%|█▊        | 72/391 [00:02<00:13, 23.92it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  19%|█▉        | 75/391 [00:03<00:12, 24.92it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  20%|█▉        | 78/391 [00:03<00:12, 24.46it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  21%|██        | 81/391 [00:03<00:12, 24.84it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  21%|██▏       | 84/391 [00:03<00:12, 24.76it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  22%|██▏       | 87/391 [00:03<00:11, 25.66it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  23%|██▎       | 90/391 [00:03<00:11, 25.67it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  24%|██▍       | 93/391 [00:03<00:11, 25.57it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  25%|██▍       | 96/391 [00:03<00:11, 25.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  25%|██▌       | 99/391 [00:04<00:12, 24.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  26%|██▌       | 102/391 [00:04<00:11, 25.75it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  27%|██▋       | 106/391 [00:04<00:10, 28.05it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  28%|██▊       | 110/391 [00:04<00:09, 29.38it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  29%|██▉       | 114/391 [00:04<00:09, 30.36it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  30%|███       | 118/391 [00:04<00:08, 30.79it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  31%|███       | 122/391 [00:04<00:08, 31.44it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  32%|███▏      | 126/391 [00:04<00:08, 31.90it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  33%|███▎      | 130/391 [00:04<00:08, 32.52it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  34%|███▍      | 134/391 [00:05<00:07, 32.96it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  35%|███▌      | 138/391 [00:05<00:07, 33.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  36%|███▋      | 142/391 [00:05<00:07, 32.62it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  37%|███▋      | 146/391 [00:05<00:07, 32.60it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  38%|███▊      | 150/391 [00:05<00:07, 31.66it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  39%|███▉      | 154/391 [00:05<00:08, 28.80it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  40%|████      | 158/391 [00:05<00:08, 28.91it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  41%|████      | 161/391 [00:06<00:08, 27.60it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  42%|████▏     | 164/391 [00:06<00:08, 26.45it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  43%|████▎     | 167/391 [00:06<00:08, 25.83it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  43%|████▎     | 170/391 [00:06<00:08, 25.27it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  44%|████▍     | 173/391 [00:06<00:08, 25.04it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  45%|████▌     | 176/391 [00:06<00:08, 24.65it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  46%|████▌     | 179/391 [00:06<00:08, 25.09it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  47%|████▋     | 182/391 [00:06<00:08, 25.41it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  47%|████▋     | 185/391 [00:06<00:08, 24.58it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  48%|████▊     | 188/391 [00:07<00:07, 25.56it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  49%|████▉     | 191/391 [00:07<00:08, 24.66it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  50%|████▉     | 195/391 [00:07<00:07, 26.20it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  51%|█████     | 198/391 [00:07<00:07, 25.57it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  51%|█████▏    | 201/391 [00:07<00:07, 25.95it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  52%|█████▏    | 204/391 [00:07<00:07, 25.73it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  53%|█████▎    | 207/391 [00:07<00:07, 26.20it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  54%|█████▎    | 210/391 [00:07<00:07, 25.54it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  54%|█████▍    | 213/391 [00:08<00:07, 25.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  55%|█████▌    | 216/391 [00:08<00:06, 26.48it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  56%|█████▌    | 219/391 [00:08<00:06, 26.60it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  57%|█████▋    | 222/391 [00:08<00:06, 25.86it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  58%|█████▊    | 225/391 [00:08<00:06, 25.66it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  58%|█████▊    | 228/391 [00:08<00:06, 26.36it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  59%|█████▉    | 231/391 [00:08<00:06, 26.17it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  60%|█████▉    | 234/391 [00:08<00:05, 26.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  61%|██████    | 237/391 [00:09<00:06, 25.19it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  61%|██████▏   | 240/391 [00:09<00:05, 25.40it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  62%|██████▏   | 243/391 [00:09<00:06, 24.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  63%|██████▎   | 246/391 [00:09<00:05, 24.21it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  64%|██████▎   | 249/391 [00:09<00:05, 24.78it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  64%|██████▍   | 252/391 [00:09<00:05, 25.26it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  65%|██████▌   | 255/391 [00:09<00:05, 25.76it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  66%|██████▌   | 258/391 [00:09<00:05, 26.21it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  67%|██████▋   | 261/391 [00:09<00:05, 24.94it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  68%|██████▊   | 264/391 [00:10<00:05, 24.69it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  69%|██████▊   | 268/391 [00:10<00:04, 27.12it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  69%|██████▉   | 271/391 [00:10<00:04, 26.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  70%|███████   | 274/391 [00:10<00:04, 25.39it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  71%|███████   | 277/391 [00:10<00:04, 25.74it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  72%|███████▏  | 280/391 [00:10<00:04, 24.65it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  72%|███████▏  | 283/391 [00:10<00:04, 24.11it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  73%|███████▎  | 286/391 [00:10<00:04, 24.68it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  74%|███████▍  | 289/391 [00:11<00:04, 24.88it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  75%|███████▍  | 292/391 [00:11<00:03, 25.54it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  75%|███████▌  | 295/391 [00:11<00:03, 25.81it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  76%|███████▌  | 298/391 [00:11<00:03, 25.10it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  77%|███████▋  | 301/391 [00:11<00:03, 24.87it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  78%|███████▊  | 304/391 [00:11<00:03, 24.76it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  79%|███████▊  | 307/391 [00:11<00:03, 24.04it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  79%|███████▉  | 310/391 [00:11<00:03, 23.70it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  80%|████████  | 313/391 [00:12<00:03, 23.72it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  81%|████████  | 316/391 [00:12<00:03, 23.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  82%|████████▏ | 319/391 [00:12<00:03, 23.93it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  83%|████████▎ | 323/391 [00:12<00:02, 26.09it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  83%|████████▎ | 326/391 [00:12<00:02, 25.20it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  84%|████████▍ | 329/391 [00:12<00:02, 25.53it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  85%|████████▍ | 332/391 [00:12<00:02, 25.29it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  86%|████████▌ | 335/391 [00:12<00:02, 25.92it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  86%|████████▋ | 338/391 [00:13<00:02, 25.64it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  87%|████████▋ | 341/391 [00:13<00:01, 26.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  88%|████████▊ | 344/391 [00:13<00:01, 25.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  89%|████████▊ | 347/391 [00:13<00:01, 25.18it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  90%|████████▉ | 350/391 [00:13<00:01, 24.98it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  90%|█████████ | 353/391 [00:13<00:01, 25.35it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  91%|█████████ | 356/391 [00:13<00:01, 25.07it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  92%|█████████▏| 359/391 [00:13<00:01, 25.18it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  93%|█████████▎| 362/391 [00:13<00:01, 24.99it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  93%|█████████▎| 365/391 [00:14<00:00, 26.16it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  94%|█████████▍| 369/391 [00:14<00:00, 27.99it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  95%|█████████▌| 373/391 [00:14<00:00, 29.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  96%|█████████▌| 376/391 [00:14<00:00, 28.81it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  97%|█████████▋| 380/391 [00:14<00:00, 29.56it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  98%|█████████▊| 384/391 [00:14<00:00, 30.29it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  99%|█████████▉| 388/391 [00:14<00:00, 30.96it/s][A
+                                                                                  [A
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/cifar10/SVRG/inner_snapshot_lr0.001_bs128_lambda0.0005_epochs3/0
+全ての学習が終了しました．
+	Command being timed: "/home/user/workspace/ASAI_SVRG_programs/.venv_pytorch/bin/python ex017_e12_snapshot_error_fixed_trajectory/cifar10/train.py --seeds 0 --epochs 3 --workers 1 --output-root ../outputs/_verify/ex017/cifar10"
+	User time (seconds): 153.47
+	System time (seconds): 29.38
+	Percent of CPU this job got: 107%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:49.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1525888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 313
+	Minor (reclaiming a frame) page faults: 576360
+	Voluntary context switches: 28029
+	Involuntary context switches: 1422
+	Swaps: 0
+	File system inputs: 2409306
+	File system outputs: 224736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+===== ex017_c2.log
+タスク数: 1，並列プロセス数: 1，ω の記録: True
+SVRG snapshot bs=128 seed=0 ep1:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   1%|          | 3/391 [00:00<00:13, 29.76it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   2%|▏         | 7/391 [00:00<00:11, 32.64it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   3%|▎         | 11/391 [00:00<00:11, 32.00it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   4%|▍         | 15/391 [00:00<00:11, 31.97it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   5%|▍         | 19/391 [00:00<00:11, 32.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   6%|▌         | 23/391 [00:00<00:11, 31.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   7%|▋         | 27/391 [00:00<00:11, 31.27it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   8%|▊         | 31/391 [00:00<00:12, 29.96it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   9%|▉         | 35/391 [00:01<00:12, 27.72it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  10%|▉         | 38/391 [00:01<00:12, 27.88it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  10%|█         | 41/391 [00:01<00:12, 27.66it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  11%|█▏        | 44/391 [00:01<00:12, 27.43it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  12%|█▏        | 47/391 [00:01<00:13, 26.07it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  13%|█▎        | 50/391 [00:01<00:12, 26.43it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  14%|█▎        | 53/391 [00:01<00:12, 27.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  14%|█▍        | 56/391 [00:01<00:12, 26.60it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  15%|█▌        | 59/391 [00:02<00:13, 25.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  16%|█▌        | 62/391 [00:02<00:13, 24.86it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  17%|█▋        | 65/391 [00:02<00:12, 25.64it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  17%|█▋        | 68/391 [00:02<00:12, 25.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  18%|█▊        | 71/391 [00:02<00:12, 24.99it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  19%|█▉        | 74/391 [00:02<00:12, 24.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  20%|█▉        | 77/391 [00:02<00:12, 25.84it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  20%|██        | 80/391 [00:02<00:12, 25.69it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  21%|██        | 83/391 [00:03<00:11, 26.23it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  22%|██▏       | 86/391 [00:03<00:12, 24.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  23%|██▎       | 89/391 [00:03<00:11, 25.89it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  24%|██▎       | 92/391 [00:03<00:11, 26.04it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  24%|██▍       | 95/391 [00:03<00:11, 26.75it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  25%|██▌       | 98/391 [00:03<00:11, 25.80it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  32%|███▏      | 127/391 [00:03<00:02, 88.51it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  35%|███▍      | 136/391 [00:04<00:04, 59.91it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  37%|███▋      | 143/391 [00:04<00:04, 51.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  38%|███▊      | 149/391 [00:04<00:05, 47.61it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  40%|███▉      | 155/391 [00:04<00:05, 44.52it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  41%|████      | 160/391 [00:04<00:05, 42.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  42%|████▏     | 165/391 [00:04<00:05, 40.46it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  43%|████▎     | 170/391 [00:04<00:05, 38.92it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  45%|████▍     | 174/391 [00:05<00:05, 38.70it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  46%|████▌     | 178/391 [00:05<00:05, 38.08it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  47%|████▋     | 182/391 [00:05<00:05, 37.54it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  48%|████▊     | 186/391 [00:05<00:05, 36.91it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  49%|████▊     | 190/391 [00:05<00:05, 36.69it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  50%|████▉     | 194/391 [00:05<00:05, 37.07it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  51%|█████     | 198/391 [00:05<00:05, 36.62it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  52%|█████▏    | 202/391 [00:05<00:05, 36.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  53%|█████▎    | 206/391 [00:05<00:05, 36.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  54%|█████▎    | 210/391 [00:06<00:05, 36.00it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  55%|█████▍    | 214/391 [00:06<00:04, 35.68it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  56%|█████▌    | 218/391 [00:06<00:04, 35.31it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  57%|█████▋    | 222/391 [00:06<00:04, 35.21it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  58%|█████▊    | 226/391 [00:06<00:04, 35.10it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  59%|█████▉    | 230/391 [00:06<00:04, 35.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  60%|█████▉    | 234/391 [00:06<00:04, 35.94it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  61%|██████    | 238/391 [00:06<00:04, 36.08it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  62%|██████▏   | 242/391 [00:06<00:04, 36.01it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  63%|██████▎   | 246/391 [00:07<00:04, 36.22it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  64%|██████▍   | 250/391 [00:07<00:03, 36.50it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  65%|██████▍   | 254/391 [00:07<00:03, 36.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  66%|██████▌   | 258/391 [00:07<00:03, 36.78it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  67%|██████▋   | 262/391 [00:07<00:03, 36.51it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  68%|██████▊   | 266/391 [00:07<00:03, 35.82it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  69%|██████▉   | 270/391 [00:07<00:03, 36.15it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  70%|███████   | 274/391 [00:07<00:03, 36.35it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  71%|███████   | 278/391 [00:07<00:03, 36.29it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  72%|███████▏  | 282/391 [00:08<00:02, 36.56it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  73%|███████▎  | 286/391 [00:08<00:02, 36.25it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  74%|███████▍  | 290/391 [00:08<00:02, 36.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  75%|███████▌  | 294/391 [00:08<00:02, 36.35it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  76%|███████▌  | 298/391 [00:08<00:02, 36.73it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  77%|███████▋  | 302/391 [00:08<00:02, 37.03it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  78%|███████▊  | 306/391 [00:08<00:02, 36.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  79%|███████▉  | 310/391 [00:08<00:02, 36.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  80%|████████  | 314/391 [00:08<00:02, 36.45it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  81%|████████▏ | 318/391 [00:09<00:02, 36.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  82%|████████▏ | 322/391 [00:09<00:01, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  83%|████████▎ | 326/391 [00:09<00:01, 36.57it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  84%|████████▍ | 330/391 [00:09<00:01, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  85%|████████▌ | 334/391 [00:09<00:01, 36.53it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  86%|████████▋ | 338/391 [00:09<00:01, 35.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  87%|████████▋ | 342/391 [00:09<00:01, 36.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  88%|████████▊ | 346/391 [00:09<00:01, 36.19it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  90%|████████▉ | 350/391 [00:09<00:01, 36.57it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  91%|█████████ | 354/391 [00:10<00:01, 36.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  92%|█████████▏| 358/391 [00:10<00:00, 36.75it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  93%|█████████▎| 362/391 [00:10<00:00, 36.84it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  94%|█████████▎| 366/391 [00:10<00:00, 36.26it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  95%|█████████▍| 370/391 [00:10<00:00, 36.24it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  96%|█████████▌| 374/391 [00:10<00:00, 35.91it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  97%|█████████▋| 378/391 [00:10<00:00, 35.70it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  98%|█████████▊| 382/391 [00:10<00:00, 35.84it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  99%|█████████▊| 386/391 [00:10<00:00, 36.15it/s][A
+SVRG snapshot bs=128 seed=0 ep1: 100%|█████████▉| 390/391 [00:11<00:00, 36.56it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep2:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   1%|          | 4/391 [00:00<00:11, 34.63it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   2%|▏         | 8/391 [00:00<00:10, 36.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   3%|▎         | 12/391 [00:00<00:10, 35.95it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   4%|▍         | 16/391 [00:00<00:10, 36.57it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   5%|▌         | 20/391 [00:00<00:10, 35.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   6%|▌         | 24/391 [00:00<00:10, 36.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   7%|▋         | 28/391 [00:00<00:10, 35.97it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   8%|▊         | 32/391 [00:00<00:09, 36.15it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   9%|▉         | 36/391 [00:00<00:09, 36.34it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  10%|█         | 40/391 [00:01<00:09, 36.79it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  11%|█▏        | 44/391 [00:01<00:09, 36.73it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  12%|█▏        | 48/391 [00:01<00:09, 36.46it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  13%|█▎        | 52/391 [00:01<00:09, 35.98it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  14%|█▍        | 56/391 [00:01<00:09, 35.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  15%|█▌        | 60/391 [00:01<00:09, 35.84it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  16%|█▋        | 64/391 [00:01<00:09, 35.76it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  17%|█▋        | 68/391 [00:01<00:09, 35.61it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  18%|█▊        | 72/391 [00:01<00:08, 35.71it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  19%|█▉        | 76/391 [00:02<00:08, 36.11it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  20%|██        | 80/391 [00:02<00:08, 36.31it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  21%|██▏       | 84/391 [00:02<00:08, 36.38it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  23%|██▎       | 88/391 [00:02<00:08, 36.72it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  24%|██▎       | 92/391 [00:02<00:08, 36.32it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  25%|██▍       | 96/391 [00:02<00:08, 36.79it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  26%|██▌       | 100/391 [00:02<00:07, 37.02it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  27%|██▋       | 104/391 [00:02<00:07, 37.15it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  28%|██▊       | 108/391 [00:02<00:07, 37.14it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  29%|██▊       | 112/391 [00:03<00:07, 37.17it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  30%|██▉       | 116/391 [00:03<00:07, 37.13it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  31%|███       | 120/391 [00:03<00:07, 36.76it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  32%|███▏      | 124/391 [00:03<00:07, 36.89it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  33%|███▎      | 128/391 [00:03<00:07, 37.08it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  34%|███▍      | 132/391 [00:03<00:06, 37.08it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  35%|███▍      | 136/391 [00:03<00:06, 37.30it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  36%|███▌      | 140/391 [00:03<00:06, 36.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  37%|███▋      | 144/391 [00:03<00:06, 37.09it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  38%|███▊      | 148/391 [00:04<00:06, 35.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  39%|███▉      | 152/391 [00:04<00:06, 34.39it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  40%|███▉      | 156/391 [00:04<00:07, 33.41it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  41%|████      | 160/391 [00:04<00:07, 32.59it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  42%|████▏     | 164/391 [00:04<00:07, 30.57it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  43%|████▎     | 168/391 [00:04<00:07, 30.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  44%|████▍     | 172/391 [00:04<00:07, 30.35it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  45%|████▌     | 176/391 [00:05<00:07, 29.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  46%|████▌     | 180/391 [00:05<00:07, 29.86it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  47%|████▋     | 184/391 [00:05<00:06, 30.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  48%|████▊     | 188/391 [00:05<00:06, 30.31it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  49%|████▉     | 192/391 [00:05<00:06, 30.63it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  50%|█████     | 196/391 [00:05<00:06, 30.55it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  51%|█████     | 200/391 [00:05<00:06, 27.90it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  52%|█████▏    | 204/391 [00:05<00:06, 28.74it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  53%|█████▎    | 208/391 [00:06<00:06, 29.43it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  54%|█████▍    | 212/391 [00:06<00:06, 29.76it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  55%|█████▌    | 216/391 [00:06<00:05, 30.01it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  56%|█████▋    | 220/391 [00:06<00:06, 26.90it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  57%|█████▋    | 223/391 [00:06<00:07, 23.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  58%|█████▊    | 226/391 [00:06<00:07, 21.82it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  59%|█████▊    | 229/391 [00:07<00:07, 20.35it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  59%|█████▉    | 232/391 [00:07<00:07, 20.06it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  60%|██████    | 235/391 [00:07<00:07, 20.05it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  61%|██████    | 238/391 [00:07<00:07, 20.40it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  62%|██████▏   | 241/391 [00:07<00:07, 19.37it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  62%|██████▏   | 243/391 [00:07<00:07, 19.07it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  63%|██████▎   | 246/391 [00:07<00:07, 19.81it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  63%|██████▎   | 248/391 [00:08<00:07, 19.28it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  64%|██████▍   | 250/391 [00:08<00:07, 18.33it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  65%|██████▍   | 254/391 [00:08<00:05, 23.20it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  66%|██████▌   | 258/391 [00:08<00:04, 27.06it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  67%|██████▋   | 262/391 [00:08<00:04, 29.60it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  68%|██████▊   | 266/391 [00:08<00:04, 30.95it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  69%|██████▉   | 270/391 [00:08<00:03, 32.59it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  70%|███████   | 274/391 [00:08<00:03, 33.64it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  71%|███████   | 278/391 [00:08<00:03, 34.51it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  72%|███████▏  | 282/391 [00:09<00:03, 35.33it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  73%|███████▎  | 286/391 [00:09<00:02, 35.95it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  74%|███████▍  | 290/391 [00:09<00:02, 36.03it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  75%|███████▌  | 294/391 [00:09<00:02, 36.51it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  76%|███████▌  | 298/391 [00:09<00:02, 36.21it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  77%|███████▋  | 302/391 [00:09<00:02, 36.65it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  78%|███████▊  | 306/391 [00:09<00:02, 36.51it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  79%|███████▉  | 310/391 [00:09<00:02, 36.81it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  80%|████████  | 314/391 [00:09<00:02, 36.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  81%|████████▏ | 318/391 [00:10<00:01, 36.52it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  82%|████████▏ | 322/391 [00:10<00:01, 36.95it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  83%|████████▎ | 326/391 [00:10<00:01, 37.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  84%|████████▍ | 330/391 [00:10<00:01, 37.07it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  85%|████████▌ | 334/391 [00:10<00:01, 36.87it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  86%|████████▋ | 338/391 [00:10<00:01, 36.90it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  87%|████████▋ | 342/391 [00:10<00:01, 37.07it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  88%|████████▊ | 346/391 [00:10<00:01, 36.36it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  90%|████████▉ | 350/391 [00:10<00:01, 36.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  91%|█████████ | 354/391 [00:10<00:01, 36.48it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  92%|█████████▏| 358/391 [00:11<00:00, 35.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  93%|█████████▎| 362/391 [00:11<00:00, 36.00it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  94%|█████████▎| 366/391 [00:11<00:00, 36.62it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  95%|█████████▍| 370/391 [00:11<00:00, 36.59it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  96%|█████████▌| 374/391 [00:11<00:00, 36.41it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  97%|█████████▋| 378/391 [00:11<00:00, 36.47it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  98%|█████████▊| 382/391 [00:11<00:00, 36.44it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  99%|█████████▊| 386/391 [00:11<00:00, 36.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2: 100%|█████████▉| 390/391 [00:11<00:00, 37.03it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep3:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   1%|          | 4/391 [00:00<00:11, 34.22it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   2%|▏         | 8/391 [00:00<00:10, 36.12it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   3%|▎         | 12/391 [00:00<00:10, 36.18it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   4%|▍         | 16/391 [00:00<00:10, 36.71it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   5%|▌         | 20/391 [00:00<00:10, 36.35it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   6%|▌         | 24/391 [00:00<00:10, 36.65it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   7%|▋         | 28/391 [00:00<00:09, 36.61it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   8%|▊         | 32/391 [00:00<00:09, 36.53it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   9%|▉         | 36/391 [00:00<00:09, 36.65it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  10%|█         | 40/391 [00:01<00:09, 36.48it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  11%|█▏        | 44/391 [00:01<00:09, 35.85it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  12%|█▏        | 48/391 [00:01<00:09, 36.04it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  13%|█▎        | 52/391 [00:01<00:09, 35.33it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  14%|█▍        | 56/391 [00:01<00:09, 35.63it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  15%|█▌        | 60/391 [00:01<00:09, 36.33it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  16%|█▋        | 64/391 [00:01<00:08, 36.90it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  17%|█▋        | 68/391 [00:01<00:08, 37.21it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  18%|█▊        | 72/391 [00:01<00:08, 36.51it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  19%|█▉        | 76/391 [00:02<00:08, 36.74it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  20%|██        | 80/391 [00:02<00:08, 36.85it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  21%|██▏       | 84/391 [00:02<00:08, 36.64it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  23%|██▎       | 88/391 [00:02<00:08, 36.33it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  24%|██▎       | 92/391 [00:02<00:08, 36.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  25%|██▍       | 96/391 [00:02<00:08, 36.42it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  33%|███▎      | 129/391 [00:02<00:02, 111.93it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  36%|███▌      | 140/391 [00:03<00:03, 71.16it/s] [A
+SVRG snapshot bs=128 seed=0 ep3:  38%|███▊      | 149/391 [00:03<00:04, 58.43it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  40%|████      | 157/391 [00:03<00:04, 51.06it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  42%|████▏     | 164/391 [00:03<00:04, 47.11it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  43%|████▎     | 170/391 [00:03<00:05, 44.17it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  45%|████▍     | 175/391 [00:04<00:05, 41.72it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  46%|████▌     | 180/391 [00:04<00:05, 40.33it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  47%|████▋     | 185/391 [00:04<00:05, 39.21it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  49%|████▊     | 190/391 [00:04<00:05, 38.33it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  50%|████▉     | 194/391 [00:04<00:05, 38.05it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  51%|█████     | 198/391 [00:04<00:05, 37.91it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  52%|█████▏    | 202/391 [00:04<00:05, 36.90it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  53%|█████▎    | 206/391 [00:04<00:05, 36.38it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  54%|█████▎    | 210/391 [00:04<00:04, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  55%|█████▍    | 214/391 [00:05<00:04, 36.45it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  56%|█████▌    | 218/391 [00:05<00:04, 35.95it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  57%|█████▋    | 222/391 [00:05<00:04, 36.10it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  58%|█████▊    | 226/391 [00:05<00:04, 36.52it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  59%|█████▉    | 230/391 [00:05<00:04, 36.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  60%|█████▉    | 234/391 [00:05<00:04, 36.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  61%|██████    | 238/391 [00:05<00:04, 35.64it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  62%|██████▏   | 242/391 [00:05<00:04, 35.56it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  63%|██████▎   | 246/391 [00:05<00:04, 36.06it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  64%|██████▍   | 250/391 [00:06<00:03, 36.27it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  65%|██████▍   | 254/391 [00:06<00:03, 36.50it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  66%|██████▌   | 258/391 [00:06<00:03, 36.70it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  67%|██████▋   | 262/391 [00:06<00:03, 35.84it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  68%|██████▊   | 266/391 [00:06<00:03, 35.91it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  69%|██████▉   | 270/391 [00:06<00:03, 36.26it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  70%|███████   | 274/391 [00:06<00:03, 36.39it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  71%|███████   | 278/391 [00:06<00:03, 36.28it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  72%|███████▏  | 282/391 [00:06<00:03, 35.96it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  73%|███████▎  | 286/391 [00:07<00:02, 35.79it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  74%|███████▍  | 290/391 [00:07<00:02, 35.54it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  75%|███████▌  | 294/391 [00:07<00:02, 35.70it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  76%|███████▌  | 298/391 [00:07<00:02, 35.30it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  77%|███████▋  | 302/391 [00:07<00:02, 35.69it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  78%|███████▊  | 306/391 [00:07<00:02, 35.61it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  79%|███████▉  | 310/391 [00:07<00:02, 36.04it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  80%|████████  | 314/391 [00:07<00:02, 36.16it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  81%|████████▏ | 318/391 [00:07<00:02, 36.38it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  82%|████████▏ | 322/391 [00:08<00:01, 36.67it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  83%|████████▎ | 326/391 [00:08<00:01, 36.95it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  84%|████████▍ | 330/391 [00:08<00:01, 37.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  85%|████████▌ | 334/391 [00:08<00:01, 36.58it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  86%|████████▋ | 338/391 [00:08<00:01, 36.80it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  87%|████████▋ | 342/391 [00:08<00:01, 36.89it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  88%|████████▊ | 346/391 [00:08<00:01, 37.05it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  90%|████████▉ | 350/391 [00:08<00:01, 36.26it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  91%|█████████ | 354/391 [00:08<00:01, 35.99it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  92%|█████████▏| 358/391 [00:09<00:00, 36.05it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  93%|█████████▎| 362/391 [00:09<00:00, 35.29it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  94%|█████████▎| 366/391 [00:09<00:00, 35.66it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  95%|█████████▍| 370/391 [00:09<00:00, 35.46it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  96%|█████████▌| 374/391 [00:09<00:00, 35.47it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  97%|█████████▋| 378/391 [00:09<00:00, 35.62it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  98%|█████████▊| 382/391 [00:09<00:00, 36.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  99%|█████████▊| 386/391 [00:09<00:00, 35.79it/s][A
+SVRG snapshot bs=128 seed=0 ep3: 100%|█████████▉| 390/391 [00:09<00:00, 35.13it/s][A
+                                                                                  [A
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/cifar10/SVRG/inner_snapshot_lr0.001_bs128_lambda0.0005_epochs3/0
+全ての学習が終了しました．
+===== ex007_orig.log
+タスク数: 1，並列プロセス数: 1，ω の記録: True
+SVRG snapshot bs=128 seed=0 ep1:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   1%|          | 3/391 [00:00<00:14, 27.39it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   2%|▏         | 6/391 [00:00<00:14, 26.80it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   2%|▏         | 9/391 [00:00<00:13, 28.06it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   3%|▎         | 12/391 [00:00<00:13, 27.85it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   4%|▍         | 15/391 [00:00<00:13, 28.57it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   5%|▍         | 19/391 [00:00<00:12, 29.51it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   6%|▌         | 22/391 [00:00<00:12, 28.80it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   7%|▋         | 26/391 [00:00<00:12, 30.12it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   8%|▊         | 30/391 [00:01<00:12, 29.30it/s][A
+SVRG snapshot bs=128 seed=0 ep1:   9%|▊         | 34/391 [00:01<00:12, 29.74it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  10%|▉         | 38/391 [00:01<00:11, 29.60it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  10%|█         | 41/391 [00:01<00:11, 29.26it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  11%|█▏        | 44/391 [00:01<00:12, 28.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  12%|█▏        | 48/391 [00:01<00:11, 29.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  13%|█▎        | 51/391 [00:01<00:11, 28.89it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  14%|█▍        | 54/391 [00:01<00:11, 28.95it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  15%|█▍        | 57/391 [00:01<00:11, 29.23it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  16%|█▌        | 62/391 [00:02<00:10, 32.11it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  17%|█▋        | 66/391 [00:02<00:10, 30.57it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  18%|█▊        | 70/391 [00:02<00:10, 30.09it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  19%|█▉        | 74/391 [00:02<00:10, 29.28it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  20%|█▉        | 77/391 [00:02<00:10, 28.99it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  20%|██        | 80/391 [00:02<00:11, 28.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  21%|██        | 83/391 [00:02<00:11, 28.00it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  22%|██▏       | 86/391 [00:02<00:11, 27.46it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  23%|██▎       | 89/391 [00:03<00:10, 27.51it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  24%|██▍       | 93/391 [00:03<00:10, 28.49it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  25%|██▍       | 96/391 [00:03<00:10, 28.46it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  25%|██▌       | 99/391 [00:03<00:10, 28.48it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  32%|███▏      | 125/391 [00:03<00:03, 85.53it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  34%|███▍      | 134/391 [00:03<00:04, 57.78it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  36%|███▌      | 141/391 [00:04<00:05, 48.32it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  38%|███▊      | 147/391 [00:04<00:05, 43.84it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  39%|███▉      | 152/391 [00:04<00:05, 43.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  40%|████      | 157/391 [00:04<00:05, 43.92it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  41%|████▏     | 162/391 [00:04<00:05, 43.71it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  43%|████▎     | 167/391 [00:04<00:05, 43.89it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  44%|████▍     | 172/391 [00:04<00:04, 44.09it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  45%|████▌     | 177/391 [00:04<00:05, 40.21it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  47%|████▋     | 182/391 [00:05<00:05, 35.43it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  48%|████▊     | 186/391 [00:05<00:05, 34.78it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  49%|████▊     | 190/391 [00:05<00:06, 32.70it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  50%|████▉     | 194/391 [00:05<00:06, 30.44it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  51%|█████     | 198/391 [00:05<00:06, 29.76it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  52%|█████▏    | 202/391 [00:05<00:05, 31.87it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  53%|█████▎    | 206/391 [00:05<00:05, 33.65it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  54%|█████▎    | 210/391 [00:06<00:05, 35.21it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  55%|█████▍    | 214/391 [00:06<00:04, 36.09it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  56%|█████▌    | 218/391 [00:06<00:04, 36.89it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  57%|█████▋    | 222/391 [00:06<00:04, 36.90it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  58%|█████▊    | 226/391 [00:06<00:04, 37.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  59%|█████▉    | 230/391 [00:06<00:04, 38.05it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  60%|█████▉    | 234/391 [00:06<00:04, 38.25it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  61%|██████    | 239/391 [00:06<00:03, 38.96it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  62%|██████▏   | 243/391 [00:06<00:03, 39.12it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  63%|██████▎   | 247/391 [00:06<00:03, 39.17it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  64%|██████▍   | 251/391 [00:07<00:03, 39.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  65%|██████▌   | 255/391 [00:07<00:03, 38.99it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  66%|██████▌   | 259/391 [00:07<00:03, 38.96it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  67%|██████▋   | 263/391 [00:07<00:03, 39.07it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  68%|██████▊   | 267/391 [00:07<00:03, 37.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  69%|██████▉   | 271/391 [00:07<00:03, 33.85it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  70%|███████   | 275/391 [00:07<00:03, 31.45it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  71%|███████▏  | 279/391 [00:07<00:03, 31.20it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  72%|███████▏  | 283/391 [00:08<00:03, 30.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  73%|███████▎  | 287/391 [00:08<00:03, 30.34it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  74%|███████▍  | 291/391 [00:08<00:03, 29.94it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  75%|███████▌  | 295/391 [00:08<00:03, 30.75it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  76%|███████▋  | 299/391 [00:08<00:02, 31.33it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  77%|███████▋  | 303/391 [00:08<00:02, 31.29it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  79%|███████▊  | 307/391 [00:08<00:02, 31.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  80%|███████▉  | 311/391 [00:08<00:02, 30.81it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  81%|████████  | 315/391 [00:09<00:02, 29.56it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  81%|████████▏ | 318/391 [00:09<00:02, 29.02it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  82%|████████▏ | 321/391 [00:09<00:02, 28.72it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  83%|████████▎ | 324/391 [00:09<00:02, 28.45it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  84%|████████▍ | 328/391 [00:09<00:02, 28.67it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  85%|████████▍ | 331/391 [00:09<00:02, 28.43it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  85%|████████▌ | 334/391 [00:09<00:01, 28.57it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  86%|████████▋ | 338/391 [00:09<00:01, 29.18it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  88%|████████▊ | 343/391 [00:10<00:01, 32.98it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  89%|████████▉ | 348/391 [00:10<00:01, 36.10it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  90%|█████████ | 353/391 [00:10<00:00, 38.65it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  92%|█████████▏| 358/391 [00:10<00:00, 40.54it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  93%|█████████▎| 363/391 [00:10<00:00, 42.07it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  94%|█████████▍| 368/391 [00:10<00:00, 43.40it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  95%|█████████▌| 373/391 [00:10<00:00, 44.33it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  97%|█████████▋| 378/391 [00:10<00:00, 44.88it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  98%|█████████▊| 383/391 [00:10<00:00, 45.21it/s][A
+SVRG snapshot bs=128 seed=0 ep1:  99%|█████████▉| 388/391 [00:11<00:00, 45.00it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep2:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   1%|▏         | 5/391 [00:00<00:09, 41.93it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   3%|▎         | 10/391 [00:00<00:08, 43.94it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   4%|▍         | 15/391 [00:00<00:08, 44.65it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   5%|▌         | 20/391 [00:00<00:08, 45.14it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   6%|▋         | 25/391 [00:00<00:08, 45.64it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   8%|▊         | 30/391 [00:00<00:07, 45.93it/s][A
+SVRG snapshot bs=128 seed=0 ep2:   9%|▉         | 35/391 [00:00<00:07, 45.87it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  10%|█         | 40/391 [00:00<00:07, 45.29it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  12%|█▏        | 45/391 [00:00<00:07, 45.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  13%|█▎        | 50/391 [00:01<00:07, 45.10it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  14%|█▍        | 55/391 [00:01<00:07, 45.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  15%|█▌        | 60/391 [00:01<00:07, 45.71it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  17%|█▋        | 65/391 [00:01<00:07, 45.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  18%|█▊        | 70/391 [00:01<00:06, 45.89it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  19%|█▉        | 75/391 [00:01<00:06, 46.10it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  20%|██        | 80/391 [00:01<00:06, 45.83it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  22%|██▏       | 85/391 [00:01<00:06, 46.06it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  23%|██▎       | 90/391 [00:01<00:06, 45.05it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  24%|██▍       | 95/391 [00:02<00:06, 45.01it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  26%|██▌       | 100/391 [00:02<00:06, 44.79it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  27%|██▋       | 105/391 [00:02<00:06, 45.02it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  28%|██▊       | 110/391 [00:02<00:06, 44.77it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  29%|██▉       | 115/391 [00:02<00:06, 44.82it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  31%|███       | 120/391 [00:02<00:05, 45.26it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  32%|███▏      | 125/391 [00:02<00:05, 45.55it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  33%|███▎      | 130/391 [00:02<00:05, 45.15it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  35%|███▍      | 135/391 [00:02<00:05, 44.12it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  36%|███▌      | 140/391 [00:03<00:05, 44.22it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  37%|███▋      | 145/391 [00:03<00:05, 44.42it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  38%|███▊      | 150/391 [00:03<00:05, 44.40it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  40%|███▉      | 155/391 [00:03<00:05, 44.08it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  41%|████      | 160/391 [00:03<00:05, 44.36it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  42%|████▏     | 165/391 [00:03<00:05, 44.38it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  43%|████▎     | 170/391 [00:03<00:05, 44.16it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  45%|████▍     | 175/391 [00:03<00:04, 44.54it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  46%|████▌     | 180/391 [00:04<00:04, 44.63it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  47%|████▋     | 185/391 [00:04<00:04, 44.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  49%|████▊     | 190/391 [00:04<00:04, 44.37it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  50%|████▉     | 195/391 [00:04<00:04, 44.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  51%|█████     | 200/391 [00:04<00:04, 44.31it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  52%|█████▏    | 205/391 [00:04<00:04, 44.37it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  54%|█████▎    | 210/391 [00:04<00:04, 44.62it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  55%|█████▍    | 215/391 [00:04<00:03, 44.80it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  56%|█████▋    | 220/391 [00:04<00:03, 44.56it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  58%|█████▊    | 225/391 [00:05<00:03, 44.54it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  59%|█████▉    | 230/391 [00:05<00:03, 44.66it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  60%|██████    | 235/391 [00:05<00:03, 44.93it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  61%|██████▏   | 240/391 [00:05<00:03, 44.97it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  63%|██████▎   | 245/391 [00:05<00:03, 45.26it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  64%|██████▍   | 250/391 [00:05<00:03, 45.21it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  65%|██████▌   | 255/391 [00:05<00:03, 45.29it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  66%|██████▋   | 260/391 [00:05<00:02, 45.27it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  68%|██████▊   | 265/391 [00:05<00:02, 44.92it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  69%|██████▉   | 270/391 [00:06<00:02, 44.85it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  70%|███████   | 275/391 [00:06<00:02, 45.13it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  72%|███████▏  | 280/391 [00:06<00:02, 45.14it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  73%|███████▎  | 285/391 [00:06<00:02, 45.19it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  74%|███████▍  | 290/391 [00:06<00:02, 45.07it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  75%|███████▌  | 295/391 [00:06<00:02, 44.89it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  77%|███████▋  | 300/391 [00:06<00:02, 44.64it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  78%|███████▊  | 305/391 [00:06<00:01, 45.03it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  79%|███████▉  | 310/391 [00:06<00:01, 44.67it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  81%|████████  | 315/391 [00:07<00:01, 44.97it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  82%|████████▏ | 320/391 [00:07<00:01, 45.20it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  83%|████████▎ | 325/391 [00:07<00:01, 44.98it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  84%|████████▍ | 330/391 [00:07<00:01, 45.08it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  86%|████████▌ | 335/391 [00:07<00:01, 45.39it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  87%|████████▋ | 340/391 [00:07<00:01, 45.45it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  88%|████████▊ | 345/391 [00:07<00:01, 45.53it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  90%|████████▉ | 350/391 [00:07<00:00, 44.91it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  91%|█████████ | 355/391 [00:07<00:00, 44.80it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  92%|█████████▏| 360/391 [00:08<00:00, 45.32it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  93%|█████████▎| 365/391 [00:08<00:00, 45.56it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  95%|█████████▍| 370/391 [00:08<00:00, 45.89it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  96%|█████████▌| 375/391 [00:08<00:00, 45.81it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  97%|█████████▋| 380/391 [00:08<00:00, 45.72it/s][A
+SVRG snapshot bs=128 seed=0 ep2:  98%|█████████▊| 385/391 [00:08<00:00, 45.63it/s][A
+SVRG snapshot bs=128 seed=0 ep2: 100%|█████████▉| 390/391 [00:08<00:00, 45.77it/s][A
+                                                                                  [A
+SVRG snapshot bs=128 seed=0 ep3:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   1%|▏         | 5/391 [00:00<00:08, 43.14it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   3%|▎         | 10/391 [00:00<00:08, 43.51it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   4%|▍         | 15/391 [00:00<00:08, 43.70it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   5%|▌         | 20/391 [00:00<00:08, 44.45it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   6%|▋         | 25/391 [00:00<00:08, 44.48it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   8%|▊         | 30/391 [00:00<00:08, 44.84it/s][A
+SVRG snapshot bs=128 seed=0 ep3:   9%|▉         | 35/391 [00:00<00:08, 44.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  10%|█         | 40/391 [00:00<00:07, 43.88it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  12%|█▏        | 45/391 [00:01<00:07, 44.02it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  13%|█▎        | 50/391 [00:01<00:07, 44.29it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  14%|█▍        | 55/391 [00:01<00:07, 44.82it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  15%|█▌        | 60/391 [00:01<00:07, 45.23it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  17%|█▋        | 65/391 [00:01<00:07, 45.13it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  18%|█▊        | 70/391 [00:01<00:07, 44.80it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  19%|█▉        | 75/391 [00:01<00:07, 44.31it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  20%|██        | 80/391 [00:01<00:06, 44.52it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  22%|██▏       | 85/391 [00:01<00:06, 44.65it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  23%|██▎       | 90/391 [00:02<00:06, 44.71it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  24%|██▍       | 95/391 [00:02<00:06, 44.62it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  26%|██▌       | 100/391 [00:02<00:06, 44.53it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  27%|██▋       | 105/391 [00:02<00:06, 43.27it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  28%|██▊       | 110/391 [00:02<00:06, 43.31it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  29%|██▉       | 115/391 [00:02<00:06, 43.91it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  31%|███       | 120/391 [00:02<00:06, 44.15it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  32%|███▏      | 125/391 [00:02<00:06, 44.21it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  33%|███▎      | 130/391 [00:02<00:05, 44.36it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  35%|███▍      | 135/391 [00:03<00:05, 43.98it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  36%|███▌      | 140/391 [00:03<00:05, 44.08it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  37%|███▋      | 145/391 [00:03<00:05, 44.24it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  38%|███▊      | 150/391 [00:03<00:05, 44.51it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  40%|███▉      | 155/391 [00:03<00:05, 44.68it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  41%|████      | 160/391 [00:03<00:05, 44.49it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  42%|████▏     | 165/391 [00:03<00:05, 44.59it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  43%|████▎     | 170/391 [00:03<00:04, 44.88it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  45%|████▍     | 175/391 [00:03<00:04, 44.87it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  46%|████▌     | 180/391 [00:04<00:04, 44.90it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  47%|████▋     | 185/391 [00:04<00:04, 44.99it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  49%|████▊     | 190/391 [00:04<00:04, 45.14it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  50%|████▉     | 195/391 [00:04<00:04, 44.99it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  51%|█████     | 200/391 [00:04<00:04, 44.62it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  52%|█████▏    | 205/391 [00:04<00:04, 44.55it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  54%|█████▎    | 210/391 [00:04<00:04, 45.00it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  55%|█████▍    | 215/391 [00:04<00:03, 45.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  56%|█████▋    | 220/391 [00:04<00:03, 45.57it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  58%|█████▊    | 225/391 [00:05<00:03, 45.71it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  59%|█████▉    | 230/391 [00:05<00:03, 45.13it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  60%|██████    | 235/391 [00:05<00:03, 45.23it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  61%|██████▏   | 240/391 [00:05<00:03, 45.34it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  63%|██████▎   | 245/391 [00:05<00:03, 45.69it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  64%|██████▍   | 250/391 [00:05<00:03, 45.78it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  65%|██████▌   | 255/391 [00:05<00:02, 45.86it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  66%|██████▋   | 260/391 [00:05<00:02, 45.75it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  68%|██████▊   | 265/391 [00:05<00:02, 45.85it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  69%|██████▉   | 270/391 [00:06<00:02, 45.84it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  70%|███████   | 275/391 [00:06<00:02, 45.84it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  72%|███████▏  | 280/391 [00:06<00:02, 46.02it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  73%|███████▎  | 285/391 [00:06<00:02, 45.82it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  74%|███████▍  | 290/391 [00:06<00:02, 45.52it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  75%|███████▌  | 295/391 [00:06<00:02, 45.64it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  77%|███████▋  | 300/391 [00:06<00:02, 45.45it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  87%|████████▋ | 341/391 [00:06<00:00, 143.48it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  91%|█████████ | 356/391 [00:07<00:00, 88.72it/s] [A
+SVRG snapshot bs=128 seed=0 ep3:  94%|█████████▍| 368/391 [00:07<00:00, 71.78it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  97%|█████████▋| 378/391 [00:07<00:00, 63.32it/s][A
+SVRG snapshot bs=128 seed=0 ep3:  99%|█████████▊| 386/391 [00:07<00:00, 58.31it/s][A
+                                                                                  [A
+[done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex017/orig_ex007/SVRG/inner_snapshot_lr0.001_bs128_lambda0.0005_epochs3/0
+全ての学習が終了しました．
+===== vram_run.log
+タスク数: 1，並列プロセス数: 1，ω の記録: True
+SVRG snapshot bs=128 seed=1 ep1:   0%|          | 0/391 [00:00<?, ?it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   1%|          | 4/391 [00:00<00:11, 32.73it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   2%|▏         | 8/391 [00:00<00:10, 35.26it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   3%|▎         | 12/391 [00:00<00:10, 36.41it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   4%|▍         | 16/391 [00:00<00:10, 36.16it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   5%|▌         | 20/391 [00:00<00:10, 35.38it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   6%|▌         | 24/391 [00:00<00:10, 35.19it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   7%|▋         | 28/391 [00:00<00:10, 34.87it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   8%|▊         | 32/391 [00:00<00:10, 35.04it/s][A
+SVRG snapshot bs=128 seed=1 ep1:   9%|▉         | 36/391 [00:01<00:10, 35.32it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  10%|█         | 40/391 [00:01<00:09, 35.43it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  11%|█▏        | 44/391 [00:01<00:09, 35.62it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  12%|█▏        | 48/391 [00:01<00:09, 35.88it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  13%|█▎        | 52/391 [00:01<00:09, 36.23it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  14%|█▍        | 56/391 [00:01<00:09, 35.82it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  15%|█▌        | 60/391 [00:01<00:09, 35.72it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  16%|█▋        | 64/391 [00:01<00:09, 35.68it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  17%|█▋        | 68/391 [00:01<00:09, 35.40it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  18%|█▊        | 72/391 [00:02<00:08, 35.77it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  19%|█▉        | 76/391 [00:02<00:08, 36.02it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  20%|██        | 80/391 [00:02<00:08, 35.53it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  21%|██▏       | 84/391 [00:02<00:08, 35.46it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  29%|██▉       | 115/391 [00:02<00:02, 110.34it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  32%|███▏      | 127/391 [00:02<00:03, 69.60it/s] [A
+SVRG snapshot bs=128 seed=1 ep1:  35%|███▌      | 137/391 [00:03<00:04, 56.27it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  37%|███▋      | 145/391 [00:03<00:04, 50.52it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  39%|███▉      | 152/391 [00:03<00:05, 46.82it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  40%|████      | 158/391 [00:03<00:05, 43.86it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  42%|████▏     | 163/391 [00:03<00:05, 42.41it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  43%|████▎     | 168/391 [00:03<00:05, 40.80it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  44%|████▍     | 173/391 [00:04<00:05, 38.22it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  45%|████▌     | 177/391 [00:04<00:06, 33.56it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  46%|████▋     | 181/391 [00:04<00:07, 29.53it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  47%|████▋     | 185/391 [00:04<00:07, 27.75it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  48%|████▊     | 188/391 [00:04<00:07, 27.58it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  49%|████▉     | 191/391 [00:04<00:07, 26.87it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  50%|████▉     | 194/391 [00:04<00:07, 24.63it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  51%|█████     | 198/391 [00:05<00:07, 26.47it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  51%|█████▏    | 201/391 [00:05<00:07, 24.71it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  52%|█████▏    | 204/391 [00:05<00:08, 23.10it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  53%|█████▎    | 207/391 [00:05<00:07, 23.69it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  54%|█████▍    | 211/391 [00:05<00:06, 25.86it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  55%|█████▍    | 215/391 [00:05<00:06, 27.58it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  56%|█████▌    | 219/391 [00:05<00:06, 28.57it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  57%|█████▋    | 222/391 [00:06<00:06, 27.79it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  58%|█████▊    | 226/391 [00:06<00:05, 28.58it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  59%|█████▊    | 229/391 [00:06<00:05, 28.80it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  59%|█████▉    | 232/391 [00:06<00:05, 27.23it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  60%|██████    | 235/391 [00:06<00:06, 23.79it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  61%|██████    | 238/391 [00:06<00:06, 23.70it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  62%|██████▏   | 241/391 [00:06<00:06, 22.92it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  62%|██████▏   | 244/391 [00:06<00:06, 21.93it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  63%|██████▎   | 247/391 [00:07<00:07, 20.22it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  64%|██████▍   | 250/391 [00:07<00:06, 20.22it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  65%|██████▍   | 253/391 [00:07<00:07, 19.12it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  65%|██████▌   | 256/391 [00:07<00:06, 20.39it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  66%|██████▌   | 259/391 [00:07<00:05, 22.38it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  67%|██████▋   | 263/391 [00:07<00:05, 24.89it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  68%|██████▊   | 266/391 [00:07<00:04, 26.09it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  69%|██████▉   | 270/391 [00:08<00:04, 27.61it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  70%|███████   | 274/391 [00:08<00:04, 28.54it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  71%|███████   | 278/391 [00:08<00:03, 29.02it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  72%|███████▏  | 282/391 [00:08<00:03, 30.30it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  73%|███████▎  | 286/391 [00:08<00:03, 32.11it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  74%|███████▍  | 290/391 [00:08<00:03, 33.21it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  75%|███████▌  | 294/391 [00:08<00:02, 34.26it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  76%|███████▌  | 298/391 [00:08<00:02, 34.37it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  77%|███████▋  | 302/391 [00:08<00:02, 34.70it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  78%|███████▊  | 306/391 [00:09<00:02, 35.17it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  79%|███████▉  | 310/391 [00:09<00:02, 35.82it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  80%|████████  | 314/391 [00:09<00:02, 36.06it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  81%|████████▏ | 318/391 [00:09<00:02, 36.47it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  82%|████████▏ | 322/391 [00:09<00:01, 36.42it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  83%|████████▎ | 326/391 [00:09<00:01, 36.40it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  84%|████████▍ | 330/391 [00:09<00:01, 36.26it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  85%|████████▌ | 334/391 [00:09<00:01, 36.31it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  86%|████████▋ | 338/391 [00:09<00:01, 36.06it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  87%|████████▋ | 342/391 [00:10<00:01, 36.29it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  88%|████████▊ | 346/391 [00:10<00:01, 36.46it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  90%|████████▉ | 350/391 [00:10<00:01, 36.33it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  91%|█████████ | 354/391 [00:10<00:01, 36.25it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  92%|█████████▏| 358/391 [00:10<00:00, 35.83it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  93%|█████████▎| 362/391 [00:10<00:00, 35.85it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  94%|█████████▎| 366/391 [00:10<00:00, 36.24it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  95%|█████████▍| 370/391 [00:10<00:00, 36.18it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  96%|█████████▌| 374/391 [00:10<00:00, 36.04it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  97%|█████████▋| 378/391 [00:11<00:00, 36.31it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  98%|█████████▊| 382/391 [00:11<00:00, 36.82it/s][A
+SVRG snapshot bs=128 seed=1 ep1:  99%|█████████▊| 386/391 [00:11<00:00, 36.85it/s][A
+SVRG snapshot bs=128 seed=1 ep1: 100%|█████████▉| 390/391 [00:11<00:00, 37.21it/s][A
+                                                                                  [A
+[done] /tmp/claude-1000/-home-user-workspace-ASAI-SVRG-programs/2a352035-cd85-4948-b980-a3f515a9d829/scratchpad/vram_run/SVRG/inner_snapshot_lr0.001_bs128_lambda0.0005_epochs1/1
+全ての学習が終了しました．
