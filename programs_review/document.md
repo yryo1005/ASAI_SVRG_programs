@@ -50,6 +50,8 @@ programs_review/
 │   ├── ex012_e7_imagewoof_final/        # E7 A ImageWoof の最終点の SVRG・NFG-SVRG（data.py，model.py は ex003 のコピー．train.py，README.md）
 │   ├── ex013_e7_epoch_time/             # E7 B 1エポックの時間の計測（data.py，model.py，timed_training.py は ex009，data_cifar10.py，model_cifar10.py は ex007 factorial のコピー．train.py，README.md）
 │   ├── ex014_e8_a9a_supplement/         # E8 a9a の追加実験（data.py，model.py，compare_e4.py は ex008 のコピー．train.py，README.md）
+│   ├── ex018_e13_mushroom_per_seed_constants/ # E13 実験A：seed ごとの L，λ，η で E1 をやり直す（data.py，model.py は ex006 のコピー．train.py，constants.py）
+│   ├── ex019_e13_collapse_grad_norm/    # E13 実験B：学習が崩れた NFG-SVRG の勾配のノルムの記録（data.py，model.py は ex002 のコピー．collapse_training.py，train.py）
 │   ├── compare_with_existing_logs.py    # 既存の結果との一致の確認
 │   ├── analysis_e0.py                   # E0の図と表の作成
 │   ├── analysis_e0_with_sgd.py          # E0の結果とSGD（既存のログ）の比較
@@ -62,7 +64,8 @@ programs_review/
 │   ├── analysis_e5.py                   # E5の揺らぎ（表IVと同じ定義）と予算での精度の表，推移の図
 │   ├── analysis_e6.py                   # E6の表と確認用の図（付録B ex004 と比較）
 │   ├── analysis_e7.py                   # E7の表（A：予算での精度，B：1エポックの時間と実行の順序）と A の確認用の図
-│   └── analysis_e8.py                   # E8の表と確認用の図（E4 の結果と合わせる）
+│   ├── analysis_e8.py                   # E8の表と確認用の図（E4 の結果と合わせる）
+│   └── analysis_e13.py                  # E13の集計（outputs/e13_summary.md．実験A の表V〜VII の新旧，実験B，SGD の評価間隔2の揺らぎ）
 ├── tests/test_e0_programs.py            # pytest（E0，付録B）
 ├── tests/test_e1_programs.py            # pytest（E1）
 ├── tests/test_e2_programs.py            # pytest（E2：SVRGAverage，ω，新しい手法）
@@ -298,6 +301,11 @@ python analysis_e7.py
 # E8（a9a，CPUのみ．15試行）
 python ex014_e8_a9a_supplement/train.py --part all --workers 15 > ../outputs/_run_logs/ex014.log 2>&1
 python analysis_e8.py
+# E13 実験A（Mushroom，CPUのみ．seed 1〜4 の440試行．seed 0 は ex006 の結果を使う）と実験B（CIFAR-10，20試行）
+python ex018_e13_mushroom_per_seed_constants/constants.py
+python ex018_e13_mushroom_per_seed_constants/train.py --workers 30 > ../outputs/_run_logs/ex018_main.log 2>&1
+python ex019_e13_collapse_grad_norm/train.py --workers 10 > ../outputs/_run_logs/ex019_main.log 2>&1
+python analysis_e13.py
 # 集計と図
 python analysis_e0.py
 # SGD（既存のログ．パスは引数で渡す）との比較
