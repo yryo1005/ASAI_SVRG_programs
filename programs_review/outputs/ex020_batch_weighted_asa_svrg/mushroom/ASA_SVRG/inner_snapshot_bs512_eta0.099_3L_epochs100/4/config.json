@@ -1,0 +1,22 @@
+{
+    "experiment": "ex020_batch_weighted_asa_svrg",
+    "dataset": "Mushroom",
+    "method": "ASA_SVRG",
+    "inner_start": "snapshot",
+    "seed": 4,
+    "batch_size": 512,
+    "eta_factor": 0.099,
+    "learning_rate": 0.0010215469012514187,
+    "epochs": 100,
+    "N_train": 7311,
+    "K": 15,
+    "last_batch_size": 143,
+    "L0": 31.363058232772275,
+    "L": 32.303949979755444,
+    "reg_lambda": 0.9408917469831682,
+    "f_star": 0.5540025488125349,
+    "sampling": "random_reshuffle",
+    "evaluation_point": "snapshot z_s",
+    "terminated": false,
+    "recorded_epochs": 100
+}

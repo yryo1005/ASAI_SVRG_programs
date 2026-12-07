@@ -1,0 +1,31 @@
+{
+    "experiment": "ex021_cifar10_alexnet_guarded_asa_svrg",
+    "target": "bs32",
+    "method": "ASA_SVRG_guard_restart",
+    "tau": 0.5,
+    "seed": 3,
+    "inner_start": "snapshot",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "epochs": 18,
+    "reg_lambda": 0.0005,
+    "dataset": "CIFAR-10",
+    "model": "AlexNetCIFARNorm",
+    "norm_type": "layernorm",
+    "evaluation_point": "snapshot z_s",
+    "sampling": "random_reshuffle",
+    "epochs_meaning": "外側ループ数（棄却してやり直したものを含む）．1つあたり勾配の計算回数 2N",
+    "terminated": false,
+    "recorded_epochs": 18,
+    "num_rejected": 8,
+    "final_lr": 0.001,
+    "N_train": 50000,
+    "environment": {
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+        "pillow": "13.0.0"
+    }
+}

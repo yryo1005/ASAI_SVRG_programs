@@ -1,0 +1,29 @@
+{
+    "experiment": "ex025_cifar10_alexnet_ema_vr",
+    "method": "EMA_VR",
+    "window_epochs": 4.0,
+    "seed": 4,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 48,
+    "reg_lambda": 0.0005,
+    "dataset": "CIFAR-10",
+    "model": "AlexNetCIFARNorm",
+    "norm_type": "layernorm",
+    "evaluation_point": "EMA params z_bar（w も w_ の項目で記録）",
+    "sampling": "random_reshuffle",
+    "update": "v = grad_B(w) - grad_B(z_bar_prev) + g_bar_prev，Adam と同じ 1-beta^t の補正",
+    "terminated": false,
+    "recorded_epochs": 48,
+    "beta": 0.9993606138107417,
+    "steps_per_epoch": 391,
+    "N_train": 50000,
+    "environment": {
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+        "pillow": "13.0.0"
+    }
+}

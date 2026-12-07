@@ -1,0 +1,1201 @@
+タスク数: 1，並列プロセス数: 1
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0:   0%|          | 0/4 [00:00<?, ?it/s]
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   0%|          | 0/1563 [00:00<?, ?it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   0%|          | 5/1563 [00:00<00:32, 48.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   1%|          | 10/1563 [00:00<00:31, 48.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   1%|          | 16/1563 [00:00<00:31, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   1%|▏         | 22/1563 [00:00<00:30, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   2%|▏         | 27/1563 [00:00<00:31, 48.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   2%|▏         | 32/1563 [00:00<00:34, 44.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   2%|▏         | 37/1563 [00:00<00:35, 43.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   3%|▎         | 42/1563 [00:00<00:35, 42.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   3%|▎         | 47/1563 [00:01<00:35, 42.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   3%|▎         | 52/1563 [00:01<00:36, 41.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   4%|▎         | 57/1563 [00:01<00:36, 41.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   4%|▍         | 62/1563 [00:01<00:36, 41.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   4%|▍         | 67/1563 [00:01<00:36, 40.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   5%|▍         | 72/1563 [00:01<00:36, 41.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   5%|▍         | 77/1563 [00:01<00:35, 41.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   5%|▌         | 82/1563 [00:01<00:36, 40.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   6%|▌         | 87/1563 [00:02<00:36, 40.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   6%|▌         | 92/1563 [00:02<00:35, 41.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   6%|▌         | 97/1563 [00:02<00:36, 40.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   7%|▋         | 102/1563 [00:02<00:35, 40.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   7%|▋         | 107/1563 [00:02<00:35, 40.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   7%|▋         | 112/1563 [00:02<00:35, 40.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   7%|▋         | 117/1563 [00:02<00:34, 41.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   8%|▊         | 122/1563 [00:02<00:34, 41.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   8%|▊         | 127/1563 [00:02<00:32, 43.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   8%|▊         | 132/1563 [00:03<00:31, 45.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   9%|▉         | 137/1563 [00:03<00:30, 46.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   9%|▉         | 142/1563 [00:03<00:30, 47.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:   9%|▉         | 147/1563 [00:03<00:29, 47.69it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  10%|▉         | 152/1563 [00:03<00:29, 47.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  10%|█         | 157/1563 [00:03<00:30, 46.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  10%|█         | 162/1563 [00:03<00:31, 45.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  11%|█         | 167/1563 [00:03<00:31, 44.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  11%|█         | 172/1563 [00:03<00:31, 44.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  11%|█▏        | 177/1563 [00:04<00:31, 43.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  12%|█▏        | 182/1563 [00:04<00:33, 41.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  12%|█▏        | 187/1563 [00:04<00:33, 41.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  12%|█▏        | 192/1563 [00:04<00:32, 42.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  13%|█▎        | 198/1563 [00:04<00:30, 44.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  13%|█▎        | 203/1563 [00:04<00:29, 46.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  13%|█▎        | 208/1563 [00:04<00:28, 47.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  14%|█▎        | 213/1563 [00:04<00:28, 47.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  14%|█▍        | 218/1563 [00:04<00:28, 47.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  14%|█▍        | 223/1563 [00:05<00:28, 47.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  15%|█▍        | 228/1563 [00:05<00:27, 48.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  15%|█▍        | 233/1563 [00:05<00:27, 48.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  15%|█▌        | 238/1563 [00:05<00:27, 47.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  16%|█▌        | 243/1563 [00:05<00:27, 48.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  16%|█▌        | 248/1563 [00:05<00:27, 48.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  16%|█▌        | 253/1563 [00:05<00:27, 48.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  17%|█▋        | 258/1563 [00:05<00:27, 48.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  17%|█▋        | 263/1563 [00:05<00:26, 48.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  17%|█▋        | 268/1563 [00:06<00:26, 48.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  17%|█▋        | 273/1563 [00:06<00:26, 48.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  18%|█▊        | 278/1563 [00:06<00:26, 48.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  18%|█▊        | 283/1563 [00:06<00:26, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  18%|█▊        | 288/1563 [00:06<00:25, 49.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  19%|█▊        | 293/1563 [00:06<00:26, 48.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  19%|█▉        | 298/1563 [00:06<00:25, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  19%|█▉        | 303/1563 [00:06<00:25, 48.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  20%|█▉        | 309/1563 [00:06<00:25, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  20%|██        | 314/1563 [00:06<00:25, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  20%|██        | 319/1563 [00:07<00:25, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  21%|██        | 324/1563 [00:07<00:25, 49.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  21%|██        | 329/1563 [00:07<00:25, 47.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  21%|██▏       | 334/1563 [00:07<00:25, 47.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  22%|██▏       | 339/1563 [00:07<00:25, 48.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  22%|██▏       | 344/1563 [00:07<00:24, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  22%|██▏       | 349/1563 [00:07<00:24, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  23%|██▎       | 354/1563 [00:07<00:24, 48.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  23%|██▎       | 359/1563 [00:07<00:25, 47.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  23%|██▎       | 364/1563 [00:07<00:25, 47.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  24%|██▎       | 369/1563 [00:08<00:24, 48.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  24%|██▍       | 374/1563 [00:08<00:24, 48.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  24%|██▍       | 379/1563 [00:08<00:24, 49.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  25%|██▍       | 384/1563 [00:08<00:23, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  25%|██▍       | 389/1563 [00:08<00:24, 48.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  25%|██▌       | 394/1563 [00:08<00:23, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  26%|██▌       | 399/1563 [00:08<00:23, 48.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  26%|██▌       | 404/1563 [00:08<00:23, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  26%|██▌       | 410/1563 [00:08<00:23, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  27%|██▋       | 415/1563 [00:09<00:23, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  27%|██▋       | 420/1563 [00:09<00:23, 49.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  27%|██▋       | 425/1563 [00:09<00:23, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  28%|██▊       | 430/1563 [00:09<00:23, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  28%|██▊       | 435/1563 [00:09<00:22, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  28%|██▊       | 440/1563 [00:09<00:23, 48.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  28%|██▊       | 445/1563 [00:09<00:22, 48.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  29%|██▉       | 451/1563 [00:09<00:22, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  29%|██▉       | 456/1563 [00:09<00:22, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  29%|██▉       | 461/1563 [00:09<00:22, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  30%|██▉       | 466/1563 [00:10<00:22, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  30%|███       | 471/1563 [00:10<00:23, 47.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  30%|███       | 476/1563 [00:10<00:24, 45.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  31%|███       | 481/1563 [00:10<00:24, 43.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  31%|███       | 486/1563 [00:10<00:24, 43.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  31%|███▏      | 491/1563 [00:10<00:25, 42.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  32%|███▏      | 496/1563 [00:10<00:25, 41.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  32%|███▏      | 501/1563 [00:10<00:25, 41.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  32%|███▏      | 506/1563 [00:11<00:25, 41.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  33%|███▎      | 511/1563 [00:11<00:25, 41.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  33%|███▎      | 516/1563 [00:11<00:25, 40.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  33%|███▎      | 521/1563 [00:11<00:25, 40.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  34%|███▎      | 526/1563 [00:11<00:25, 40.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  34%|███▍      | 531/1563 [00:11<00:24, 41.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  34%|███▍      | 536/1563 [00:11<00:24, 41.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  35%|███▍      | 541/1563 [00:11<00:24, 41.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  35%|███▍      | 546/1563 [00:11<00:24, 42.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  35%|███▌      | 551/1563 [00:12<00:23, 42.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  36%|███▌      | 556/1563 [00:12<00:24, 41.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  36%|███▌      | 561/1563 [00:12<00:24, 41.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  36%|███▌      | 566/1563 [00:12<00:24, 41.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  37%|███▋      | 571/1563 [00:12<00:24, 41.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  37%|███▋      | 576/1563 [00:12<00:23, 41.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  37%|███▋      | 581/1563 [00:12<00:23, 41.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  37%|███▋      | 586/1563 [00:12<00:23, 41.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  38%|███▊      | 591/1563 [00:13<00:23, 41.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  38%|███▊      | 596/1563 [00:13<00:23, 41.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  38%|███▊      | 601/1563 [00:13<00:23, 41.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  39%|███▉      | 606/1563 [00:13<00:22, 42.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  39%|███▉      | 612/1563 [00:13<00:21, 44.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  40%|███▉      | 618/1563 [00:13<00:20, 46.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  40%|███▉      | 623/1563 [00:13<00:19, 47.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  40%|████      | 628/1563 [00:13<00:19, 47.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  40%|████      | 633/1563 [00:13<00:19, 47.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  41%|████      | 638/1563 [00:14<00:19, 47.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  41%|████      | 643/1563 [00:14<00:19, 47.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  42%|████▏     | 649/1563 [00:14<00:18, 48.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  42%|████▏     | 655/1563 [00:14<00:18, 49.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  42%|████▏     | 660/1563 [00:14<00:18, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  43%|████▎     | 666/1563 [00:14<00:17, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  43%|████▎     | 672/1563 [00:14<00:17, 50.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  43%|████▎     | 678/1563 [00:14<00:17, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  44%|████▎     | 683/1563 [00:14<00:17, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  44%|████▍     | 689/1563 [00:15<00:17, 49.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  44%|████▍     | 695/1563 [00:15<00:17, 50.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  45%|████▍     | 700/1563 [00:15<00:17, 49.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  45%|████▌     | 705/1563 [00:15<00:17, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  45%|████▌     | 711/1563 [00:15<00:17, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  46%|████▌     | 717/1563 [00:15<00:16, 50.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  46%|████▋     | 723/1563 [00:15<00:16, 50.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  47%|████▋     | 729/1563 [00:15<00:16, 50.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  47%|████▋     | 735/1563 [00:16<00:16, 50.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  47%|████▋     | 741/1563 [00:16<00:16, 50.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  48%|████▊     | 747/1563 [00:16<00:16, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  48%|████▊     | 753/1563 [00:16<00:16, 49.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  49%|████▊     | 759/1563 [00:16<00:16, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  49%|████▉     | 765/1563 [00:16<00:15, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  49%|████▉     | 771/1563 [00:16<00:15, 50.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  50%|████▉     | 777/1563 [00:16<00:15, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  50%|█████     | 783/1563 [00:16<00:15, 49.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  50%|█████     | 788/1563 [00:17<00:15, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  51%|█████     | 794/1563 [00:17<00:15, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  51%|█████     | 799/1563 [00:17<00:15, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  51%|█████▏    | 804/1563 [00:17<00:15, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  52%|█████▏    | 809/1563 [00:17<00:15, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  52%|█████▏    | 814/1563 [00:17<00:15, 48.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  52%|█████▏    | 820/1563 [00:17<00:15, 49.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  53%|█████▎    | 826/1563 [00:17<00:14, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  53%|█████▎    | 831/1563 [00:17<00:14, 49.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  53%|█████▎    | 836/1563 [00:18<00:14, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  54%|█████▍    | 841/1563 [00:18<00:14, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  54%|█████▍    | 846/1563 [00:18<00:14, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  54%|█████▍    | 851/1563 [00:18<00:14, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  55%|█████▍    | 856/1563 [00:18<00:14, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  55%|█████▌    | 862/1563 [00:18<00:14, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  55%|█████▌    | 867/1563 [00:18<00:14, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  56%|█████▌    | 873/1563 [00:18<00:13, 49.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  56%|█████▌    | 879/1563 [00:18<00:13, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  57%|█████▋    | 885/1563 [00:19<00:13, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  57%|█████▋    | 890/1563 [00:19<00:13, 49.56it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  57%|█████▋    | 895/1563 [00:19<00:13, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  58%|█████▊    | 900/1563 [00:19<00:13, 49.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  58%|█████▊    | 906/1563 [00:19<00:13, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  58%|█████▊    | 911/1563 [00:19<00:13, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  59%|█████▊    | 916/1563 [00:19<00:13, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  59%|█████▉    | 921/1563 [00:19<00:13, 47.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  59%|█████▉    | 926/1563 [00:19<00:13, 48.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  60%|█████▉    | 931/1563 [00:19<00:12, 48.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  60%|█████▉    | 936/1563 [00:20<00:12, 48.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  60%|██████    | 941/1563 [00:20<00:12, 49.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  61%|██████    | 946/1563 [00:20<00:12, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  61%|██████    | 951/1563 [00:20<00:12, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  61%|██████    | 957/1563 [00:20<00:12, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 962/1563 [00:20<00:12, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 968/1563 [00:20<00:11, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 974/1563 [00:20<00:11, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 980/1563 [00:20<00:11, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 986/1563 [00:21<00:11, 49.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 992/1563 [00:21<00:11, 49.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  64%|██████▍   | 997/1563 [00:21<00:11, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  64%|██████▍   | 1002/1563 [00:21<00:11, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  64%|██████▍   | 1007/1563 [00:21<00:11, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  65%|██████▍   | 1012/1563 [00:21<00:11, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  65%|██████▌   | 1017/1563 [00:21<00:11, 49.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  65%|██████▌   | 1022/1563 [00:21<00:11, 48.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  66%|██████▌   | 1028/1563 [00:21<00:10, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  66%|██████▌   | 1033/1563 [00:22<00:10, 49.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  66%|██████▋   | 1038/1563 [00:22<00:10, 49.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1043/1563 [00:22<00:10, 48.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1048/1563 [00:22<00:10, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1053/1563 [00:22<00:10, 49.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1058/1563 [00:22<00:10, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1064/1563 [00:22<00:10, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1069/1563 [00:22<00:09, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  69%|██████▊   | 1074/1563 [00:22<00:09, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  69%|██████▉   | 1079/1563 [00:22<00:09, 48.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  69%|██████▉   | 1084/1563 [00:23<00:09, 48.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  70%|██████▉   | 1089/1563 [00:23<00:09, 48.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  70%|███████   | 1095/1563 [00:23<00:09, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  70%|███████   | 1100/1563 [00:23<00:09, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  71%|███████   | 1105/1563 [00:23<00:09, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  71%|███████   | 1111/1563 [00:23<00:09, 49.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  71%|███████▏  | 1116/1563 [00:23<00:09, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1121/1563 [00:23<00:08, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1126/1563 [00:23<00:08, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1132/1563 [00:24<00:08, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  73%|███████▎  | 1138/1563 [00:24<00:08, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  73%|███████▎  | 1144/1563 [00:24<00:08, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  74%|███████▎  | 1149/1563 [00:24<00:08, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  74%|███████▍  | 1154/1563 [00:24<00:08, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  74%|███████▍  | 1159/1563 [00:24<00:08, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  75%|███████▍  | 1165/1563 [00:24<00:08, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  75%|███████▍  | 1171/1563 [00:24<00:07, 49.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  75%|███████▌  | 1176/1563 [00:24<00:07, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1181/1563 [00:25<00:07, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1186/1563 [00:25<00:07, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1191/1563 [00:25<00:07, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1196/1563 [00:25<00:07, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1202/1563 [00:25<00:07, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1207/1563 [00:25<00:07, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1212/1563 [00:25<00:07, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1217/1563 [00:25<00:07, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1222/1563 [00:25<00:06, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  79%|███████▊  | 1227/1563 [00:25<00:06, 49.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  79%|███████▉  | 1232/1563 [00:26<00:06, 49.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  79%|███████▉  | 1238/1563 [00:26<00:06, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  80%|███████▉  | 1243/1563 [00:26<00:06, 48.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  80%|███████▉  | 1248/1563 [00:26<00:06, 48.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  80%|████████  | 1253/1563 [00:26<00:06, 49.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  80%|████████  | 1258/1563 [00:26<00:06, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  81%|████████  | 1263/1563 [00:26<00:06, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  81%|████████  | 1268/1563 [00:26<00:05, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  81%|████████▏ | 1273/1563 [00:26<00:05, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1278/1563 [00:27<00:05, 48.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1283/1563 [00:27<00:05, 48.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1288/1563 [00:27<00:05, 48.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1293/1563 [00:27<00:05, 49.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1298/1563 [00:27<00:05, 48.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1303/1563 [00:27<00:05, 48.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  84%|████████▎ | 1309/1563 [00:27<00:05, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  84%|████████▍ | 1314/1563 [00:27<00:05, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  84%|████████▍ | 1319/1563 [00:27<00:04, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  85%|████████▍ | 1324/1563 [00:27<00:04, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  85%|████████▌ | 1329/1563 [00:28<00:04, 49.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  85%|████████▌ | 1334/1563 [00:28<00:04, 49.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  86%|████████▌ | 1339/1563 [00:28<00:04, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  86%|████████▌ | 1344/1563 [00:28<00:04, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  86%|████████▋ | 1349/1563 [00:28<00:04, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1354/1563 [00:28<00:04, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1359/1563 [00:28<00:04, 49.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1364/1563 [00:28<00:04, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1369/1563 [00:28<00:03, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1375/1563 [00:28<00:03, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1381/1563 [00:29<00:03, 49.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  89%|████████▊ | 1386/1563 [00:29<00:03, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  89%|████████▉ | 1392/1563 [00:29<00:03, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  89%|████████▉ | 1397/1563 [00:29<00:03, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  90%|████████▉ | 1402/1563 [00:29<00:03, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  90%|█████████ | 1407/1563 [00:29<00:03, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  90%|█████████ | 1413/1563 [00:29<00:03, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  91%|█████████ | 1419/1563 [00:29<00:02, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  91%|█████████ | 1425/1563 [00:29<00:02, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1431/1563 [00:30<00:02, 49.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1436/1563 [00:30<00:02, 49.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1441/1563 [00:30<00:02, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1446/1563 [00:30<00:02, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1451/1563 [00:30<00:02, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1456/1563 [00:30<00:02, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1461/1563 [00:30<00:02, 49.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  94%|█████████▍| 1467/1563 [00:30<00:01, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  94%|█████████▍| 1472/1563 [00:30<00:01, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  95%|█████████▍| 1478/1563 [00:31<00:01, 49.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  95%|█████████▍| 1483/1563 [00:31<00:01, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  95%|█████████▌| 1488/1563 [00:31<00:01, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  96%|█████████▌| 1494/1563 [00:31<00:01, 49.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  96%|█████████▌| 1499/1563 [00:31<00:01, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  96%|█████████▌| 1504/1563 [00:31<00:01, 49.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1509/1563 [00:31<00:01, 49.56it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1514/1563 [00:31<00:01, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1519/1563 [00:31<00:00, 48.69it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1524/1563 [00:31<00:00, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1529/1563 [00:32<00:00, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1534/1563 [00:32<00:00, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1539/1563 [00:32<00:00, 48.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  99%|█████████▉| 1544/1563 [00:32<00:00, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  99%|█████████▉| 1549/1563 [00:32<00:00, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1:  99%|█████████▉| 1554/1563 [00:32<00:00, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass1: 100%|█████████▉| 1560/1563 [00:32<00:00, 49.75it/s][A
+                                                                                                      [AASA_SVRG_guard_restart tau=0.5 bs=32 seed=0:  25%|██▌       | 1/4 [00:48<02:24, 48.01s/it]
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   0%|          | 0/1563 [00:00<?, ?it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   0%|          | 5/1563 [00:00<00:33, 47.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   1%|          | 10/1563 [00:00<00:31, 48.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   1%|          | 15/1563 [00:00<00:31, 48.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   1%|▏         | 20/1563 [00:00<00:31, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   2%|▏         | 25/1563 [00:00<00:31, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   2%|▏         | 30/1563 [00:00<00:31, 48.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   2%|▏         | 36/1563 [00:00<00:30, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   3%|▎         | 41/1563 [00:00<00:30, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   3%|▎         | 46/1563 [00:00<00:30, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   3%|▎         | 51/1563 [00:01<00:30, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   4%|▎         | 56/1563 [00:01<00:30, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   4%|▍         | 61/1563 [00:01<00:30, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   4%|▍         | 66/1563 [00:01<00:30, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   5%|▍         | 71/1563 [00:01<00:30, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   5%|▍         | 77/1563 [00:01<00:29, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   5%|▌         | 82/1563 [00:01<00:30, 49.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   6%|▌         | 87/1563 [00:01<00:30, 48.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   6%|▌         | 92/1563 [00:01<00:30, 48.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   6%|▌         | 97/1563 [00:01<00:30, 48.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   7%|▋         | 102/1563 [00:02<00:30, 48.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   7%|▋         | 107/1563 [00:02<00:30, 48.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   7%|▋         | 112/1563 [00:02<00:29, 48.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   7%|▋         | 117/1563 [00:02<00:30, 48.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   8%|▊         | 122/1563 [00:02<00:29, 48.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   8%|▊         | 127/1563 [00:02<00:29, 48.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   9%|▊         | 133/1563 [00:02<00:29, 48.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   9%|▉         | 138/1563 [00:02<00:29, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   9%|▉         | 143/1563 [00:02<00:29, 48.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:   9%|▉         | 148/1563 [00:03<00:28, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  10%|▉         | 153/1563 [00:03<00:28, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  10%|█         | 158/1563 [00:03<00:28, 49.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  10%|█         | 163/1563 [00:03<00:28, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  11%|█         | 169/1563 [00:03<00:27, 49.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  11%|█         | 175/1563 [00:03<00:27, 50.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  12%|█▏        | 181/1563 [00:03<00:27, 50.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  12%|█▏        | 187/1563 [00:03<00:27, 50.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  12%|█▏        | 193/1563 [00:03<00:27, 49.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  13%|█▎        | 198/1563 [00:04<00:27, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  13%|█▎        | 204/1563 [00:04<00:27, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  13%|█▎        | 210/1563 [00:04<00:27, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  14%|█▍        | 216/1563 [00:04<00:26, 50.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  14%|█▍        | 222/1563 [00:04<00:26, 50.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  15%|█▍        | 228/1563 [00:04<00:26, 50.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  15%|█▍        | 234/1563 [00:04<00:26, 50.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  15%|█▌        | 240/1563 [00:04<00:26, 50.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  16%|█▌        | 246/1563 [00:04<00:26, 50.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  16%|█▌        | 252/1563 [00:05<00:25, 50.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  17%|█▋        | 258/1563 [00:05<00:25, 50.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  17%|█▋        | 264/1563 [00:05<00:26, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  17%|█▋        | 269/1563 [00:05<00:26, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  18%|█▊        | 274/1563 [00:05<00:26, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  18%|█▊        | 279/1563 [00:05<00:26, 49.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  18%|█▊        | 285/1563 [00:05<00:25, 49.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  19%|█▊        | 290/1563 [00:05<00:25, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  19%|█▉        | 295/1563 [00:05<00:25, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  19%|█▉        | 300/1563 [00:06<00:25, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  20%|█▉        | 305/1563 [00:06<00:25, 48.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  20%|█▉        | 310/1563 [00:06<00:25, 48.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  20%|██        | 315/1563 [00:06<00:25, 48.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  21%|██        | 321/1563 [00:06<00:25, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  21%|██        | 326/1563 [00:06<00:25, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  21%|██        | 331/1563 [00:06<00:25, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  21%|██▏       | 336/1563 [00:06<00:24, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  22%|██▏       | 342/1563 [00:06<00:24, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  22%|██▏       | 348/1563 [00:07<00:24, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  23%|██▎       | 353/1563 [00:07<00:24, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  23%|██▎       | 358/1563 [00:07<00:24, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  23%|██▎       | 364/1563 [00:07<00:23, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  24%|██▎       | 370/1563 [00:07<00:23, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  24%|██▍       | 375/1563 [00:07<00:23, 49.69it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  24%|██▍       | 380/1563 [00:07<00:23, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  25%|██▍       | 385/1563 [00:07<00:24, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  25%|██▍       | 390/1563 [00:07<00:23, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  25%|██▌       | 395/1563 [00:07<00:23, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  26%|██▌       | 400/1563 [00:08<00:23, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  26%|██▌       | 405/1563 [00:08<00:23, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  26%|██▌       | 410/1563 [00:08<00:23, 49.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  27%|██▋       | 415/1563 [00:08<00:23, 48.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  27%|██▋       | 420/1563 [00:08<00:23, 48.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  27%|██▋       | 426/1563 [00:08<00:23, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  28%|██▊       | 432/1563 [00:08<00:22, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  28%|██▊       | 437/1563 [00:08<00:22, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  28%|██▊       | 442/1563 [00:08<00:22, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  29%|██▊       | 447/1563 [00:09<00:22, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  29%|██▉       | 452/1563 [00:09<00:22, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  29%|██▉       | 458/1563 [00:09<00:22, 49.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  30%|██▉       | 464/1563 [00:09<00:21, 50.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  30%|███       | 470/1563 [00:09<00:21, 50.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  30%|███       | 476/1563 [00:09<00:21, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  31%|███       | 482/1563 [00:09<00:21, 50.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  31%|███       | 488/1563 [00:09<00:21, 50.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  32%|███▏      | 494/1563 [00:09<00:21, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  32%|███▏      | 500/1563 [00:10<00:21, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  32%|███▏      | 505/1563 [00:10<00:21, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  33%|███▎      | 510/1563 [00:10<00:21, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  33%|███▎      | 515/1563 [00:10<00:21, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  33%|███▎      | 520/1563 [00:10<00:21, 48.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  34%|███▎      | 525/1563 [00:10<00:21, 47.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  34%|███▍      | 530/1563 [00:10<00:21, 47.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  34%|███▍      | 535/1563 [00:10<00:21, 48.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  35%|███▍      | 540/1563 [00:10<00:21, 48.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  35%|███▍      | 545/1563 [00:11<00:20, 48.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  35%|███▌      | 550/1563 [00:11<00:20, 48.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  36%|███▌      | 556/1563 [00:11<00:20, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  36%|███▌      | 562/1563 [00:11<00:20, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  36%|███▋      | 567/1563 [00:11<00:20, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  37%|███▋      | 572/1563 [00:11<00:20, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  37%|███▋      | 577/1563 [00:11<00:20, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  37%|███▋      | 583/1563 [00:11<00:19, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  38%|███▊      | 588/1563 [00:11<00:19, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  38%|███▊      | 593/1563 [00:12<00:19, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  38%|███▊      | 598/1563 [00:12<00:19, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  39%|███▊      | 604/1563 [00:12<00:19, 49.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  39%|███▉      | 610/1563 [00:12<00:19, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  39%|███▉      | 616/1563 [00:12<00:18, 50.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  40%|███▉      | 622/1563 [00:12<00:18, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  40%|████      | 628/1563 [00:12<00:18, 49.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  40%|████      | 633/1563 [00:12<00:18, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  41%|████      | 638/1563 [00:12<00:18, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  41%|████      | 644/1563 [00:13<00:18, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  42%|████▏     | 649/1563 [00:13<00:18, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  42%|████▏     | 655/1563 [00:13<00:18, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  42%|████▏     | 661/1563 [00:13<00:18, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  43%|████▎     | 667/1563 [00:13<00:17, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  43%|████▎     | 673/1563 [00:13<00:17, 50.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  43%|████▎     | 679/1563 [00:13<00:17, 50.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  44%|████▍     | 685/1563 [00:13<00:17, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  44%|████▍     | 691/1563 [00:13<00:17, 50.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  45%|████▍     | 697/1563 [00:14<00:17, 50.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  45%|████▍     | 703/1563 [00:14<00:17, 50.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  45%|████▌     | 709/1563 [00:14<00:16, 50.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  46%|████▌     | 715/1563 [00:14<00:16, 50.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  46%|████▌     | 721/1563 [00:14<00:16, 50.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  47%|████▋     | 727/1563 [00:14<00:16, 50.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  47%|████▋     | 733/1563 [00:14<00:16, 50.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  47%|████▋     | 739/1563 [00:14<00:16, 49.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  48%|████▊     | 744/1563 [00:15<00:16, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  48%|████▊     | 749/1563 [00:15<00:16, 48.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  48%|████▊     | 754/1563 [00:15<00:16, 48.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  49%|████▊     | 759/1563 [00:15<00:16, 48.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  49%|████▉     | 764/1563 [00:15<00:16, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  49%|████▉     | 769/1563 [00:15<00:16, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  50%|████▉     | 774/1563 [00:15<00:15, 49.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  50%|████▉     | 779/1563 [00:15<00:15, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  50%|█████     | 784/1563 [00:15<00:15, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  50%|█████     | 789/1563 [00:15<00:15, 48.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  51%|█████     | 794/1563 [00:16<00:15, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  51%|█████     | 800/1563 [00:16<00:15, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 805/1563 [00:16<00:15, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 810/1563 [00:16<00:15, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 815/1563 [00:16<00:15, 49.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 820/1563 [00:16<00:15, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  53%|█████▎    | 826/1563 [00:16<00:14, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  53%|█████▎    | 832/1563 [00:16<00:14, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  54%|█████▎    | 837/1563 [00:16<00:14, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  54%|█████▍    | 842/1563 [00:17<00:14, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  54%|█████▍    | 847/1563 [00:17<00:14, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  55%|█████▍    | 852/1563 [00:17<00:14, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  55%|█████▍    | 857/1563 [00:17<00:14, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  55%|█████▌    | 862/1563 [00:17<00:14, 48.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  56%|█████▌    | 868/1563 [00:17<00:13, 49.69it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  56%|█████▌    | 874/1563 [00:17<00:13, 50.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  56%|█████▋    | 880/1563 [00:17<00:13, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 886/1563 [00:17<00:13, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 891/1563 [00:18<00:13, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 897/1563 [00:18<00:13, 49.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  58%|█████▊    | 903/1563 [00:18<00:13, 50.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  58%|█████▊    | 909/1563 [00:18<00:12, 50.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  59%|█████▊    | 915/1563 [00:18<00:12, 50.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  59%|█████▉    | 921/1563 [00:18<00:12, 50.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  59%|█████▉    | 927/1563 [00:18<00:12, 50.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  60%|█████▉    | 933/1563 [00:18<00:12, 50.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  60%|██████    | 939/1563 [00:18<00:12, 50.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  60%|██████    | 945/1563 [00:19<00:12, 50.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  61%|██████    | 951/1563 [00:19<00:12, 50.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  61%|██████    | 957/1563 [00:19<00:11, 50.56it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 963/1563 [00:19<00:11, 50.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 969/1563 [00:19<00:11, 50.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 975/1563 [00:19<00:11, 49.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 980/1563 [00:19<00:11, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 985/1563 [00:19<00:11, 49.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 990/1563 [00:19<00:11, 49.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  64%|██████▎   | 995/1563 [00:20<00:11, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  64%|██████▍   | 1000/1563 [00:20<00:11, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  64%|██████▍   | 1005/1563 [00:20<00:11, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  65%|██████▍   | 1010/1563 [00:20<00:11, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  65%|██████▍   | 1015/1563 [00:20<00:11, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  65%|██████▌   | 1020/1563 [00:20<00:11, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1025/1563 [00:20<00:10, 48.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1030/1563 [00:20<00:10, 48.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1035/1563 [00:20<00:10, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1040/1563 [00:21<00:10, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1045/1563 [00:21<00:10, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1050/1563 [00:21<00:10, 49.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1055/1563 [00:21<00:10, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  68%|██████▊   | 1060/1563 [00:21<00:10, 48.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  68%|██████▊   | 1065/1563 [00:21<00:10, 48.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  69%|██████▊   | 1071/1563 [00:21<00:09, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1076/1563 [00:21<00:09, 48.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1081/1563 [00:21<00:09, 48.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1086/1563 [00:21<00:09, 48.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  70%|██████▉   | 1091/1563 [00:22<00:09, 48.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  70%|███████   | 1096/1563 [00:22<00:09, 47.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  71%|███████   | 1102/1563 [00:22<00:09, 48.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  71%|███████   | 1107/1563 [00:22<00:09, 48.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  71%|███████   | 1112/1563 [00:22<00:09, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  71%|███████▏  | 1117/1563 [00:22<00:09, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1122/1563 [00:22<00:08, 49.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1127/1563 [00:22<00:08, 49.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1133/1563 [00:22<00:08, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  73%|███████▎  | 1139/1563 [00:23<00:08, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  73%|███████▎  | 1144/1563 [00:23<00:08, 49.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  74%|███████▎  | 1150/1563 [00:23<00:08, 49.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  74%|███████▍  | 1155/1563 [00:23<00:08, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  74%|███████▍  | 1160/1563 [00:23<00:08, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  75%|███████▍  | 1165/1563 [00:23<00:07, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  75%|███████▍  | 1170/1563 [00:23<00:07, 49.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  75%|███████▌  | 1176/1563 [00:23<00:07, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  76%|███████▌  | 1181/1563 [00:23<00:07, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  76%|███████▌  | 1186/1563 [00:23<00:07, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  76%|███████▌  | 1191/1563 [00:24<00:07, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1196/1563 [00:24<00:07, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1201/1563 [00:24<00:07, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1207/1563 [00:24<00:07, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1212/1563 [00:24<00:07, 48.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1217/1563 [00:24<00:07, 47.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1222/1563 [00:24<00:07, 48.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  79%|███████▊  | 1227/1563 [00:24<00:06, 48.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  79%|███████▉  | 1232/1563 [00:24<00:06, 48.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  79%|███████▉  | 1237/1563 [00:25<00:06, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  79%|███████▉  | 1242/1563 [00:25<00:06, 48.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  80%|███████▉  | 1247/1563 [00:25<00:06, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  80%|████████  | 1252/1563 [00:25<00:06, 48.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  80%|████████  | 1257/1563 [00:25<00:06, 48.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  81%|████████  | 1262/1563 [00:25<00:06, 48.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  81%|████████  | 1267/1563 [00:25<00:06, 48.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  81%|████████▏ | 1272/1563 [00:25<00:05, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1277/1563 [00:25<00:05, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1282/1563 [00:25<00:05, 48.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1288/1563 [00:26<00:05, 49.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1293/1563 [00:26<00:05, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1298/1563 [00:26<00:05, 48.56it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1303/1563 [00:26<00:05, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  84%|████████▎ | 1308/1563 [00:26<00:05, 47.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  84%|████████▍ | 1314/1563 [00:26<00:05, 48.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  84%|████████▍ | 1319/1563 [00:26<00:05, 48.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  85%|████████▍ | 1324/1563 [00:26<00:04, 48.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  85%|████████▌ | 1329/1563 [00:26<00:04, 48.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  85%|████████▌ | 1334/1563 [00:27<00:04, 49.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  86%|████████▌ | 1339/1563 [00:27<00:04, 48.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  86%|████████▌ | 1345/1563 [00:27<00:04, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  86%|████████▋ | 1351/1563 [00:27<00:04, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  87%|████████▋ | 1356/1563 [00:27<00:04, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  87%|████████▋ | 1362/1563 [00:27<00:04, 50.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1368/1563 [00:27<00:03, 50.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1374/1563 [00:27<00:03, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1380/1563 [00:27<00:03, 50.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  89%|████████▊ | 1386/1563 [00:28<00:03, 50.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  89%|████████▉ | 1392/1563 [00:28<00:03, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  89%|████████▉ | 1398/1563 [00:28<00:03, 49.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  90%|████████▉ | 1403/1563 [00:28<00:03, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  90%|█████████ | 1408/1563 [00:28<00:03, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  90%|█████████ | 1414/1563 [00:28<00:03, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  91%|█████████ | 1419/1563 [00:28<00:02, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  91%|█████████ | 1424/1563 [00:28<00:02, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  91%|█████████▏| 1429/1563 [00:28<00:02, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1434/1563 [00:29<00:02, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1439/1563 [00:29<00:02, 49.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1444/1563 [00:29<00:02, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  93%|█████████▎| 1449/1563 [00:29<00:02, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  93%|█████████▎| 1454/1563 [00:29<00:02, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  93%|█████████▎| 1460/1563 [00:29<00:02, 49.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  94%|█████████▍| 1466/1563 [00:29<00:01, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  94%|█████████▍| 1472/1563 [00:29<00:01, 49.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  94%|█████████▍| 1477/1563 [00:29<00:01, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  95%|█████████▍| 1483/1563 [00:30<00:01, 50.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  95%|█████████▌| 1489/1563 [00:30<00:01, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  96%|█████████▌| 1495/1563 [00:30<00:01, 49.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  96%|█████████▌| 1500/1563 [00:30<00:01, 49.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  96%|█████████▋| 1505/1563 [00:30<00:01, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  97%|█████████▋| 1511/1563 [00:30<00:01, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  97%|█████████▋| 1516/1563 [00:30<00:00, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  97%|█████████▋| 1521/1563 [00:30<00:00, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  98%|█████████▊| 1527/1563 [00:30<00:00, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  98%|█████████▊| 1533/1563 [00:31<00:00, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  98%|█████████▊| 1539/1563 [00:31<00:00, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  99%|█████████▉| 1545/1563 [00:31<00:00, 50.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2:  99%|█████████▉| 1551/1563 [00:31<00:00, 50.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2: 100%|█████████▉| 1557/1563 [00:31<00:00, 50.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass2: 100%|██████████| 1563/1563 [00:31<00:00, 50.66it/s][A
+                                                                                                      [AASA_SVRG_guard_restart tau=0.5 bs=32 seed=0:  50%|█████     | 2/4 [01:34<01:34, 47.27s/it]
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   0%|          | 0/1563 [00:00<?, ?it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   0%|          | 6/1563 [00:00<00:30, 50.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   1%|          | 12/1563 [00:00<00:30, 50.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   1%|          | 18/1563 [00:00<00:30, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   2%|▏         | 24/1563 [00:00<00:30, 50.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   2%|▏         | 30/1563 [00:00<00:30, 50.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   2%|▏         | 36/1563 [00:00<00:30, 50.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   3%|▎         | 42/1563 [00:00<00:30, 50.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   3%|▎         | 48/1563 [00:00<00:30, 50.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   3%|▎         | 54/1563 [00:01<00:30, 50.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   4%|▍         | 60/1563 [00:01<00:29, 50.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   4%|▍         | 66/1563 [00:01<00:30, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   5%|▍         | 72/1563 [00:01<00:29, 49.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   5%|▍         | 77/1563 [00:01<00:29, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   5%|▌         | 83/1563 [00:01<00:29, 49.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   6%|▌         | 88/1563 [00:01<00:30, 48.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   6%|▌         | 93/1563 [00:01<00:30, 48.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   6%|▋         | 98/1563 [00:01<00:30, 48.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   7%|▋         | 104/1563 [00:02<00:29, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   7%|▋         | 110/1563 [00:02<00:29, 49.86it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   7%|▋         | 116/1563 [00:02<00:28, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   8%|▊         | 122/1563 [00:02<00:28, 50.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   8%|▊         | 128/1563 [00:02<00:28, 50.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   9%|▊         | 134/1563 [00:02<00:28, 50.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   9%|▉         | 140/1563 [00:02<00:28, 50.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:   9%|▉         | 146/1563 [00:02<00:28, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  10%|▉         | 152/1563 [00:03<00:28, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  10%|█         | 158/1563 [00:03<00:28, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  10%|█         | 164/1563 [00:03<00:28, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  11%|█         | 169/1563 [00:03<00:28, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  11%|█         | 174/1563 [00:03<00:28, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  12%|█▏        | 180/1563 [00:03<00:27, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  12%|█▏        | 186/1563 [00:03<00:27, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  12%|█▏        | 192/1563 [00:03<00:27, 49.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  13%|█▎        | 197/1563 [00:03<00:27, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  13%|█▎        | 202/1563 [00:04<00:27, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  13%|█▎        | 207/1563 [00:04<00:27, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  14%|█▎        | 212/1563 [00:04<00:27, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  14%|█▍        | 217/1563 [00:04<00:27, 49.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  14%|█▍        | 222/1563 [00:04<00:27, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  15%|█▍        | 227/1563 [00:04<00:27, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  15%|█▍        | 232/1563 [00:04<00:26, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  15%|█▌        | 237/1563 [00:04<00:26, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  15%|█▌        | 242/1563 [00:04<00:26, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  16%|█▌        | 247/1563 [00:04<00:26, 49.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  16%|█▌        | 253/1563 [00:05<00:26, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  17%|█▋        | 258/1563 [00:05<00:26, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  17%|█▋        | 263/1563 [00:05<00:26, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  17%|█▋        | 268/1563 [00:05<00:26, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  17%|█▋        | 273/1563 [00:05<00:26, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  18%|█▊        | 278/1563 [00:05<00:26, 49.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  18%|█▊        | 283/1563 [00:05<00:25, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  18%|█▊        | 289/1563 [00:05<00:25, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  19%|█▉        | 294/1563 [00:05<00:25, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  19%|█▉        | 299/1563 [00:06<00:25, 49.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  19%|█▉        | 304/1563 [00:06<00:25, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  20%|█▉        | 309/1563 [00:06<00:25, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  20%|██        | 314/1563 [00:06<00:25, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  20%|██        | 319/1563 [00:06<00:25, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  21%|██        | 324/1563 [00:06<00:25, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  21%|██        | 329/1563 [00:06<00:25, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  21%|██▏       | 335/1563 [00:06<00:24, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  22%|██▏       | 340/1563 [00:06<00:24, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  22%|██▏       | 346/1563 [00:06<00:24, 49.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  23%|██▎       | 352/1563 [00:07<00:24, 50.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  23%|██▎       | 358/1563 [00:07<00:24, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  23%|██▎       | 363/1563 [00:07<00:24, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  24%|██▎       | 368/1563 [00:07<00:24, 49.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  24%|██▍       | 373/1563 [00:07<00:24, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  24%|██▍       | 378/1563 [00:07<00:23, 49.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  25%|██▍       | 383/1563 [00:07<00:23, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  25%|██▍       | 388/1563 [00:07<00:23, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  25%|██▌       | 394/1563 [00:07<00:23, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  26%|██▌       | 400/1563 [00:08<00:23, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  26%|██▌       | 405/1563 [00:08<00:23, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  26%|██▌       | 410/1563 [00:08<00:23, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  27%|██▋       | 416/1563 [00:08<00:23, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  27%|██▋       | 421/1563 [00:08<00:23, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  27%|██▋       | 427/1563 [00:08<00:22, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  28%|██▊       | 433/1563 [00:08<00:22, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  28%|██▊       | 439/1563 [00:08<00:22, 50.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  28%|██▊       | 445/1563 [00:08<00:22, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  29%|██▉       | 450/1563 [00:09<00:22, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  29%|██▉       | 456/1563 [00:09<00:22, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  29%|██▉       | 461/1563 [00:09<00:22, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  30%|██▉       | 467/1563 [00:09<00:21, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  30%|███       | 473/1563 [00:09<00:21, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  31%|███       | 479/1563 [00:09<00:21, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  31%|███       | 485/1563 [00:09<00:21, 50.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  31%|███▏      | 491/1563 [00:09<00:21, 50.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  32%|███▏      | 497/1563 [00:10<00:21, 50.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  32%|███▏      | 503/1563 [00:10<00:20, 50.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  33%|███▎      | 509/1563 [00:10<00:20, 50.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  33%|███▎      | 515/1563 [00:10<00:20, 50.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  33%|███▎      | 521/1563 [00:10<00:20, 50.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  34%|███▎      | 527/1563 [00:10<00:20, 50.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  34%|███▍      | 533/1563 [00:10<00:20, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  34%|███▍      | 539/1563 [00:10<00:20, 50.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  35%|███▍      | 545/1563 [00:10<00:20, 50.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  35%|███▌      | 551/1563 [00:11<00:20, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  36%|███▌      | 557/1563 [00:11<00:20, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  36%|███▌      | 563/1563 [00:11<00:20, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  36%|███▋      | 568/1563 [00:11<00:19, 49.86it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  37%|███▋      | 574/1563 [00:11<00:19, 50.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  37%|███▋      | 580/1563 [00:11<00:19, 50.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  37%|███▋      | 586/1563 [00:11<00:19, 50.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  38%|███▊      | 592/1563 [00:11<00:19, 50.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  38%|███▊      | 598/1563 [00:12<00:19, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  39%|███▊      | 604/1563 [00:12<00:19, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  39%|███▉      | 610/1563 [00:12<00:19, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  39%|███▉      | 616/1563 [00:12<00:19, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  40%|███▉      | 621/1563 [00:12<00:19, 48.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  40%|████      | 626/1563 [00:12<00:20, 46.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  40%|████      | 631/1563 [00:12<00:20, 45.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  41%|████      | 636/1563 [00:12<00:20, 45.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  41%|████      | 641/1563 [00:12<00:20, 44.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  41%|████▏     | 646/1563 [00:13<00:20, 43.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  42%|████▏     | 651/1563 [00:13<00:21, 42.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  42%|████▏     | 656/1563 [00:13<00:21, 42.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  42%|████▏     | 661/1563 [00:13<00:21, 42.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  43%|████▎     | 666/1563 [00:13<00:20, 43.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  43%|████▎     | 671/1563 [00:13<00:20, 43.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  43%|████▎     | 676/1563 [00:13<00:21, 41.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  44%|████▎     | 681/1563 [00:13<00:21, 41.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  44%|████▍     | 686/1563 [00:14<00:20, 41.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  44%|████▍     | 691/1563 [00:14<00:19, 43.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  45%|████▍     | 697/1563 [00:14<00:18, 45.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  45%|████▍     | 702/1563 [00:14<00:18, 46.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  45%|████▌     | 707/1563 [00:14<00:18, 47.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  46%|████▌     | 713/1563 [00:14<00:17, 48.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  46%|████▌     | 718/1563 [00:14<00:17, 48.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  46%|████▋     | 723/1563 [00:14<00:17, 48.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  47%|████▋     | 729/1563 [00:14<00:16, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  47%|████▋     | 735/1563 [00:15<00:16, 49.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  47%|████▋     | 741/1563 [00:15<00:16, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  48%|████▊     | 746/1563 [00:15<00:16, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  48%|████▊     | 752/1563 [00:15<00:16, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  48%|████▊     | 758/1563 [00:15<00:16, 49.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  49%|████▉     | 764/1563 [00:15<00:15, 50.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  49%|████▉     | 770/1563 [00:15<00:15, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  50%|████▉     | 775/1563 [00:15<00:15, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  50%|████▉     | 780/1563 [00:15<00:15, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  50%|█████     | 785/1563 [00:16<00:15, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  51%|█████     | 790/1563 [00:16<00:15, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  51%|█████     | 795/1563 [00:16<00:15, 48.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  51%|█████     | 800/1563 [00:16<00:15, 48.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  52%|█████▏    | 805/1563 [00:16<00:15, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  52%|█████▏    | 811/1563 [00:16<00:15, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  52%|█████▏    | 817/1563 [00:16<00:15, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 823/1563 [00:16<00:14, 49.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 828/1563 [00:16<00:14, 49.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 833/1563 [00:16<00:14, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  54%|█████▎    | 838/1563 [00:17<00:14, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  54%|█████▍    | 843/1563 [00:17<00:14, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  54%|█████▍    | 848/1563 [00:17<00:14, 49.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  55%|█████▍    | 853/1563 [00:17<00:14, 48.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  55%|█████▍    | 858/1563 [00:17<00:14, 49.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  55%|█████▌    | 863/1563 [00:17<00:14, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  56%|█████▌    | 869/1563 [00:17<00:13, 49.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  56%|█████▌    | 874/1563 [00:17<00:13, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  56%|█████▋    | 880/1563 [00:17<00:13, 49.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 886/1563 [00:18<00:13, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 891/1563 [00:18<00:13, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 896/1563 [00:18<00:13, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 902/1563 [00:18<00:13, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 908/1563 [00:18<00:13, 50.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 914/1563 [00:18<00:12, 50.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  59%|█████▉    | 920/1563 [00:18<00:12, 50.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  59%|█████▉    | 926/1563 [00:18<00:12, 50.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  60%|█████▉    | 932/1563 [00:18<00:12, 50.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  60%|██████    | 938/1563 [00:19<00:12, 50.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  60%|██████    | 944/1563 [00:19<00:12, 50.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  61%|██████    | 950/1563 [00:19<00:12, 50.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  61%|██████    | 956/1563 [00:19<00:11, 50.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 962/1563 [00:19<00:11, 50.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 968/1563 [00:19<00:11, 49.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 974/1563 [00:19<00:11, 50.11it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 980/1563 [00:19<00:11, 50.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 986/1563 [00:20<00:11, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 992/1563 [00:20<00:11, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  64%|██████▍   | 998/1563 [00:20<00:11, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  64%|██████▍   | 1004/1563 [00:20<00:11, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  65%|██████▍   | 1009/1563 [00:20<00:11, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  65%|██████▍   | 1014/1563 [00:20<00:11, 49.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  65%|██████▌   | 1020/1563 [00:20<00:10, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  66%|██████▌   | 1025/1563 [00:20<00:10, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  66%|██████▌   | 1030/1563 [00:20<00:10, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  66%|██████▌   | 1035/1563 [00:21<00:10, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1041/1563 [00:21<00:10, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1046/1563 [00:21<00:10, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1051/1563 [00:21<00:10, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1056/1563 [00:21<00:10, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1061/1563 [00:21<00:10, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1066/1563 [00:21<00:10, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  69%|██████▊   | 1071/1563 [00:21<00:10, 48.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  69%|██████▉   | 1076/1563 [00:21<00:10, 45.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  69%|██████▉   | 1081/1563 [00:22<00:10, 44.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  69%|██████▉   | 1086/1563 [00:22<00:11, 43.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  70%|██████▉   | 1091/1563 [00:22<00:11, 42.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  70%|███████   | 1096/1563 [00:22<00:11, 42.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  70%|███████   | 1101/1563 [00:22<00:10, 42.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  71%|███████   | 1106/1563 [00:22<00:10, 42.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  71%|███████   | 1111/1563 [00:22<00:10, 42.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  71%|███████▏  | 1116/1563 [00:22<00:10, 42.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1121/1563 [00:22<00:10, 42.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1126/1563 [00:23<00:10, 42.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1131/1563 [00:23<00:10, 42.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1136/1563 [00:23<00:10, 42.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1141/1563 [00:23<00:09, 43.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1147/1563 [00:23<00:09, 45.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  74%|███████▍  | 1153/1563 [00:23<00:08, 47.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  74%|███████▍  | 1158/1563 [00:23<00:08, 47.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  74%|███████▍  | 1163/1563 [00:23<00:08, 48.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  75%|███████▍  | 1168/1563 [00:23<00:08, 48.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  75%|███████▌  | 1173/1563 [00:24<00:08, 47.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  75%|███████▌  | 1178/1563 [00:24<00:08, 47.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  76%|███████▌  | 1183/1563 [00:24<00:07, 48.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  76%|███████▌  | 1188/1563 [00:24<00:07, 48.69it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  76%|███████▋  | 1193/1563 [00:24<00:07, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1198/1563 [00:24<00:07, 49.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1203/1563 [00:24<00:07, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1208/1563 [00:24<00:07, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1213/1563 [00:24<00:07, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1219/1563 [00:25<00:06, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1225/1563 [00:25<00:06, 49.94it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1231/1563 [00:25<00:06, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1237/1563 [00:25<00:06, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1242/1563 [00:25<00:06, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  80%|███████▉  | 1248/1563 [00:25<00:06, 50.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  80%|████████  | 1254/1563 [00:25<00:06, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  81%|████████  | 1260/1563 [00:25<00:06, 50.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  81%|████████  | 1266/1563 [00:25<00:05, 50.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  81%|████████▏ | 1272/1563 [00:26<00:05, 49.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1277/1563 [00:26<00:05, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1282/1563 [00:26<00:05, 49.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1287/1563 [00:26<00:05, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1292/1563 [00:26<00:05, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1298/1563 [00:26<00:05, 49.56it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1304/1563 [00:26<00:05, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  84%|████████▎ | 1309/1563 [00:26<00:05, 49.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  84%|████████▍ | 1314/1563 [00:26<00:05, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  84%|████████▍ | 1320/1563 [00:27<00:04, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  85%|████████▍ | 1326/1563 [00:27<00:04, 50.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  85%|████████▌ | 1332/1563 [00:27<00:04, 50.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  86%|████████▌ | 1338/1563 [00:27<00:04, 50.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  86%|████████▌ | 1344/1563 [00:27<00:04, 49.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  86%|████████▋ | 1349/1563 [00:27<00:04, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1354/1563 [00:27<00:04, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1359/1563 [00:27<00:04, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1365/1563 [00:27<00:03, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1370/1563 [00:28<00:03, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1375/1563 [00:28<00:03, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1380/1563 [00:28<00:03, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  89%|████████▊ | 1385/1563 [00:28<00:03, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  89%|████████▉ | 1390/1563 [00:28<00:03, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  89%|████████▉ | 1395/1563 [00:28<00:03, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  90%|████████▉ | 1401/1563 [00:28<00:03, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  90%|████████▉ | 1406/1563 [00:28<00:03, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  90%|█████████ | 1411/1563 [00:28<00:03, 49.62it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  91%|█████████ | 1416/1563 [00:28<00:02, 49.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  91%|█████████ | 1421/1563 [00:29<00:02, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  91%|█████████ | 1426/1563 [00:29<00:02, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1431/1563 [00:29<00:02, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1436/1563 [00:29<00:02, 49.47it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1442/1563 [00:29<00:02, 49.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1447/1563 [00:29<00:02, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1452/1563 [00:29<00:02, 49.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1458/1563 [00:29<00:02, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  94%|█████████▎| 1464/1563 [00:29<00:01, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  94%|█████████▍| 1470/1563 [00:30<00:01, 50.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  94%|█████████▍| 1476/1563 [00:30<00:01, 50.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  95%|█████████▍| 1482/1563 [00:30<00:01, 50.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  95%|█████████▌| 1488/1563 [00:30<00:01, 50.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  96%|█████████▌| 1493/1563 [00:30<00:01, 49.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  96%|█████████▌| 1498/1563 [00:30<00:01, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  96%|█████████▌| 1503/1563 [00:30<00:01, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  96%|█████████▋| 1508/1563 [00:30<00:01, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1513/1563 [00:30<00:01, 49.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1518/1563 [00:31<00:00, 49.07it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1523/1563 [00:31<00:00, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1528/1563 [00:31<00:00, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1533/1563 [00:31<00:00, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1538/1563 [00:31<00:00, 49.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  99%|█████████▉| 1544/1563 [00:31<00:00, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  99%|█████████▉| 1549/1563 [00:31<00:00, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3:  99%|█████████▉| 1554/1563 [00:31<00:00, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass3: 100%|█████████▉| 1560/1563 [00:31<00:00, 50.09it/s][A
+                                                                                                      [AASA_SVRG_guard_restart tau=0.5 bs=32 seed=0:  75%|███████▌  | 3/4 [02:06<00:40, 40.29s/it]
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   0%|          | 0/1563 [00:00<?, ?it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   0%|          | 5/1563 [00:00<00:31, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   1%|          | 10/1563 [00:00<00:31, 49.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   1%|          | 16/1563 [00:00<00:30, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   1%|▏         | 22/1563 [00:00<00:30, 49.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   2%|▏         | 28/1563 [00:00<00:30, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   2%|▏         | 34/1563 [00:00<00:30, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   3%|▎         | 40/1563 [00:00<00:30, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   3%|▎         | 46/1563 [00:00<00:30, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   3%|▎         | 52/1563 [00:01<00:30, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   4%|▎         | 57/1563 [00:01<00:30, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   4%|▍         | 62/1563 [00:01<00:30, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   4%|▍         | 67/1563 [00:01<00:30, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   5%|▍         | 72/1563 [00:01<00:30, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   5%|▍         | 78/1563 [00:01<00:29, 49.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   5%|▌         | 83/1563 [00:01<00:29, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   6%|▌         | 89/1563 [00:01<00:29, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   6%|▌         | 94/1563 [00:01<00:29, 49.82it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   6%|▋         | 100/1563 [00:02<00:29, 50.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   7%|▋         | 106/1563 [00:02<00:29, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   7%|▋         | 112/1563 [00:02<00:28, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   8%|▊         | 118/1563 [00:02<00:29, 49.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   8%|▊         | 124/1563 [00:02<00:28, 49.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   8%|▊         | 130/1563 [00:02<00:28, 50.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   9%|▊         | 136/1563 [00:02<00:28, 50.45it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   9%|▉         | 142/1563 [00:02<00:28, 50.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:   9%|▉         | 148/1563 [00:02<00:28, 50.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  10%|▉         | 154/1563 [00:03<00:27, 50.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  10%|█         | 160/1563 [00:03<00:28, 49.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  11%|█         | 165/1563 [00:03<00:28, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  11%|█         | 170/1563 [00:03<00:28, 49.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  11%|█▏        | 176/1563 [00:03<00:27, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  12%|█▏        | 181/1563 [00:03<00:27, 49.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  12%|█▏        | 187/1563 [00:03<00:27, 49.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  12%|█▏        | 193/1563 [00:03<00:27, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  13%|█▎        | 199/1563 [00:03<00:27, 49.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  13%|█▎        | 205/1563 [00:04<00:27, 50.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  13%|█▎        | 211/1563 [00:04<00:26, 50.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  14%|█▍        | 217/1563 [00:04<00:26, 50.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  14%|█▍        | 223/1563 [00:04<00:26, 50.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  15%|█▍        | 229/1563 [00:04<00:26, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  15%|█▌        | 235/1563 [00:04<00:26, 49.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  15%|█▌        | 240/1563 [00:04<00:26, 49.55it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  16%|█▌        | 245/1563 [00:04<00:26, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  16%|█▌        | 250/1563 [00:05<00:26, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  16%|█▋        | 255/1563 [00:05<00:26, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  17%|█▋        | 261/1563 [00:05<00:26, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  17%|█▋        | 266/1563 [00:05<00:26, 49.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  17%|█▋        | 271/1563 [00:05<00:26, 49.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  18%|█▊        | 276/1563 [00:05<00:26, 49.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  18%|█▊        | 281/1563 [00:05<00:26, 49.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  18%|█▊        | 286/1563 [00:05<00:26, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  19%|█▊        | 291/1563 [00:05<00:26, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  19%|█▉        | 296/1563 [00:05<00:25, 48.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  19%|█▉        | 301/1563 [00:06<00:25, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  20%|█▉        | 306/1563 [00:06<00:25, 49.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  20%|█▉        | 311/1563 [00:06<00:25, 49.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  20%|██        | 316/1563 [00:06<00:25, 49.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  21%|██        | 321/1563 [00:06<00:25, 49.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  21%|██        | 327/1563 [00:06<00:25, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  21%|██        | 332/1563 [00:06<00:24, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  22%|██▏       | 337/1563 [00:06<00:24, 49.32it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  22%|██▏       | 343/1563 [00:06<00:24, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  22%|██▏       | 349/1563 [00:07<00:24, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  23%|██▎       | 355/1563 [00:07<00:24, 50.06it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  23%|██▎       | 361/1563 [00:07<00:23, 50.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  23%|██▎       | 367/1563 [00:07<00:23, 49.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  24%|██▍       | 372/1563 [00:07<00:23, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  24%|██▍       | 378/1563 [00:07<00:23, 50.16it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  25%|██▍       | 384/1563 [00:07<00:23, 49.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  25%|██▍       | 389/1563 [00:07<00:23, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  25%|██▌       | 394/1563 [00:07<00:23, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  26%|██▌       | 399/1563 [00:08<00:23, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  26%|██▌       | 404/1563 [00:08<00:23, 48.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  26%|██▌       | 409/1563 [00:08<00:23, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  27%|██▋       | 415/1563 [00:08<00:23, 49.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  27%|██▋       | 420/1563 [00:08<00:23, 49.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  27%|██▋       | 425/1563 [00:08<00:23, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  28%|██▊       | 430/1563 [00:08<00:22, 49.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  28%|██▊       | 435/1563 [00:08<00:22, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  28%|██▊       | 440/1563 [00:08<00:22, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  29%|██▊       | 446/1563 [00:08<00:22, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  29%|██▉       | 452/1563 [00:09<00:22, 50.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  29%|██▉       | 458/1563 [00:09<00:22, 50.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  30%|██▉       | 464/1563 [00:09<00:21, 50.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  30%|███       | 470/1563 [00:09<00:21, 50.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  30%|███       | 476/1563 [00:09<00:21, 49.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  31%|███       | 482/1563 [00:09<00:21, 49.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  31%|███       | 488/1563 [00:09<00:21, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  32%|███▏      | 494/1563 [00:09<00:21, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  32%|███▏      | 499/1563 [00:10<00:21, 48.87it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  32%|███▏      | 505/1563 [00:10<00:21, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  33%|███▎      | 510/1563 [00:10<00:21, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  33%|███▎      | 515/1563 [00:10<00:21, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  33%|███▎      | 520/1563 [00:10<00:21, 48.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  34%|███▎      | 525/1563 [00:10<00:21, 48.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  34%|███▍      | 530/1563 [00:10<00:21, 48.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  34%|███▍      | 535/1563 [00:10<00:21, 48.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  35%|███▍      | 540/1563 [00:10<00:20, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  35%|███▍      | 545/1563 [00:10<00:20, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  35%|███▌      | 550/1563 [00:11<00:20, 48.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  36%|███▌      | 555/1563 [00:11<00:20, 48.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  36%|███▌      | 560/1563 [00:11<00:20, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  36%|███▌      | 565/1563 [00:11<00:20, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  36%|███▋      | 570/1563 [00:11<00:20, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  37%|███▋      | 575/1563 [00:11<00:20, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  37%|███▋      | 580/1563 [00:11<00:19, 49.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  37%|███▋      | 585/1563 [00:11<00:19, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  38%|███▊      | 590/1563 [00:11<00:19, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  38%|███▊      | 595/1563 [00:12<00:19, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  38%|███▊      | 600/1563 [00:12<00:19, 49.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  39%|███▊      | 605/1563 [00:12<00:19, 49.15it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  39%|███▉      | 610/1563 [00:12<00:19, 48.93it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  39%|███▉      | 615/1563 [00:12<00:19, 49.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  40%|███▉      | 621/1563 [00:12<00:19, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  40%|████      | 627/1563 [00:12<00:18, 49.65it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  40%|████      | 633/1563 [00:12<00:18, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  41%|████      | 638/1563 [00:12<00:18, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  41%|████      | 644/1563 [00:12<00:18, 49.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  42%|████▏     | 650/1563 [00:13<00:18, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  42%|████▏     | 656/1563 [00:13<00:18, 50.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  42%|████▏     | 662/1563 [00:13<00:18, 49.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  43%|████▎     | 667/1563 [00:13<00:17, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  43%|████▎     | 672/1563 [00:13<00:17, 49.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  43%|████▎     | 677/1563 [00:13<00:17, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  44%|████▎     | 682/1563 [00:13<00:17, 48.97it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  44%|████▍     | 688/1563 [00:13<00:17, 49.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  44%|████▍     | 694/1563 [00:14<00:17, 49.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  45%|████▍     | 700/1563 [00:14<00:17, 49.73it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  45%|████▌     | 706/1563 [00:14<00:17, 50.01it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  46%|████▌     | 712/1563 [00:14<00:16, 50.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  46%|████▌     | 718/1563 [00:14<00:17, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  46%|████▋     | 724/1563 [00:14<00:16, 49.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  47%|████▋     | 730/1563 [00:14<00:16, 49.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  47%|████▋     | 736/1563 [00:14<00:16, 49.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  47%|████▋     | 742/1563 [00:14<00:16, 50.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  48%|████▊     | 748/1563 [00:15<00:16, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  48%|████▊     | 753/1563 [00:15<00:16, 49.22it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  48%|████▊     | 758/1563 [00:15<00:16, 48.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  49%|████▉     | 764/1563 [00:15<00:16, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  49%|████▉     | 769/1563 [00:15<00:16, 49.10it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  50%|████▉     | 774/1563 [00:15<00:16, 49.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  50%|████▉     | 780/1563 [00:15<00:15, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  50%|█████     | 785/1563 [00:15<00:15, 49.46it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  51%|█████     | 790/1563 [00:15<00:15, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  51%|█████     | 796/1563 [00:16<00:15, 49.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  51%|█████▏    | 802/1563 [00:16<00:15, 49.77it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 807/1563 [00:16<00:15, 49.57it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 812/1563 [00:16<00:15, 49.60it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 817/1563 [00:16<00:15, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 822/1563 [00:16<00:15, 48.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 827/1563 [00:16<00:15, 48.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 833/1563 [00:16<00:14, 49.04it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  54%|█████▎    | 838/1563 [00:16<00:14, 49.28it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  54%|█████▍    | 843/1563 [00:17<00:14, 48.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  54%|█████▍    | 848/1563 [00:17<00:14, 48.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  55%|█████▍    | 853/1563 [00:17<00:14, 48.64it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  55%|█████▍    | 858/1563 [00:17<00:14, 48.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  55%|█████▌    | 863/1563 [00:17<00:14, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  56%|█████▌    | 868/1563 [00:17<00:14, 48.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  56%|█████▌    | 873/1563 [00:17<00:14, 47.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  56%|█████▌    | 878/1563 [00:17<00:14, 47.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  56%|█████▋    | 883/1563 [00:17<00:14, 47.99it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  57%|█████▋    | 888/1563 [00:17<00:13, 48.38it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  57%|█████▋    | 893/1563 [00:18<00:13, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 899/1563 [00:18<00:13, 49.12it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 905/1563 [00:18<00:13, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 910/1563 [00:18<00:13, 49.68it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  59%|█████▊    | 915/1563 [00:18<00:13, 49.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  59%|█████▉    | 920/1563 [00:18<00:12, 49.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  59%|█████▉    | 925/1563 [00:18<00:12, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  60%|█████▉    | 930/1563 [00:18<00:12, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  60%|█████▉    | 935/1563 [00:18<00:13, 48.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  60%|██████    | 940/1563 [00:19<00:12, 48.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  60%|██████    | 945/1563 [00:19<00:12, 48.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  61%|██████    | 950/1563 [00:19<00:12, 48.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  61%|██████    | 955/1563 [00:19<00:12, 48.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  61%|██████▏   | 960/1563 [00:19<00:12, 48.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 965/1563 [00:19<00:12, 48.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 970/1563 [00:19<00:12, 48.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 975/1563 [00:19<00:12, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 980/1563 [00:19<00:11, 49.14it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 985/1563 [00:19<00:11, 49.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 990/1563 [00:20<00:11, 48.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  64%|██████▎   | 995/1563 [00:20<00:11, 47.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  64%|██████▍   | 1000/1563 [00:20<00:11, 48.54it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  64%|██████▍   | 1005/1563 [00:20<00:11, 48.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  65%|██████▍   | 1010/1563 [00:20<00:11, 48.74it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  65%|██████▍   | 1015/1563 [00:20<00:11, 48.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  65%|██████▌   | 1020/1563 [00:20<00:11, 48.79it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1025/1563 [00:20<00:10, 48.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1030/1563 [00:20<00:10, 48.83it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1035/1563 [00:20<00:10, 49.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1040/1563 [00:21<00:10, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1045/1563 [00:21<00:10, 48.31it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1050/1563 [00:21<00:10, 48.66it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1055/1563 [00:21<00:10, 48.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1060/1563 [00:21<00:10, 49.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1065/1563 [00:21<00:10, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1070/1563 [00:21<00:10, 48.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  69%|██████▉   | 1076/1563 [00:21<00:10, 48.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  69%|██████▉   | 1081/1563 [00:21<00:09, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  70%|██████▉   | 1087/1563 [00:22<00:09, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  70%|██████▉   | 1092/1563 [00:22<00:09, 49.25it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  70%|███████   | 1097/1563 [00:22<00:09, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  71%|███████   | 1103/1563 [00:22<00:09, 49.78it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  71%|███████   | 1108/1563 [00:22<00:09, 49.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  71%|███████▏  | 1114/1563 [00:22<00:09, 49.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1120/1563 [00:22<00:08, 49.92it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1126/1563 [00:22<00:08, 49.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1131/1563 [00:22<00:08, 49.96it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1136/1563 [00:23<00:08, 49.63it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1142/1563 [00:23<00:08, 49.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1148/1563 [00:23<00:08, 50.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  74%|███████▍  | 1154/1563 [00:23<00:08, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  74%|███████▍  | 1159/1563 [00:23<00:08, 49.75it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  74%|███████▍  | 1164/1563 [00:23<00:08, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  75%|███████▍  | 1169/1563 [00:23<00:08, 49.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  75%|███████▌  | 1175/1563 [00:23<00:07, 49.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  75%|███████▌  | 1180/1563 [00:23<00:07, 49.51it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  76%|███████▌  | 1185/1563 [00:24<00:07, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  76%|███████▌  | 1190/1563 [00:24<00:07, 49.35it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  76%|███████▋  | 1195/1563 [00:24<00:07, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1200/1563 [00:24<00:07, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1205/1563 [00:24<00:07, 48.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1210/1563 [00:24<00:07, 48.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1215/1563 [00:24<00:07, 48.72it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1220/1563 [00:24<00:07, 48.89it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1225/1563 [00:24<00:07, 48.18it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  79%|███████▊  | 1230/1563 [00:24<00:06, 47.88it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  79%|███████▉  | 1235/1563 [00:25<00:06, 48.24it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  79%|███████▉  | 1240/1563 [00:25<00:06, 48.49it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  80%|███████▉  | 1245/1563 [00:25<00:06, 48.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  80%|███████▉  | 1250/1563 [00:25<00:06, 49.00it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  80%|████████  | 1255/1563 [00:25<00:06, 48.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  81%|████████  | 1260/1563 [00:25<00:06, 48.67it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  81%|████████  | 1265/1563 [00:25<00:06, 48.90it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  81%|████████▏ | 1270/1563 [00:25<00:05, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1275/1563 [00:25<00:05, 49.41it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1280/1563 [00:25<00:05, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1285/1563 [00:26<00:05, 49.48it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1290/1563 [00:26<00:05, 49.42it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1295/1563 [00:26<00:05, 49.29it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1300/1563 [00:26<00:05, 48.98it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1305/1563 [00:26<00:05, 48.76it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1310/1563 [00:26<00:05, 48.85it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1315/1563 [00:26<00:05, 48.95it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1320/1563 [00:26<00:04, 49.20it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  85%|████████▍ | 1326/1563 [00:26<00:04, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  85%|████████▌ | 1331/1563 [00:26<00:04, 49.40it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  85%|████████▌ | 1336/1563 [00:27<00:04, 49.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  86%|████████▌ | 1341/1563 [00:27<00:04, 48.84it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  86%|████████▌ | 1346/1563 [00:27<00:04, 48.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1352/1563 [00:27<00:04, 49.17it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1357/1563 [00:27<00:04, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1362/1563 [00:27<00:04, 49.27it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1367/1563 [00:27<00:03, 49.30it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  88%|████████▊ | 1372/1563 [00:27<00:03, 49.09it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  88%|████████▊ | 1377/1563 [00:27<00:03, 49.05it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  88%|████████▊ | 1383/1563 [00:28<00:03, 49.61it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  89%|████████▉ | 1389/1563 [00:28<00:03, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  89%|████████▉ | 1395/1563 [00:28<00:03, 50.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  90%|████████▉ | 1401/1563 [00:28<00:03, 50.50it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  90%|█████████ | 1407/1563 [00:28<00:03, 50.33it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  90%|█████████ | 1413/1563 [00:28<00:02, 50.21it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  91%|█████████ | 1419/1563 [00:28<00:02, 49.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  91%|█████████ | 1425/1563 [00:28<00:02, 50.02it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  92%|█████████▏| 1431/1563 [00:28<00:02, 50.13it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  92%|█████████▏| 1437/1563 [00:29<00:02, 50.08it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  92%|█████████▏| 1443/1563 [00:29<00:02, 50.03it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  93%|█████████▎| 1449/1563 [00:29<00:02, 49.81it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  93%|█████████▎| 1454/1563 [00:29<00:02, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  93%|█████████▎| 1459/1563 [00:29<00:02, 49.36it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  94%|█████████▎| 1464/1563 [00:29<00:02, 48.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  94%|█████████▍| 1469/1563 [00:29<00:01, 48.53it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  94%|█████████▍| 1474/1563 [00:29<00:01, 48.80it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  95%|█████████▍| 1479/1563 [00:29<00:01, 48.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  95%|█████████▍| 1484/1563 [00:30<00:01, 47.91it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  95%|█████████▌| 1489/1563 [00:30<00:01, 47.71it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  96%|█████████▌| 1494/1563 [00:30<00:01, 48.19it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  96%|█████████▌| 1499/1563 [00:30<00:01, 48.37it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  96%|█████████▌| 1504/1563 [00:30<00:01, 48.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  97%|█████████▋| 1509/1563 [00:30<00:01, 48.58it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  97%|█████████▋| 1514/1563 [00:30<00:01, 48.23it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  97%|█████████▋| 1519/1563 [00:30<00:00, 48.70it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  98%|█████████▊| 1525/1563 [00:30<00:00, 49.26it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  98%|█████████▊| 1530/1563 [00:31<00:00, 49.39it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  98%|█████████▊| 1535/1563 [00:31<00:00, 49.43it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  99%|█████████▊| 1540/1563 [00:31<00:00, 49.34it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  99%|█████████▉| 1545/1563 [00:31<00:00, 49.52it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  99%|█████████▉| 1550/1563 [00:31<00:00, 49.59it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4:  99%|█████████▉| 1555/1563 [00:31<00:00, 49.44it/s][A
+ASA_SVRG_guard_restart tau=0.5 bs=32 seed=0 pass4: 100%|█████████▉| 1560/1563 [00:31<00:00, 49.22it/s][A
+                                                                                                      [AASA_SVRG_guard_restart tau=0.5 bs=32 seed=0: 100%|██████████| 4/4 [02:53<00:00, 42.89s/it]                                                                                          [done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex021/ASA_SVRG_guard_restart/inner_snapshot_lr0.001_bs32_lambda0.0005_tau0.5_passes4/0
+全ての学習が終了しました．
+	Command being timed: "../../.venv_pytorch/bin/python ex021_cifar10_alexnet_guarded_asa_svrg/train.py --targets bs32 --taus 0.5 --seeds 0 --passes 4 --methods ASA_SVRG_guard_restart --output-root ../outputs/_verify/ex021 --workers 1"
+	User time (seconds): 177.11
+	System time (seconds): 34.81
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:19.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1527544
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 313
+	Minor (reclaiming a frame) page faults: 573553
+	Voluntary context switches: 41544
+	Involuntary context switches: 1023
+	Swaps: 0
+	File system inputs: 2419042
+	File system outputs: 168736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

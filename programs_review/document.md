@@ -52,6 +52,18 @@ programs_review/
 │   ├── ex014_e8_a9a_supplement/         # E8 a9a の追加実験（data.py，model.py，compare_e4.py は ex008 のコピー．train.py，README.md）
 │   ├── ex018_e13_mushroom_per_seed_constants/ # E13 実験A：seed ごとの L，λ，η で E1 をやり直す（data.py，model.py は ex006 のコピー．train.py，constants.py）
 │   ├── ex019_e13_collapse_grad_norm/    # E13 実験B：学習が崩れた NFG-SVRG の勾配のノルムの記録（data.py，model.py は ex002 のコピー．collapse_training.py，train.py）
+│   ├── ex020_batch_weighted_asa_svrg/   # ミニバッチの大きさで重み付けした ASA-SVRG（asa_svrg_batch_weighted.py．mushroom/：ex006 のコピーの data.py，model.py と
+│   │                                    #   ミニバッチ学習の train.py．cifar10/：ex002 のコピーの data.py，model.py と，共通の学習ループを使う train.py）
+│   ├── ex021_cifar10_alexnet_guarded_asa_svrg/ # 近似誤差を監視して厳密な全勾配に切り替える ASA-SVRG（asa_svrg_guarded.py，棄却とやり直しを行う train.py．
+│   │                                    #   data.py，model.py は ex002 のコピー．共通の vr_image_training.py の関数を使う）
+│   ├── ex022_cifar10_alexnet_bs32_lr_sweep/ # ミニバッチ32 での学習率の掃引（SVRG と ASA-SVRG，#grad/N = 36 に揃える train.py．
+│   │                                    #   data.py，model.py は ex004 のコピー．共通の e0_runner.py と vr_image_training.py の関数を使う）
+│   ├── ex023_cifar10_alexnet_monitored_lr_decay/ # 近似誤差の比が大きくなったら学習率を下げる ASA-SVRG（外側ループは捨てない train.py．
+│   │                                    #   asa_svrg_guarded.py，data.py，model.py は ex021 のコピー．共通の vr_image_training.py の関数を使う）
+│   ├── ex024_cifar10_alexnet_cv_coefficient/ # 制御変数の係数 c を近似誤差で調整する ASA-SVRG（asa_svrg_cv.py に最適化器，train.py．
+│   │                                    #   asa_svrg_guarded.py，data.py，model.py は ex023 のコピー．共通の vr_image_training.py の関数を使う）
+│   ├── ex025_cifar10_alexnet_ema_vr/    # 平均勾配と平均パラメータを移動平均で更新し続ける分散削減法（ループなし．ema_vr.py に最適化器，train.py．
+│   │                                    #   data.py，model.py は ex024 のコピー．共通の vr_image_training.py の関数を使う）
 │   ├── compare_with_existing_logs.py    # 既存の結果との一致の確認
 │   ├── analysis_e0.py                   # E0の図と表の作成
 │   ├── analysis_e0_with_sgd.py          # E0の結果とSGD（既存のログ）の比較
@@ -65,7 +77,13 @@ programs_review/
 │   ├── analysis_e6.py                   # E6の表と確認用の図（付録B ex004 と比較）
 │   ├── analysis_e7.py                   # E7の表（A：予算での精度，B：1エポックの時間と実行の順序）と A の確認用の図
 │   ├── analysis_e8.py                   # E8の表と確認用の図（E4 の結果と合わせる）
-│   └── analysis_e13.py                  # E13の集計（outputs/e13_summary.md．実験A の表V〜VII の新旧，実験B，SGD の評価間隔2の揺らぎ）
+│   ├── analysis_e13.py                  # E13の集計（outputs/e13_summary.md．実験A の表V〜VII の新旧，実験B，SGD の評価間隔2の揺らぎ）
+│   ├── analysis_ex020.py                # ex020 の集計と図（outputs/ex020_batch_weighted_asa_svrg/ex020_summary.md，figures/）．visualize_result_ex020.ipynb から呼ぶ
+│   ├── analysis_ex021.py                # ex021 の集計と図（outputs/ex021_cifar10_alexnet_guarded_asa_svrg/ex021_summary.md，figures/）．visualize_result_ex021.ipynb から呼ぶ
+│   ├── analysis_ex022.py                # ex022 の集計と図（outputs/ex022_cifar10_alexnet_bs32_lr_sweep/ex022_summary.md，figures/）．visualize_result_ex022.ipynb から呼ぶ
+│   ├── analysis_ex023.py                # ex023 の集計と図（outputs/ex023_cifar10_alexnet_monitored_lr_decay/ex023_summary.md，figures/）．visualize_result_ex023.ipynb から呼ぶ
+│   ├── analysis_ex024.py                # ex024 の集計と図（outputs/ex024_cifar10_alexnet_cv_coefficient/ex024_summary.md，figures/）．visualize_result_ex024.ipynb から呼ぶ
+│   └── analysis_ex025.py                # ex025 の集計と図（outputs/ex025_cifar10_alexnet_ema_vr/ex025_summary.md，figures/）．visualize_result_ex025.ipynb から呼ぶ
 ├── tests/test_e0_programs.py            # pytest（E0，付録B）
 ├── tests/test_e1_programs.py            # pytest（E1）
 ├── tests/test_e2_programs.py            # pytest（E2：SVRGAverage，ω，新しい手法）
@@ -76,8 +94,20 @@ programs_review/
 ├── tests/test_e6_programs.py            # pytest（E6：タスク，コピーしたファイルの同一性）
 ├── tests/test_e7_programs.py            # pytest（E7：A・B のタスクと順序，1エポックの時間の定義，集計）
 ├── tests/test_e8_programs.py            # pytest（E8：部の選択，ランダム点の規則，E4 との一致）
+├── tests/test_ex020_programs.py         # pytest（ex020：重み付きの平均勾配，既存の ASA-SVRG との一致（同じ大きさのミニバッチ），ローダーの並び）
+├── tests/test_ex021_programs.py         # pytest（ex021：監視の比と全勾配の一致，受理だけなら ex020 と一致，棄却・やり直し・学習率の半減）
+├── tests/test_ex022_programs.py         # pytest（ex022：#grad/N = 36 に揃えた外側ループ数と保存先の名前）
+├── tests/test_ex023_programs.py         # pytest（ex023：判定，学習率の下げ方と勾配の計算回数，下げなければ ex021 の受理だけの学習と一致）
+├── tests/test_ex024_programs.py         # pytest（ex024：係数の式，online の推定が最後に厳密値と一致，c = 0 で SGD，c = 1 で ex021 の受理だけの学習と一致）
+├── tests/test_ex025_programs.py         # pytest（ex025：β の決め方，更新式が定義どおり，診断の全勾配と分散，学習ループの記録）
 ├── visualize_result_E3.ipynb            # E3の可視化（analysis_e3.py を呼ぶ）
 ├── visualize_result_E5.ipynb            # E5の可視化（analysis_e5.py を呼ぶ）
+├── visualize_result_ex020.ipynb         # ex020 の可視化（analysis_ex020.py を呼ぶ）
+├── visualize_result_ex021.ipynb         # ex021 の可視化（analysis_ex021.py を呼ぶ）
+├── visualize_result_ex022.ipynb         # ex022 の可視化（analysis_ex022.py を呼ぶ）
+├── visualize_result_ex023.ipynb         # ex023 の可視化（analysis_ex023.py を呼ぶ）
+├── visualize_result_ex024.ipynb         # ex024 の可視化（analysis_ex024.py を呼ぶ）
+├── visualize_result_ex025.ipynb         # ex025 の可視化（analysis_ex025.py を呼ぶ）
 ├── visualize_result.ipynb               # 可視化（analysis_e0.py を呼ぶ）
 ├── visualize_result_E1.ipynb            # E1の可視化（analysis_e1.py を呼ぶ）
 ├── visualize_result_E2.ipynb            # E2の可視化（analysis_e2.py を呼ぶ）
@@ -306,6 +336,26 @@ python ex018_e13_mushroom_per_seed_constants/constants.py
 python ex018_e13_mushroom_per_seed_constants/train.py --workers 30 > ../outputs/_run_logs/ex018_main.log 2>&1
 python ex019_e13_collapse_grad_norm/train.py --workers 10 > ../outputs/_run_logs/ex019_main.log 2>&1
 python analysis_e13.py
+# ex020：ミニバッチの大きさで重み付けした ASA-SVRG（Mushroom は CPU のみで160試行，CIFAR-10 は20試行で ex002・ex004 の ASA-SVRG と比べる）
+python ex020_batch_weighted_asa_svrg/mushroom/train.py --workers 20 > ../outputs/_run_logs/ex020_mushroom_main.log 2>&1
+python ex020_batch_weighted_asa_svrg/cifar10/train.py --workers 10 > ../outputs/_run_logs/ex020_cifar10_main.log 2>&1
+python analysis_ex020.py   # または visualize_result_ex020.ipynb を実行する
+# ex021：近似誤差を監視して厳密な全勾配に切り替える ASA-SVRG（CIFAR-10，bs32 は τ ∈ {0.3, 0.5} × {restart, restart_halve}，bs128 は restart．計30試行）
+python ex021_cifar10_alexnet_guarded_asa_svrg/train.py --workers 10 > ../outputs/_run_logs/ex021_main.log 2>&1
+python analysis_ex021.py   # または visualize_result_ex021.ipynb を実行する
+# ex022：ミニバッチ32 での学習率の掃引（CIFAR-10，η ∈ {5e-4, 2.5e-4, 1.25e-4} × {SVRG（12エポック），ASA-SVRG（18外側ループ）}．計30試行）
+python ex022_cifar10_alexnet_bs32_lr_sweep/train.py --workers 10 > ../outputs/_run_logs/ex022_main.log 2>&1
+python analysis_ex022.py   # または visualize_result_ex022.ipynb を実行する
+# ex023：近似誤差の比が大きくなったら学習率を下げる ASA-SVRG（CIFAR-10，bs32 は τ ∈ {0.3, 0.5} × γ ∈ {0.5, 0.7}，bs128 は τ = 0.3 × γ ∈ {0.5, 0.7}．計30試行）
+python ex023_cifar10_alexnet_monitored_lr_decay/train.py --workers 10 > ../outputs/_run_logs/ex023_main.log 2>&1
+python analysis_ex023.py   # または visualize_result_ex023.ipynb を実行する
+# ex024：制御変数の係数を近似誤差で調整する ASA-SVRG（CIFAR-10，bs32 は {lag, online} × κ ∈ {1, K}，bs128 は online × κ ∈ {1, K}．計30試行）
+python ex024_cifar10_alexnet_cv_coefficient/train.py --workers 10 > ../outputs/_run_logs/ex024_main.log 2>&1
+python analysis_ex024.py --sgd-bs32 <既存のoutputs>/ex0024_cifar10_alexnet_layernorm_longrun/SGD/lr0.001_bs32_normlayernorm_lambda0.0005_epochs24 \
+    --sgd-bs128 <既存のoutputs>/ex0024_cifar10_alexnet_layernorm_longrun/SGD/lr0.001_bs128_normlayernorm_lambda0.0005_epochs96   # SGD の引数は省略可．または visualize_result_ex024.ipynb を実行する
+# ex025：平均勾配と平均パラメータを移動平均で更新し続ける分散削減法（CIFAR-10，ミニバッチ128，窓の長さ W ∈ {0.25, 1, 4} エポック．計15試行）
+python ex025_cifar10_alexnet_ema_vr/train.py --workers 15 > ../outputs/_run_logs/ex025_main.log 2>&1
+python analysis_ex025.py --sgd <既存のoutputs>/ex0024_cifar10_alexnet_layernorm_longrun/SGD/lr0.001_bs128_normlayernorm_lambda0.0005_epochs96   # --sgd は省略可．または visualize_result_ex025.ipynb を実行する
 # 集計と図
 python analysis_e0.py
 # SGD（既存のログ．パスは引数で渡す）との比較
@@ -327,6 +377,8 @@ cd .. && python -m pytest -q tests
 `elapsed_time` は複数の試行を並列に実行した状態での計測であり，実時間の比較には用いない．E3の `log.json` は `time_optimizer`，`time_svrg_full_grad`，`time_diagnostic`，`time_evaluation`（累積［s］）を持ち，`elapsed_time` には実時間 $ t = \mathrm{time\_optimizer} + \mathrm{time\_svrg\_full\_grad} $ を記録する．
 E7 B の `log.json` は E3 と同じ時間の項目を持ち，1エポックの時間は2〜4エポック目の $ \mathrm{time\_optimizer} + \mathrm{time\_svrg\_full\_grad} $ の増分の平均とする（`ex013_e7_epoch_time/README.md`）．
 E5の `log.json` は，最終点の `train_loss`，`train_accuracy`，`test_loss`，`test_accuracy`，`test_correct` と，平均点の同じ項目（接頭辞 `avg_`）を持つ．$ s = 0 $ の平均点は初期パラメータの値である．
+ex024 の `log.json` は，`monitor_ratio`（$ r_{s} = \|{\mathbf g}_{s} - \nabla f({\mathbf z}_{s})\|^{2}/\|\nabla f({\mathbf z}_{s})\|^{2} $），`monitor_error_sq`，`noise_ratio`（$ \sigma_{B}^{2}/\|\nabla f({\mathbf z}_{s})\|^{2} $），`coef_mean`・`coef_min`・`coef_last`（その外側ループで使った制御変数の係数 $ c $ の平均・最小・最後）を持つ．
+ex025 の `log.json` は1エポックごとの記録で，`train_loss`・`test_accuracy`・`approx_error`・`full_grad_norm_sq`・`approx_cos` は平均点 $ \bar{\mathbf z} $ と平均勾配 $ \bar{\mathbf g} $ について求め，`monitor_ratio`（$ r $），`noise_ratio`（$ \sigma_{B}^{2}/\|\nabla f(\bar{\mathbf z})\|^{2} $），`predicted_ratio`（標本誤差だけからの $ r $ の予想 $ \mathrm{noise\_ratio}\cdot(1-\beta)/(1+\beta) $），`w_train_loss`・`w_test_accuracy`（現在のパラメータ $ {\mathbf w} $ での値）を持つ．
 
 
 ## 8. Git管理上の注意

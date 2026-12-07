@@ -1,0 +1,1181 @@
+タスク数: 1，並列プロセス数: 1
+decay tau=0.3 gamma=0.5 bs=32 seed=0:   0%|          | 0/4 [00:00<?, ?it/s]
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   0%|          | 0/1563 [00:00<?, ?it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   0%|          | 5/1563 [00:00<00:33, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   1%|          | 10/1563 [00:00<00:33, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   1%|          | 15/1563 [00:00<00:33, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   1%|▏         | 20/1563 [00:00<00:32, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   2%|▏         | 25/1563 [00:00<00:33, 46.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   2%|▏         | 30/1563 [00:00<00:32, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   2%|▏         | 35/1563 [00:00<00:32, 46.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   3%|▎         | 40/1563 [00:00<00:32, 46.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   3%|▎         | 45/1563 [00:00<00:32, 46.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   3%|▎         | 50/1563 [00:01<00:32, 46.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   4%|▎         | 55/1563 [00:01<00:32, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   4%|▍         | 60/1563 [00:01<00:32, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   4%|▍         | 65/1563 [00:01<00:31, 47.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   4%|▍         | 70/1563 [00:01<00:31, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   5%|▍         | 75/1563 [00:01<00:31, 47.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   5%|▌         | 80/1563 [00:01<00:31, 47.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   5%|▌         | 85/1563 [00:01<00:30, 47.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   6%|▌         | 90/1563 [00:01<00:31, 47.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   6%|▌         | 95/1563 [00:02<00:31, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   6%|▋         | 100/1563 [00:02<00:30, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   7%|▋         | 105/1563 [00:02<00:30, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   7%|▋         | 110/1563 [00:02<00:30, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   7%|▋         | 115/1563 [00:02<00:30, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   8%|▊         | 120/1563 [00:02<00:30, 47.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   8%|▊         | 125/1563 [00:02<00:30, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   8%|▊         | 130/1563 [00:02<00:31, 46.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   9%|▊         | 135/1563 [00:02<00:30, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   9%|▉         | 140/1563 [00:02<00:30, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:   9%|▉         | 145/1563 [00:03<00:30, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  10%|▉         | 150/1563 [00:03<00:29, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  10%|▉         | 155/1563 [00:03<00:29, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  10%|█         | 160/1563 [00:03<00:29, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  11%|█         | 165/1563 [00:03<00:29, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  11%|█         | 170/1563 [00:03<00:29, 47.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  11%|█         | 175/1563 [00:03<00:29, 47.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  12%|█▏        | 180/1563 [00:03<00:29, 47.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  12%|█▏        | 185/1563 [00:03<00:28, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  12%|█▏        | 190/1563 [00:04<00:28, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  12%|█▏        | 195/1563 [00:04<00:28, 47.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  13%|█▎        | 200/1563 [00:04<00:28, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  13%|█▎        | 205/1563 [00:04<00:28, 47.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  13%|█▎        | 210/1563 [00:04<00:28, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  14%|█▍        | 215/1563 [00:04<00:28, 47.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  14%|█▍        | 220/1563 [00:04<00:28, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  14%|█▍        | 225/1563 [00:04<00:28, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  15%|█▍        | 230/1563 [00:04<00:28, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  15%|█▌        | 235/1563 [00:04<00:28, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  15%|█▌        | 240/1563 [00:05<00:28, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  16%|█▌        | 245/1563 [00:05<00:28, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  16%|█▌        | 250/1563 [00:05<00:27, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  16%|█▋        | 255/1563 [00:05<00:27, 47.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  17%|█▋        | 260/1563 [00:05<00:27, 47.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  17%|█▋        | 265/1563 [00:05<00:27, 47.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  17%|█▋        | 270/1563 [00:05<00:27, 47.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  18%|█▊        | 275/1563 [00:05<00:27, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  18%|█▊        | 280/1563 [00:05<00:27, 47.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  18%|█▊        | 285/1563 [00:06<00:26, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  19%|█▊        | 290/1563 [00:06<00:27, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  19%|█▉        | 295/1563 [00:06<00:26, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  19%|█▉        | 300/1563 [00:06<00:26, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  20%|█▉        | 305/1563 [00:06<00:26, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  20%|█▉        | 310/1563 [00:06<00:26, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  20%|██        | 315/1563 [00:06<00:26, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  20%|██        | 320/1563 [00:06<00:26, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  21%|██        | 325/1563 [00:06<00:26, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  21%|██        | 330/1563 [00:06<00:26, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  21%|██▏       | 335/1563 [00:07<00:26, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  22%|██▏       | 340/1563 [00:07<00:25, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  22%|██▏       | 345/1563 [00:07<00:25, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  22%|██▏       | 350/1563 [00:07<00:26, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  23%|██▎       | 355/1563 [00:07<00:25, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  23%|██▎       | 360/1563 [00:07<00:25, 46.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  23%|██▎       | 365/1563 [00:07<00:25, 46.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  24%|██▎       | 370/1563 [00:07<00:25, 46.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  24%|██▍       | 375/1563 [00:07<00:25, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  24%|██▍       | 380/1563 [00:08<00:25, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  25%|██▍       | 385/1563 [00:08<00:25, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  25%|██▍       | 390/1563 [00:08<00:25, 46.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  25%|██▌       | 395/1563 [00:08<00:24, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  26%|██▌       | 400/1563 [00:08<00:24, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  26%|██▌       | 405/1563 [00:08<00:24, 46.97it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  26%|██▌       | 410/1563 [00:08<00:24, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  27%|██▋       | 415/1563 [00:08<00:24, 47.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  27%|██▋       | 420/1563 [00:08<00:24, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  27%|██▋       | 425/1563 [00:09<00:24, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  28%|██▊       | 430/1563 [00:09<00:24, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  28%|██▊       | 435/1563 [00:09<00:24, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  28%|██▊       | 440/1563 [00:09<00:23, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  28%|██▊       | 445/1563 [00:09<00:23, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  29%|██▉       | 450/1563 [00:09<00:23, 46.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  29%|██▉       | 455/1563 [00:09<00:24, 45.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  29%|██▉       | 460/1563 [00:09<00:23, 46.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  30%|██▉       | 465/1563 [00:09<00:23, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  30%|███       | 470/1563 [00:09<00:23, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  30%|███       | 475/1563 [00:10<00:23, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  31%|███       | 480/1563 [00:10<00:23, 46.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  31%|███       | 485/1563 [00:10<00:23, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  31%|███▏      | 490/1563 [00:10<00:22, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  32%|███▏      | 495/1563 [00:10<00:22, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  32%|███▏      | 500/1563 [00:10<00:22, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  32%|███▏      | 505/1563 [00:10<00:22, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  33%|███▎      | 510/1563 [00:10<00:22, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  33%|███▎      | 515/1563 [00:10<00:22, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  33%|███▎      | 520/1563 [00:11<00:21, 47.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  34%|███▎      | 525/1563 [00:11<00:21, 47.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  34%|███▍      | 530/1563 [00:11<00:21, 47.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  34%|███▍      | 535/1563 [00:11<00:21, 47.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  35%|███▍      | 540/1563 [00:11<00:21, 47.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  35%|███▍      | 545/1563 [00:11<00:21, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  35%|███▌      | 550/1563 [00:11<00:21, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  36%|███▌      | 555/1563 [00:11<00:21, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  36%|███▌      | 560/1563 [00:11<00:21, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  36%|███▌      | 565/1563 [00:12<00:21, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  36%|███▋      | 570/1563 [00:12<00:20, 47.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  37%|███▋      | 575/1563 [00:12<00:20, 47.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  37%|███▋      | 580/1563 [00:12<00:20, 47.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  37%|███▋      | 585/1563 [00:12<00:20, 47.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  38%|███▊      | 590/1563 [00:12<00:20, 48.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  38%|███▊      | 595/1563 [00:12<00:20, 48.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  38%|███▊      | 600/1563 [00:12<00:20, 47.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  39%|███▊      | 605/1563 [00:12<00:19, 47.98it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  39%|███▉      | 610/1563 [00:12<00:19, 48.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  39%|███▉      | 615/1563 [00:13<00:19, 47.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  40%|███▉      | 620/1563 [00:13<00:19, 47.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  40%|███▉      | 625/1563 [00:13<00:19, 47.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  40%|████      | 630/1563 [00:13<00:19, 47.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  41%|████      | 635/1563 [00:13<00:19, 47.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  41%|████      | 640/1563 [00:13<00:19, 47.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  41%|████▏     | 645/1563 [00:13<00:19, 47.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  42%|████▏     | 650/1563 [00:13<00:19, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  42%|████▏     | 655/1563 [00:13<00:19, 47.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  42%|████▏     | 660/1563 [00:13<00:19, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  43%|████▎     | 665/1563 [00:14<00:18, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  43%|████▎     | 670/1563 [00:14<00:18, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  43%|████▎     | 675/1563 [00:14<00:18, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  44%|████▎     | 680/1563 [00:14<00:18, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  44%|████▍     | 685/1563 [00:14<00:18, 47.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  44%|████▍     | 690/1563 [00:14<00:18, 47.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  44%|████▍     | 695/1563 [00:14<00:18, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  45%|████▍     | 700/1563 [00:14<00:18, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  45%|████▌     | 705/1563 [00:14<00:18, 47.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  45%|████▌     | 710/1563 [00:15<00:17, 47.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  46%|████▌     | 715/1563 [00:15<00:17, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  46%|████▌     | 720/1563 [00:15<00:17, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  46%|████▋     | 725/1563 [00:15<00:17, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  47%|████▋     | 730/1563 [00:15<00:17, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  47%|████▋     | 735/1563 [00:15<00:17, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  52%|█████▏    | 812/1563 [00:15<00:02, 252.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  54%|█████▎    | 838/1563 [00:16<00:06, 112.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  55%|█████▍    | 858/1563 [00:16<00:08, 84.39it/s] [A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  56%|█████▌    | 874/1563 [00:16<00:09, 72.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  57%|█████▋    | 886/1563 [00:17<00:10, 65.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  57%|█████▋    | 896/1563 [00:17<00:10, 61.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  58%|█████▊    | 905/1563 [00:17<00:11, 58.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  58%|█████▊    | 913/1563 [00:17<00:11, 55.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  59%|█████▉    | 920/1563 [00:17<00:11, 53.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  59%|█████▉    | 926/1563 [00:18<00:12, 52.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  60%|█████▉    | 932/1563 [00:18<00:12, 51.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  60%|██████    | 938/1563 [00:18<00:12, 50.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  60%|██████    | 944/1563 [00:18<00:12, 50.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  61%|██████    | 950/1563 [00:18<00:12, 49.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  61%|██████    | 956/1563 [00:18<00:12, 49.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  61%|██████▏   | 961/1563 [00:18<00:12, 48.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 966/1563 [00:18<00:12, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 971/1563 [00:19<00:12, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  62%|██████▏   | 976/1563 [00:19<00:12, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 981/1563 [00:19<00:12, 47.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 986/1563 [00:19<00:12, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  63%|██████▎   | 991/1563 [00:19<00:11, 47.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  64%|██████▎   | 996/1563 [00:19<00:11, 47.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  64%|██████▍   | 1001/1563 [00:19<00:11, 48.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  64%|██████▍   | 1006/1563 [00:19<00:11, 48.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  65%|██████▍   | 1011/1563 [00:19<00:11, 48.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  65%|██████▌   | 1016/1563 [00:19<00:11, 47.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  65%|██████▌   | 1021/1563 [00:20<00:11, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  66%|██████▌   | 1026/1563 [00:20<00:11, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  66%|██████▌   | 1031/1563 [00:20<00:11, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  66%|██████▋   | 1036/1563 [00:20<00:11, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1041/1563 [00:20<00:10, 47.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1046/1563 [00:20<00:10, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  67%|██████▋   | 1051/1563 [00:20<00:10, 47.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1056/1563 [00:20<00:10, 47.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1061/1563 [00:20<00:10, 48.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  68%|██████▊   | 1066/1563 [00:20<00:10, 48.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  69%|██████▊   | 1071/1563 [00:21<00:10, 47.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  69%|██████▉   | 1076/1563 [00:21<00:10, 47.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  69%|██████▉   | 1081/1563 [00:21<00:10, 46.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  69%|██████▉   | 1086/1563 [00:21<00:10, 46.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  70%|██████▉   | 1091/1563 [00:21<00:10, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  70%|███████   | 1096/1563 [00:21<00:10, 45.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  70%|███████   | 1101/1563 [00:21<00:10, 45.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  71%|███████   | 1106/1563 [00:21<00:09, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  71%|███████   | 1111/1563 [00:21<00:09, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  71%|███████▏  | 1116/1563 [00:22<00:09, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1121/1563 [00:22<00:09, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1126/1563 [00:22<00:09, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  72%|███████▏  | 1131/1563 [00:22<00:09, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  73%|███████▎  | 1136/1563 [00:22<00:08, 47.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  73%|███████▎  | 1141/1563 [00:22<00:08, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  73%|███████▎  | 1146/1563 [00:22<00:08, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  74%|███████▎  | 1151/1563 [00:22<00:08, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  74%|███████▍  | 1156/1563 [00:22<00:08, 47.28it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  74%|███████▍  | 1161/1563 [00:23<00:08, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  75%|███████▍  | 1166/1563 [00:23<00:08, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  75%|███████▍  | 1171/1563 [00:23<00:08, 47.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  75%|███████▌  | 1176/1563 [00:23<00:08, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1181/1563 [00:23<00:08, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1186/1563 [00:23<00:07, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  76%|███████▌  | 1191/1563 [00:23<00:07, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1196/1563 [00:23<00:07, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1201/1563 [00:23<00:07, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1206/1563 [00:23<00:07, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  77%|███████▋  | 1211/1563 [00:24<00:07, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1216/1563 [00:24<00:07, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1221/1563 [00:24<00:07, 47.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  78%|███████▊  | 1226/1563 [00:24<00:07, 47.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  79%|███████▉  | 1231/1563 [00:24<00:07, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  79%|███████▉  | 1236/1563 [00:24<00:06, 47.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  79%|███████▉  | 1241/1563 [00:24<00:06, 47.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  80%|███████▉  | 1246/1563 [00:24<00:06, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  80%|████████  | 1251/1563 [00:24<00:06, 47.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  80%|████████  | 1256/1563 [00:25<00:06, 47.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  81%|████████  | 1261/1563 [00:25<00:06, 47.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  81%|████████  | 1266/1563 [00:25<00:06, 47.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  81%|████████▏ | 1271/1563 [00:25<00:06, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1276/1563 [00:25<00:06, 47.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1281/1563 [00:25<00:05, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  82%|████████▏ | 1286/1563 [00:25<00:05, 47.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1291/1563 [00:25<00:05, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1296/1563 [00:25<00:05, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  83%|████████▎ | 1301/1563 [00:25<00:05, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  84%|████████▎ | 1306/1563 [00:26<00:05, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  84%|████████▍ | 1311/1563 [00:26<00:05, 46.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  84%|████████▍ | 1316/1563 [00:26<00:05, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  85%|████████▍ | 1321/1563 [00:26<00:05, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  85%|████████▍ | 1326/1563 [00:26<00:05, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  85%|████████▌ | 1331/1563 [00:26<00:05, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  85%|████████▌ | 1336/1563 [00:26<00:04, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  86%|████████▌ | 1341/1563 [00:26<00:04, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  86%|████████▌ | 1346/1563 [00:26<00:04, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  86%|████████▋ | 1351/1563 [00:27<00:04, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1356/1563 [00:27<00:04, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1361/1563 [00:27<00:04, 47.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  87%|████████▋ | 1366/1563 [00:27<00:04, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1371/1563 [00:27<00:04, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1376/1563 [00:27<00:04, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  88%|████████▊ | 1381/1563 [00:27<00:03, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  89%|████████▊ | 1386/1563 [00:27<00:03, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  89%|████████▉ | 1391/1563 [00:27<00:03, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  89%|████████▉ | 1396/1563 [00:28<00:03, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  90%|████████▉ | 1401/1563 [00:28<00:03, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  90%|████████▉ | 1406/1563 [00:28<00:03, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  90%|█████████ | 1411/1563 [00:28<00:03, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  91%|█████████ | 1416/1563 [00:28<00:03, 46.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  91%|█████████ | 1421/1563 [00:28<00:03, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  91%|█████████ | 1426/1563 [00:28<00:02, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1431/1563 [00:28<00:02, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1436/1563 [00:28<00:02, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  92%|█████████▏| 1441/1563 [00:28<00:02, 46.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1446/1563 [00:29<00:02, 46.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1451/1563 [00:29<00:02, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1456/1563 [00:29<00:02, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  93%|█████████▎| 1461/1563 [00:29<00:02, 46.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  94%|█████████▍| 1466/1563 [00:29<00:02, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  94%|█████████▍| 1471/1563 [00:29<00:01, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  94%|█████████▍| 1476/1563 [00:29<00:01, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  95%|█████████▍| 1481/1563 [00:29<00:01, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  95%|█████████▌| 1486/1563 [00:29<00:01, 46.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  95%|█████████▌| 1491/1563 [00:30<00:01, 45.97it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  96%|█████████▌| 1496/1563 [00:30<00:01, 45.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  96%|█████████▌| 1501/1563 [00:30<00:01, 46.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  96%|█████████▋| 1506/1563 [00:30<00:01, 46.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1511/1563 [00:30<00:01, 46.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1516/1563 [00:30<00:01, 45.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  97%|█████████▋| 1521/1563 [00:30<00:00, 45.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1526/1563 [00:30<00:00, 45.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1531/1563 [00:30<00:00, 45.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  98%|█████████▊| 1536/1563 [00:31<00:00, 45.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  99%|█████████▊| 1541/1563 [00:31<00:00, 45.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  99%|█████████▉| 1546/1563 [00:31<00:00, 45.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1:  99%|█████████▉| 1551/1563 [00:31<00:00, 45.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1: 100%|█████████▉| 1556/1563 [00:31<00:00, 46.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass1: 100%|█████████▉| 1561/1563 [00:31<00:00, 46.15it/s][A
+                                                                                               [Adecay tau=0.3 gamma=0.5 bs=32 seed=0:  25%|██▌       | 1/4 [00:46<02:19, 46.38s/it]
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   0%|          | 0/1563 [00:00<?, ?it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   0%|          | 5/1563 [00:00<00:33, 46.28it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   1%|          | 10/1563 [00:00<00:32, 47.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   1%|          | 15/1563 [00:00<00:32, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   1%|▏         | 20/1563 [00:00<00:32, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   2%|▏         | 25/1563 [00:00<00:32, 47.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   2%|▏         | 30/1563 [00:00<00:32, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   2%|▏         | 35/1563 [00:00<00:32, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   3%|▎         | 40/1563 [00:00<00:32, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   3%|▎         | 45/1563 [00:00<00:32, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   3%|▎         | 50/1563 [00:01<00:32, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   4%|▎         | 55/1563 [00:01<00:32, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   4%|▍         | 60/1563 [00:01<00:31, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   4%|▍         | 65/1563 [00:01<00:31, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   4%|▍         | 70/1563 [00:01<00:31, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   5%|▍         | 75/1563 [00:01<00:31, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   5%|▌         | 80/1563 [00:01<00:31, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   5%|▌         | 85/1563 [00:01<00:31, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   6%|▌         | 90/1563 [00:01<00:31, 46.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   6%|▌         | 95/1563 [00:02<00:31, 46.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   6%|▋         | 100/1563 [00:02<00:31, 45.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   7%|▋         | 105/1563 [00:02<00:31, 45.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   7%|▋         | 110/1563 [00:02<00:31, 46.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   7%|▋         | 115/1563 [00:02<00:31, 45.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   8%|▊         | 120/1563 [00:02<00:31, 46.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   8%|▊         | 125/1563 [00:02<00:31, 46.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   8%|▊         | 130/1563 [00:02<00:31, 45.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   9%|▊         | 135/1563 [00:02<00:31, 45.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   9%|▉         | 140/1563 [00:03<00:30, 46.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:   9%|▉         | 145/1563 [00:03<00:30, 45.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  10%|▉         | 150/1563 [00:03<00:30, 46.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  10%|▉         | 155/1563 [00:03<00:30, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  10%|█         | 160/1563 [00:03<00:30, 45.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  11%|█         | 165/1563 [00:03<00:30, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  11%|█         | 170/1563 [00:03<00:30, 45.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  11%|█         | 175/1563 [00:03<00:29, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  12%|█▏        | 180/1563 [00:03<00:29, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  12%|█▏        | 185/1563 [00:03<00:29, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  12%|█▏        | 190/1563 [00:04<00:29, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  12%|█▏        | 195/1563 [00:04<00:29, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  13%|█▎        | 200/1563 [00:04<00:29, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  13%|█▎        | 205/1563 [00:04<00:28, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  13%|█▎        | 210/1563 [00:04<00:29, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  14%|█▍        | 215/1563 [00:04<00:28, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  14%|█▍        | 220/1563 [00:04<00:28, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  14%|█▍        | 225/1563 [00:04<00:28, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  15%|█▍        | 230/1563 [00:04<00:28, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  15%|█▌        | 235/1563 [00:05<00:28, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  15%|█▌        | 240/1563 [00:05<00:28, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  16%|█▌        | 245/1563 [00:05<00:28, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  16%|█▌        | 250/1563 [00:05<00:28, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  16%|█▋        | 255/1563 [00:05<00:28, 46.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  17%|█▋        | 260/1563 [00:05<00:28, 46.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  17%|█▋        | 265/1563 [00:05<00:28, 46.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  17%|█▋        | 270/1563 [00:05<00:27, 46.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  18%|█▊        | 275/1563 [00:05<00:27, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  18%|█▊        | 280/1563 [00:06<00:27, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  18%|█▊        | 285/1563 [00:06<00:27, 46.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  19%|█▊        | 290/1563 [00:06<00:27, 46.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  19%|█▉        | 295/1563 [00:06<00:27, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  19%|█▉        | 300/1563 [00:06<00:27, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  20%|█▉        | 305/1563 [00:06<00:27, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  20%|█▉        | 310/1563 [00:06<00:27, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  20%|██        | 315/1563 [00:06<00:26, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  20%|██        | 320/1563 [00:06<00:26, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  21%|██        | 325/1563 [00:06<00:26, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  21%|██        | 330/1563 [00:07<00:26, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  21%|██▏       | 335/1563 [00:07<00:26, 46.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  22%|██▏       | 340/1563 [00:07<00:26, 46.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  22%|██▏       | 345/1563 [00:07<00:26, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  22%|██▏       | 350/1563 [00:07<00:26, 46.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  23%|██▎       | 355/1563 [00:07<00:26, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  23%|██▎       | 360/1563 [00:07<00:25, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  23%|██▎       | 365/1563 [00:07<00:25, 46.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  24%|██▎       | 370/1563 [00:07<00:25, 46.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  24%|██▍       | 375/1563 [00:08<00:25, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  24%|██▍       | 380/1563 [00:08<00:25, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  25%|██▍       | 385/1563 [00:08<00:24, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  25%|██▍       | 390/1563 [00:08<00:24, 46.98it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  25%|██▌       | 395/1563 [00:08<00:24, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  26%|██▌       | 400/1563 [00:08<00:24, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  26%|██▌       | 405/1563 [00:08<00:24, 47.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  26%|██▌       | 410/1563 [00:08<00:24, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  27%|██▋       | 415/1563 [00:08<00:24, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  27%|██▋       | 420/1563 [00:09<00:24, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  27%|██▋       | 425/1563 [00:09<00:24, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  28%|██▊       | 430/1563 [00:09<00:23, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  28%|██▊       | 435/1563 [00:09<00:23, 47.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  28%|██▊       | 440/1563 [00:09<00:23, 47.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  28%|██▊       | 445/1563 [00:09<00:23, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  29%|██▉       | 450/1563 [00:09<00:23, 46.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  29%|██▉       | 455/1563 [00:09<00:23, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  29%|██▉       | 460/1563 [00:09<00:23, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  30%|██▉       | 465/1563 [00:09<00:23, 46.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  30%|███       | 470/1563 [00:10<00:23, 46.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  30%|███       | 475/1563 [00:10<00:23, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  31%|███       | 480/1563 [00:10<00:23, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  31%|███       | 485/1563 [00:10<00:23, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  31%|███▏      | 490/1563 [00:10<00:22, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  32%|███▏      | 495/1563 [00:10<00:22, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  32%|███▏      | 500/1563 [00:10<00:22, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  32%|███▏      | 505/1563 [00:10<00:22, 46.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  33%|███▎      | 510/1563 [00:10<00:22, 46.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  33%|███▎      | 515/1563 [00:11<00:22, 46.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  33%|███▎      | 520/1563 [00:11<00:22, 45.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  34%|███▎      | 525/1563 [00:11<00:22, 46.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  34%|███▍      | 530/1563 [00:11<00:22, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  34%|███▍      | 535/1563 [00:11<00:22, 46.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  35%|███▍      | 540/1563 [00:11<00:21, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  35%|███▍      | 545/1563 [00:11<00:21, 46.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  35%|███▌      | 550/1563 [00:11<00:21, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  36%|███▌      | 555/1563 [00:11<00:21, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  36%|███▌      | 560/1563 [00:12<00:21, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  36%|███▌      | 565/1563 [00:12<00:21, 45.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  36%|███▋      | 570/1563 [00:12<00:21, 46.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  37%|███▋      | 575/1563 [00:12<00:21, 46.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  37%|███▋      | 580/1563 [00:12<00:21, 46.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  37%|███▋      | 585/1563 [00:12<00:21, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  38%|███▊      | 590/1563 [00:12<00:20, 46.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  38%|███▊      | 595/1563 [00:12<00:20, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  38%|███▊      | 600/1563 [00:12<00:20, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  39%|███▊      | 605/1563 [00:12<00:20, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  39%|███▉      | 610/1563 [00:13<00:20, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  39%|███▉      | 615/1563 [00:13<00:20, 47.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  40%|███▉      | 620/1563 [00:13<00:19, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  40%|███▉      | 625/1563 [00:13<00:19, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  40%|████      | 630/1563 [00:13<00:19, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  41%|████      | 635/1563 [00:13<00:19, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  41%|████      | 640/1563 [00:13<00:19, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  41%|████▏     | 645/1563 [00:13<00:19, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  42%|████▏     | 650/1563 [00:13<00:19, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  42%|████▏     | 655/1563 [00:14<00:19, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  42%|████▏     | 660/1563 [00:14<00:19, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  43%|████▎     | 665/1563 [00:14<00:19, 46.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  43%|████▎     | 670/1563 [00:14<00:19, 45.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  43%|████▎     | 675/1563 [00:14<00:19, 45.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  44%|████▎     | 680/1563 [00:14<00:19, 45.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  44%|████▍     | 685/1563 [00:14<00:19, 45.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  44%|████▍     | 690/1563 [00:14<00:19, 45.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  44%|████▍     | 695/1563 [00:14<00:18, 45.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  45%|████▍     | 700/1563 [00:15<00:18, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  45%|████▌     | 705/1563 [00:15<00:18, 46.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  45%|████▌     | 710/1563 [00:15<00:18, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  46%|████▌     | 715/1563 [00:15<00:18, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  46%|████▌     | 720/1563 [00:15<00:18, 46.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  46%|████▋     | 725/1563 [00:15<00:17, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  47%|████▋     | 730/1563 [00:15<00:17, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  47%|████▋     | 735/1563 [00:15<00:17, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  47%|████▋     | 740/1563 [00:15<00:17, 47.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  48%|████▊     | 745/1563 [00:15<00:17, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  48%|████▊     | 750/1563 [00:16<00:17, 46.28it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  48%|████▊     | 755/1563 [00:16<00:17, 46.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  49%|████▊     | 760/1563 [00:16<00:17, 46.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  49%|████▉     | 765/1563 [00:16<00:17, 46.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  49%|████▉     | 770/1563 [00:16<00:17, 46.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  50%|████▉     | 775/1563 [00:16<00:17, 46.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  50%|████▉     | 780/1563 [00:16<00:16, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  50%|█████     | 785/1563 [00:16<00:16, 46.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  51%|█████     | 790/1563 [00:16<00:16, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  51%|█████     | 795/1563 [00:17<00:16, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  51%|█████     | 800/1563 [00:17<00:16, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 805/1563 [00:17<00:16, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 810/1563 [00:17<00:15, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 815/1563 [00:17<00:15, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  52%|█████▏    | 820/1563 [00:17<00:15, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  53%|█████▎    | 825/1563 [00:17<00:15, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  53%|█████▎    | 830/1563 [00:17<00:15, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  53%|█████▎    | 835/1563 [00:17<00:15, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  54%|█████▎    | 840/1563 [00:18<00:15, 46.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  54%|█████▍    | 845/1563 [00:18<00:15, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  54%|█████▍    | 850/1563 [00:18<00:15, 46.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  55%|█████▍    | 855/1563 [00:18<00:15, 46.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  55%|█████▌    | 860/1563 [00:18<00:15, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  55%|█████▌    | 865/1563 [00:18<00:15, 46.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  56%|█████▌    | 870/1563 [00:18<00:14, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  56%|█████▌    | 875/1563 [00:18<00:15, 45.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  56%|█████▋    | 880/1563 [00:18<00:15, 45.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 885/1563 [00:19<00:14, 45.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 890/1563 [00:19<00:14, 46.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  57%|█████▋    | 895/1563 [00:19<00:14, 46.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  58%|█████▊    | 900/1563 [00:19<00:14, 46.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  58%|█████▊    | 905/1563 [00:19<00:14, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  58%|█████▊    | 910/1563 [00:19<00:13, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  59%|█████▊    | 915/1563 [00:19<00:13, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  59%|█████▉    | 920/1563 [00:19<00:13, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  59%|█████▉    | 925/1563 [00:19<00:13, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  60%|█████▉    | 930/1563 [00:19<00:13, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  60%|█████▉    | 935/1563 [00:20<00:13, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  60%|██████    | 940/1563 [00:20<00:13, 47.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  60%|██████    | 945/1563 [00:20<00:13, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  61%|██████    | 950/1563 [00:20<00:12, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  61%|██████    | 955/1563 [00:20<00:12, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  61%|██████▏   | 960/1563 [00:20<00:12, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 965/1563 [00:20<00:12, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 970/1563 [00:20<00:12, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  62%|██████▏   | 975/1563 [00:20<00:12, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 980/1563 [00:21<00:12, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 985/1563 [00:21<00:12, 45.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  63%|██████▎   | 990/1563 [00:21<00:12, 46.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  64%|██████▎   | 995/1563 [00:21<00:12, 46.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  64%|██████▍   | 1000/1563 [00:21<00:12, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  64%|██████▍   | 1005/1563 [00:21<00:12, 46.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  65%|██████▍   | 1010/1563 [00:21<00:12, 45.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  65%|██████▍   | 1015/1563 [00:21<00:11, 45.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  65%|██████▌   | 1020/1563 [00:21<00:11, 46.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1025/1563 [00:22<00:11, 46.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1030/1563 [00:22<00:11, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  66%|██████▌   | 1035/1563 [00:22<00:11, 46.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1040/1563 [00:22<00:11, 46.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1045/1563 [00:22<00:11, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1050/1563 [00:22<00:11, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  67%|██████▋   | 1055/1563 [00:22<00:10, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  68%|██████▊   | 1060/1563 [00:22<00:10, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  68%|██████▊   | 1065/1563 [00:22<00:10, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  68%|██████▊   | 1070/1563 [00:22<00:10, 46.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1075/1563 [00:23<00:10, 46.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1080/1563 [00:23<00:10, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  69%|██████▉   | 1085/1563 [00:23<00:10, 46.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  70%|██████▉   | 1090/1563 [00:23<00:10, 46.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  70%|███████   | 1095/1563 [00:23<00:10, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  70%|███████   | 1100/1563 [00:23<00:09, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  71%|███████   | 1105/1563 [00:23<00:09, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  71%|███████   | 1110/1563 [00:23<00:09, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  71%|███████▏  | 1115/1563 [00:23<00:09, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1120/1563 [00:24<00:09, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1125/1563 [00:24<00:09, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  72%|███████▏  | 1130/1563 [00:24<00:09, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  73%|███████▎  | 1135/1563 [00:24<00:09, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  73%|███████▎  | 1140/1563 [00:24<00:09, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  73%|███████▎  | 1145/1563 [00:24<00:08, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  74%|███████▎  | 1150/1563 [00:24<00:08, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  74%|███████▍  | 1155/1563 [00:24<00:08, 47.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  74%|███████▍  | 1160/1563 [00:24<00:08, 47.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  75%|███████▍  | 1165/1563 [00:25<00:08, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  75%|███████▍  | 1170/1563 [00:25<00:08, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  75%|███████▌  | 1175/1563 [00:25<00:08, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  75%|███████▌  | 1180/1563 [00:25<00:08, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  76%|███████▌  | 1185/1563 [00:25<00:08, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  76%|███████▌  | 1190/1563 [00:25<00:07, 46.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  76%|███████▋  | 1195/1563 [00:25<00:07, 46.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1200/1563 [00:25<00:07, 46.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1205/1563 [00:25<00:07, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  77%|███████▋  | 1210/1563 [00:25<00:07, 46.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1215/1563 [00:26<00:07, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1220/1563 [00:26<00:07, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  78%|███████▊  | 1225/1563 [00:26<00:07, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  79%|███████▊  | 1230/1563 [00:26<00:07, 46.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  79%|███████▉  | 1235/1563 [00:26<00:07, 46.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  79%|███████▉  | 1240/1563 [00:26<00:07, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  80%|███████▉  | 1245/1563 [00:26<00:06, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  80%|███████▉  | 1250/1563 [00:26<00:06, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  80%|████████  | 1255/1563 [00:26<00:06, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  81%|████████  | 1260/1563 [00:27<00:06, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  81%|████████  | 1265/1563 [00:27<00:06, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  81%|████████▏ | 1270/1563 [00:27<00:06, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1275/1563 [00:27<00:06, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1280/1563 [00:27<00:06, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  82%|████████▏ | 1285/1563 [00:27<00:05, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1290/1563 [00:27<00:05, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1295/1563 [00:27<00:05, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1300/1563 [00:27<00:05, 45.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  83%|████████▎ | 1305/1563 [00:28<00:05, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  84%|████████▍ | 1310/1563 [00:28<00:05, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  84%|████████▍ | 1315/1563 [00:28<00:05, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  84%|████████▍ | 1320/1563 [00:28<00:05, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  85%|████████▍ | 1325/1563 [00:28<00:05, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  85%|████████▌ | 1330/1563 [00:28<00:05, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  85%|████████▌ | 1335/1563 [00:28<00:04, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  86%|████████▌ | 1340/1563 [00:28<00:04, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  86%|████████▌ | 1345/1563 [00:28<00:04, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  86%|████████▋ | 1350/1563 [00:28<00:04, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  87%|████████▋ | 1355/1563 [00:29<00:04, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  87%|████████▋ | 1360/1563 [00:29<00:04, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  87%|████████▋ | 1365/1563 [00:29<00:04, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1370/1563 [00:29<00:04, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1375/1563 [00:29<00:04, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  88%|████████▊ | 1380/1563 [00:29<00:03, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  89%|████████▊ | 1385/1563 [00:29<00:03, 45.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  89%|████████▉ | 1390/1563 [00:29<00:03, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  89%|████████▉ | 1395/1563 [00:29<00:03, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  90%|████████▉ | 1400/1563 [00:30<00:03, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  90%|████████▉ | 1405/1563 [00:30<00:03, 45.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  90%|█████████ | 1410/1563 [00:30<00:03, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  91%|█████████ | 1415/1563 [00:30<00:03, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  91%|█████████ | 1420/1563 [00:30<00:03, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  91%|█████████ | 1425/1563 [00:30<00:02, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  91%|█████████▏| 1430/1563 [00:30<00:02, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1435/1563 [00:30<00:02, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1440/1563 [00:30<00:02, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  92%|█████████▏| 1445/1563 [00:31<00:02, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  97%|█████████▋| 1519/1563 [00:31<00:00, 244.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2:  99%|█████████▉| 1544/1563 [00:31<00:00, 109.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass2: 100%|██████████| 1563/1563 [00:32<00:00, 82.64it/s] [A
+                                                                                               [Adecay tau=0.3 gamma=0.5 bs=32 seed=0:  50%|█████     | 2/4 [01:34<01:34, 47.34s/it]
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   0%|          | 0/1563 [00:00<?, ?it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   0%|          | 5/1563 [00:00<00:35, 44.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   1%|          | 10/1563 [00:00<00:33, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   1%|          | 15/1563 [00:00<00:33, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   1%|▏         | 20/1563 [00:00<00:32, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   2%|▏         | 25/1563 [00:00<00:32, 47.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   2%|▏         | 30/1563 [00:00<00:32, 47.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   2%|▏         | 35/1563 [00:00<00:32, 47.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   3%|▎         | 40/1563 [00:00<00:31, 47.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   3%|▎         | 45/1563 [00:00<00:31, 47.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   3%|▎         | 50/1563 [00:01<00:31, 47.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   4%|▎         | 55/1563 [00:01<00:31, 47.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   4%|▍         | 60/1563 [00:01<00:31, 47.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   4%|▍         | 65/1563 [00:01<00:31, 47.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   4%|▍         | 70/1563 [00:01<00:31, 47.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   5%|▍         | 75/1563 [00:01<00:31, 47.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   5%|▌         | 80/1563 [00:01<00:30, 47.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   5%|▌         | 85/1563 [00:01<00:30, 48.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   6%|▌         | 90/1563 [00:01<00:30, 47.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   6%|▌         | 95/1563 [00:01<00:30, 47.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   6%|▋         | 100/1563 [00:02<00:30, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   7%|▋         | 105/1563 [00:02<00:30, 47.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   7%|▋         | 110/1563 [00:02<00:30, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   7%|▋         | 115/1563 [00:02<00:30, 47.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   8%|▊         | 120/1563 [00:02<00:30, 47.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   8%|▊         | 125/1563 [00:02<00:30, 47.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   8%|▊         | 130/1563 [00:02<00:30, 47.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   9%|▊         | 135/1563 [00:02<00:30, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   9%|▉         | 140/1563 [00:02<00:30, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:   9%|▉         | 145/1563 [00:03<00:29, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  10%|▉         | 150/1563 [00:03<00:29, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  10%|▉         | 155/1563 [00:03<00:30, 46.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  10%|█         | 160/1563 [00:03<00:29, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  11%|█         | 165/1563 [00:03<00:29, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  11%|█         | 170/1563 [00:03<00:29, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  11%|█         | 175/1563 [00:03<00:29, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  12%|█▏        | 180/1563 [00:03<00:29, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  12%|█▏        | 185/1563 [00:03<00:29, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  12%|█▏        | 190/1563 [00:04<00:29, 46.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  12%|█▏        | 195/1563 [00:04<00:29, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  13%|█▎        | 200/1563 [00:04<00:29, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  13%|█▎        | 205/1563 [00:04<00:28, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  13%|█▎        | 210/1563 [00:04<00:28, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  14%|█▍        | 215/1563 [00:04<00:28, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  14%|█▍        | 220/1563 [00:04<00:28, 47.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  14%|█▍        | 225/1563 [00:04<00:28, 47.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  15%|█▍        | 230/1563 [00:04<00:28, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  15%|█▌        | 235/1563 [00:04<00:28, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  15%|█▌        | 240/1563 [00:05<00:28, 46.97it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  16%|█▌        | 245/1563 [00:05<00:28, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  16%|█▌        | 250/1563 [00:05<00:28, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  16%|█▋        | 255/1563 [00:05<00:28, 45.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  17%|█▋        | 260/1563 [00:05<00:28, 45.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  17%|█▋        | 265/1563 [00:05<00:28, 45.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  17%|█▋        | 270/1563 [00:05<00:28, 45.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  18%|█▊        | 275/1563 [00:05<00:28, 45.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  18%|█▊        | 280/1563 [00:05<00:28, 45.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  18%|█▊        | 285/1563 [00:06<00:28, 45.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  19%|█▊        | 290/1563 [00:06<00:27, 45.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  19%|█▉        | 295/1563 [00:06<00:27, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  19%|█▉        | 300/1563 [00:06<00:27, 45.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  20%|█▉        | 305/1563 [00:06<00:27, 45.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  20%|█▉        | 310/1563 [00:06<00:27, 44.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  20%|██        | 315/1563 [00:06<00:28, 44.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  20%|██        | 320/1563 [00:06<00:27, 45.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  21%|██        | 325/1563 [00:06<00:27, 45.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  21%|██        | 330/1563 [00:07<00:26, 45.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  21%|██▏       | 335/1563 [00:07<00:26, 46.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  22%|██▏       | 340/1563 [00:07<00:26, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  22%|██▏       | 345/1563 [00:07<00:26, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  22%|██▏       | 350/1563 [00:07<00:26, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  23%|██▎       | 355/1563 [00:07<00:26, 46.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  23%|██▎       | 360/1563 [00:07<00:26, 45.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  23%|██▎       | 365/1563 [00:07<00:26, 45.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  24%|██▎       | 370/1563 [00:07<00:26, 45.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  24%|██▍       | 375/1563 [00:08<00:25, 45.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  24%|██▍       | 380/1563 [00:08<00:25, 46.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  25%|██▍       | 385/1563 [00:08<00:25, 46.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  25%|██▍       | 390/1563 [00:08<00:25, 46.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  25%|██▌       | 395/1563 [00:08<00:25, 46.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  26%|██▌       | 400/1563 [00:08<00:25, 46.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  26%|██▌       | 405/1563 [00:08<00:24, 46.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  26%|██▌       | 410/1563 [00:08<00:24, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  27%|██▋       | 415/1563 [00:08<00:24, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  27%|██▋       | 420/1563 [00:09<00:24, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  27%|██▋       | 425/1563 [00:09<00:24, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  28%|██▊       | 430/1563 [00:09<00:24, 47.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  28%|██▊       | 435/1563 [00:09<00:24, 46.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  28%|██▊       | 440/1563 [00:09<00:24, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  28%|██▊       | 445/1563 [00:09<00:23, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  29%|██▉       | 450/1563 [00:09<00:23, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  29%|██▉       | 455/1563 [00:09<00:23, 46.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  29%|██▉       | 460/1563 [00:09<00:23, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  30%|██▉       | 465/1563 [00:09<00:23, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  30%|███       | 470/1563 [00:10<00:23, 46.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  30%|███       | 475/1563 [00:10<00:23, 46.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  31%|███       | 480/1563 [00:10<00:23, 45.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  31%|███       | 485/1563 [00:10<00:23, 45.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  31%|███▏      | 490/1563 [00:10<00:23, 46.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  32%|███▏      | 495/1563 [00:10<00:23, 46.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  32%|███▏      | 500/1563 [00:10<00:23, 46.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  32%|███▏      | 505/1563 [00:10<00:23, 45.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  33%|███▎      | 510/1563 [00:10<00:23, 45.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  33%|███▎      | 515/1563 [00:11<00:22, 46.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  33%|███▎      | 520/1563 [00:11<00:22, 46.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  34%|███▎      | 525/1563 [00:11<00:22, 46.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  34%|███▍      | 530/1563 [00:11<00:22, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  34%|███▍      | 535/1563 [00:11<00:21, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  35%|███▍      | 540/1563 [00:11<00:21, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  35%|███▍      | 545/1563 [00:11<00:21, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  35%|███▌      | 550/1563 [00:11<00:21, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  36%|███▌      | 555/1563 [00:11<00:21, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  36%|███▌      | 560/1563 [00:12<00:21, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  36%|███▌      | 565/1563 [00:12<00:21, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  36%|███▋      | 570/1563 [00:12<00:21, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  37%|███▋      | 575/1563 [00:12<00:21, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  37%|███▋      | 580/1563 [00:12<00:20, 46.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  37%|███▋      | 585/1563 [00:12<00:20, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  38%|███▊      | 590/1563 [00:12<00:20, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  38%|███▊      | 595/1563 [00:12<00:20, 46.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  38%|███▊      | 600/1563 [00:12<00:20, 46.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  39%|███▊      | 605/1563 [00:12<00:20, 46.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  39%|███▉      | 610/1563 [00:13<00:20, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  39%|███▉      | 615/1563 [00:13<00:20, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  40%|███▉      | 620/1563 [00:13<00:20, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  40%|███▉      | 625/1563 [00:13<00:20, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  40%|████      | 630/1563 [00:13<00:20, 46.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  41%|████      | 635/1563 [00:13<00:19, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  41%|████      | 640/1563 [00:13<00:19, 46.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  41%|████▏     | 645/1563 [00:13<00:19, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  42%|████▏     | 650/1563 [00:13<00:19, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  46%|████▋     | 724/1563 [00:14<00:03, 237.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  48%|████▊     | 748/1563 [00:14<00:07, 109.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  49%|████▉     | 766/1563 [00:14<00:09, 83.98it/s] [A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  50%|████▉     | 780/1563 [00:15<00:10, 72.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  51%|█████     | 792/1563 [00:15<00:11, 64.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  51%|█████▏    | 802/1563 [00:15<00:12, 60.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  52%|█████▏    | 810/1563 [00:15<00:13, 57.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  52%|█████▏    | 817/1563 [00:16<00:13, 55.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 824/1563 [00:16<00:13, 53.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 830/1563 [00:16<00:14, 51.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  53%|█████▎    | 836/1563 [00:16<00:14, 50.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  54%|█████▍    | 842/1563 [00:16<00:14, 48.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  54%|█████▍    | 847/1563 [00:16<00:14, 48.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  55%|█████▍    | 852/1563 [00:16<00:14, 47.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  55%|█████▍    | 857/1563 [00:16<00:14, 47.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  55%|█████▌    | 862/1563 [00:17<00:14, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  55%|█████▌    | 867/1563 [00:17<00:14, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  56%|█████▌    | 872/1563 [00:17<00:14, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  56%|█████▌    | 877/1563 [00:17<00:14, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  56%|█████▋    | 882/1563 [00:17<00:14, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 887/1563 [00:17<00:14, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 892/1563 [00:17<00:14, 46.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  57%|█████▋    | 897/1563 [00:17<00:14, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 902/1563 [00:17<00:14, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 907/1563 [00:17<00:14, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  58%|█████▊    | 912/1563 [00:18<00:14, 46.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  59%|█████▊    | 917/1563 [00:18<00:13, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  59%|█████▉    | 922/1563 [00:18<00:13, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  59%|█████▉    | 927/1563 [00:18<00:13, 47.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  60%|█████▉    | 932/1563 [00:18<00:13, 47.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  60%|█████▉    | 937/1563 [00:18<00:13, 47.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  60%|██████    | 942/1563 [00:18<00:13, 46.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  61%|██████    | 947/1563 [00:18<00:13, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  61%|██████    | 952/1563 [00:18<00:13, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  61%|██████    | 957/1563 [00:19<00:13, 46.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 962/1563 [00:19<00:12, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 967/1563 [00:19<00:12, 46.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  62%|██████▏   | 972/1563 [00:19<00:12, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 977/1563 [00:19<00:12, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 982/1563 [00:19<00:12, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 987/1563 [00:19<00:12, 46.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  63%|██████▎   | 992/1563 [00:19<00:12, 46.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  64%|██████▍   | 997/1563 [00:19<00:12, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  64%|██████▍   | 1002/1563 [00:20<00:11, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  64%|██████▍   | 1007/1563 [00:20<00:11, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  65%|██████▍   | 1012/1563 [00:20<00:11, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  65%|██████▌   | 1017/1563 [00:20<00:11, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  65%|██████▌   | 1022/1563 [00:20<00:11, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  66%|██████▌   | 1027/1563 [00:20<00:11, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  66%|██████▌   | 1032/1563 [00:20<00:11, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  66%|██████▋   | 1037/1563 [00:20<00:11, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1042/1563 [00:20<00:11, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1047/1563 [00:20<00:10, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  67%|██████▋   | 1052/1563 [00:21<00:10, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1057/1563 [00:21<00:10, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1062/1563 [00:21<00:10, 47.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  68%|██████▊   | 1067/1563 [00:21<00:10, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  69%|██████▊   | 1072/1563 [00:21<00:10, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  69%|██████▉   | 1077/1563 [00:21<00:10, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  69%|██████▉   | 1082/1563 [00:21<00:10, 46.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  70%|██████▉   | 1087/1563 [00:21<00:10, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  70%|██████▉   | 1092/1563 [00:21<00:10, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  70%|███████   | 1097/1563 [00:22<00:09, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  71%|███████   | 1102/1563 [00:22<00:09, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  71%|███████   | 1107/1563 [00:22<00:09, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  71%|███████   | 1112/1563 [00:22<00:09, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  71%|███████▏  | 1117/1563 [00:22<00:09, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1122/1563 [00:22<00:09, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1127/1563 [00:22<00:09, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  72%|███████▏  | 1132/1563 [00:22<00:09, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1137/1563 [00:22<00:09, 46.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1142/1563 [00:22<00:09, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  73%|███████▎  | 1147/1563 [00:23<00:08, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  74%|███████▎  | 1152/1563 [00:23<00:08, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  74%|███████▍  | 1157/1563 [00:23<00:08, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  74%|███████▍  | 1162/1563 [00:23<00:08, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  75%|███████▍  | 1167/1563 [00:23<00:08, 47.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  75%|███████▍  | 1172/1563 [00:23<00:08, 47.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  75%|███████▌  | 1177/1563 [00:23<00:08, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  76%|███████▌  | 1182/1563 [00:23<00:08, 46.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  76%|███████▌  | 1187/1563 [00:23<00:08, 46.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  76%|███████▋  | 1192/1563 [00:24<00:07, 46.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1197/1563 [00:24<00:07, 46.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1202/1563 [00:24<00:07, 46.73it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  77%|███████▋  | 1207/1563 [00:24<00:07, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1212/1563 [00:24<00:07, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1217/1563 [00:24<00:07, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  78%|███████▊  | 1222/1563 [00:24<00:07, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  79%|███████▊  | 1227/1563 [00:24<00:07, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1232/1563 [00:24<00:07, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1237/1563 [00:25<00:06, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  79%|███████▉  | 1242/1563 [00:25<00:06, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  80%|███████▉  | 1247/1563 [00:25<00:06, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  80%|████████  | 1252/1563 [00:25<00:06, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  80%|████████  | 1257/1563 [00:25<00:06, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  81%|████████  | 1262/1563 [00:25<00:06, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  81%|████████  | 1267/1563 [00:25<00:06, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  81%|████████▏ | 1272/1563 [00:25<00:06, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1277/1563 [00:25<00:06, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1282/1563 [00:25<00:05, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  82%|████████▏ | 1287/1563 [00:26<00:05, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1292/1563 [00:26<00:05, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1297/1563 [00:26<00:05, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  83%|████████▎ | 1302/1563 [00:26<00:05, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  84%|████████▎ | 1307/1563 [00:26<00:05, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  84%|████████▍ | 1312/1563 [00:26<00:05, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  84%|████████▍ | 1317/1563 [00:26<00:05, 46.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  85%|████████▍ | 1322/1563 [00:26<00:05, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  85%|████████▍ | 1327/1563 [00:26<00:05, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  85%|████████▌ | 1332/1563 [00:27<00:04, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  86%|████████▌ | 1337/1563 [00:27<00:04, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  86%|████████▌ | 1342/1563 [00:27<00:04, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  86%|████████▌ | 1347/1563 [00:27<00:04, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1352/1563 [00:27<00:04, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1357/1563 [00:27<00:04, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1362/1563 [00:27<00:04, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  87%|████████▋ | 1367/1563 [00:27<00:04, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1372/1563 [00:27<00:04, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1377/1563 [00:28<00:03, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  88%|████████▊ | 1382/1563 [00:28<00:03, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  89%|████████▊ | 1387/1563 [00:28<00:03, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  89%|████████▉ | 1392/1563 [00:28<00:03, 46.53it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  89%|████████▉ | 1397/1563 [00:28<00:03, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  90%|████████▉ | 1402/1563 [00:28<00:03, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  90%|█████████ | 1407/1563 [00:28<00:03, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  90%|█████████ | 1412/1563 [00:28<00:03, 45.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  91%|█████████ | 1417/1563 [00:28<00:03, 45.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  91%|█████████ | 1422/1563 [00:28<00:03, 45.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  91%|█████████▏| 1427/1563 [00:29<00:02, 45.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1432/1563 [00:29<00:02, 45.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1437/1563 [00:29<00:02, 46.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  92%|█████████▏| 1442/1563 [00:29<00:02, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1447/1563 [00:29<00:02, 46.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1452/1563 [00:29<00:02, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  93%|█████████▎| 1457/1563 [00:29<00:02, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  94%|█████████▎| 1462/1563 [00:29<00:02, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  94%|█████████▍| 1467/1563 [00:29<00:02, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  94%|█████████▍| 1472/1563 [00:30<00:01, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  94%|█████████▍| 1477/1563 [00:30<00:01, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  95%|█████████▍| 1482/1563 [00:30<00:01, 47.31it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  95%|█████████▌| 1487/1563 [00:30<00:01, 46.98it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  95%|█████████▌| 1492/1563 [00:30<00:01, 46.97it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  96%|█████████▌| 1497/1563 [00:30<00:01, 46.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  96%|█████████▌| 1502/1563 [00:30<00:01, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  96%|█████████▋| 1507/1563 [00:30<00:01, 47.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1512/1563 [00:30<00:01, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1517/1563 [00:31<00:00, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  97%|█████████▋| 1522/1563 [00:31<00:00, 46.51it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1527/1563 [00:31<00:00, 46.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1532/1563 [00:31<00:00, 46.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  98%|█████████▊| 1537/1563 [00:31<00:00, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  99%|█████████▊| 1542/1563 [00:31<00:00, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  99%|█████████▉| 1547/1563 [00:31<00:00, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3:  99%|█████████▉| 1552/1563 [00:31<00:00, 46.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3: 100%|█████████▉| 1557/1563 [00:31<00:00, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass3: 100%|█████████▉| 1562/1563 [00:31<00:00, 46.30it/s][A
+                                                                                               [Adecay tau=0.3 gamma=0.5 bs=32 seed=0:  75%|███████▌  | 3/4 [02:21<00:47, 47.03s/it]
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   0%|          | 0/1563 [00:00<?, ?it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   0%|          | 5/1563 [00:00<00:33, 46.71it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   1%|          | 10/1563 [00:00<00:32, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   1%|          | 15/1563 [00:00<00:32, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   1%|▏         | 20/1563 [00:00<00:32, 47.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   2%|▏         | 25/1563 [00:00<00:32, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   2%|▏         | 30/1563 [00:00<00:32, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   2%|▏         | 35/1563 [00:00<00:32, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   3%|▎         | 40/1563 [00:00<00:32, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   3%|▎         | 45/1563 [00:00<00:32, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   3%|▎         | 50/1563 [00:01<00:32, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   4%|▎         | 55/1563 [00:01<00:32, 46.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   4%|▍         | 60/1563 [00:01<00:32, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   4%|▍         | 65/1563 [00:01<00:31, 47.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   4%|▍         | 70/1563 [00:01<00:31, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   5%|▍         | 75/1563 [00:01<00:31, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   5%|▌         | 80/1563 [00:01<00:31, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   5%|▌         | 85/1563 [00:01<00:31, 47.25it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   6%|▌         | 90/1563 [00:01<00:30, 47.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   6%|▌         | 95/1563 [00:02<00:31, 47.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   6%|▋         | 100/1563 [00:02<00:30, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   7%|▋         | 105/1563 [00:02<00:30, 47.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   7%|▋         | 110/1563 [00:02<00:31, 46.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   7%|▋         | 115/1563 [00:02<00:31, 46.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   8%|▊         | 120/1563 [00:02<00:31, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   8%|▊         | 125/1563 [00:02<00:30, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   8%|▊         | 130/1563 [00:02<00:30, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   9%|▊         | 135/1563 [00:02<00:30, 47.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   9%|▉         | 140/1563 [00:02<00:30, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:   9%|▉         | 145/1563 [00:03<00:30, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  10%|▉         | 150/1563 [00:03<00:30, 46.28it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  10%|▉         | 155/1563 [00:03<00:30, 46.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  10%|█         | 160/1563 [00:03<00:30, 45.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  11%|█         | 165/1563 [00:03<00:30, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  11%|█         | 170/1563 [00:03<00:29, 46.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  11%|█         | 175/1563 [00:03<00:29, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  12%|█▏        | 180/1563 [00:03<00:29, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  12%|█▏        | 185/1563 [00:03<00:29, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  12%|█▏        | 190/1563 [00:04<00:29, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  12%|█▏        | 195/1563 [00:04<00:29, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  13%|█▎        | 200/1563 [00:04<00:28, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  13%|█▎        | 205/1563 [00:04<00:29, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  13%|█▎        | 210/1563 [00:04<00:28, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  14%|█▍        | 215/1563 [00:04<00:28, 47.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  14%|█▍        | 220/1563 [00:04<00:28, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  14%|█▍        | 225/1563 [00:04<00:28, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  15%|█▍        | 230/1563 [00:04<00:28, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  15%|█▌        | 235/1563 [00:05<00:28, 47.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  15%|█▌        | 240/1563 [00:05<00:28, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  16%|█▌        | 245/1563 [00:05<00:28, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  16%|█▌        | 250/1563 [00:05<00:28, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  16%|█▋        | 255/1563 [00:05<00:27, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  17%|█▋        | 260/1563 [00:05<00:27, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  17%|█▋        | 265/1563 [00:05<00:27, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  17%|█▋        | 270/1563 [00:05<00:27, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  18%|█▊        | 275/1563 [00:05<00:27, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  18%|█▊        | 280/1563 [00:05<00:27, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  18%|█▊        | 285/1563 [00:06<00:27, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  19%|█▊        | 290/1563 [00:06<00:27, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  19%|█▉        | 295/1563 [00:06<00:26, 47.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  19%|█▉        | 300/1563 [00:06<00:26, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  20%|█▉        | 305/1563 [00:06<00:26, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  20%|█▉        | 310/1563 [00:06<00:26, 47.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  20%|██        | 315/1563 [00:06<00:26, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  20%|██        | 320/1563 [00:06<00:26, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  21%|██        | 325/1563 [00:06<00:26, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  21%|██        | 330/1563 [00:07<00:25, 47.59it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  21%|██▏       | 335/1563 [00:07<00:26, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  22%|██▏       | 340/1563 [00:07<00:26, 46.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  22%|██▏       | 345/1563 [00:07<00:26, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  22%|██▏       | 350/1563 [00:07<00:25, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  23%|██▎       | 355/1563 [00:07<00:25, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  23%|██▎       | 360/1563 [00:07<00:25, 46.74it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  23%|██▎       | 365/1563 [00:07<00:25, 46.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  24%|██▎       | 370/1563 [00:07<00:25, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  24%|██▍       | 375/1563 [00:07<00:25, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  24%|██▍       | 380/1563 [00:08<00:25, 46.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  25%|██▍       | 385/1563 [00:08<00:25, 46.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  25%|██▍       | 390/1563 [00:08<00:25, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  25%|██▌       | 395/1563 [00:08<00:24, 46.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  26%|██▌       | 400/1563 [00:08<00:24, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  26%|██▌       | 405/1563 [00:08<00:24, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  26%|██▌       | 410/1563 [00:08<00:24, 47.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  27%|██▋       | 415/1563 [00:08<00:24, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  27%|██▋       | 420/1563 [00:08<00:24, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  27%|██▋       | 425/1563 [00:09<00:24, 47.10it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  28%|██▊       | 430/1563 [00:09<00:24, 47.09it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  28%|██▊       | 435/1563 [00:09<00:23, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  28%|██▊       | 440/1563 [00:09<00:23, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  28%|██▊       | 445/1563 [00:09<00:24, 46.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  29%|██▉       | 450/1563 [00:09<00:23, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  29%|██▉       | 455/1563 [00:09<00:23, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  29%|██▉       | 460/1563 [00:09<00:23, 46.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  30%|██▉       | 465/1563 [00:09<00:23, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  30%|███       | 470/1563 [00:10<00:23, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  30%|███       | 475/1563 [00:10<00:23, 46.54it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  31%|███       | 480/1563 [00:10<00:23, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  31%|███       | 485/1563 [00:10<00:22, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  31%|███▏      | 490/1563 [00:10<00:22, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  32%|███▏      | 495/1563 [00:10<00:22, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  32%|███▏      | 500/1563 [00:10<00:22, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  32%|███▏      | 505/1563 [00:10<00:22, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  33%|███▎      | 510/1563 [00:10<00:22, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  33%|███▎      | 515/1563 [00:10<00:22, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  33%|███▎      | 520/1563 [00:11<00:22, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  34%|███▎      | 525/1563 [00:11<00:22, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  34%|███▍      | 530/1563 [00:11<00:21, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  34%|███▍      | 535/1563 [00:11<00:21, 47.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  35%|███▍      | 540/1563 [00:11<00:21, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  35%|███▍      | 545/1563 [00:11<00:21, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  35%|███▌      | 550/1563 [00:11<00:21, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  36%|███▌      | 555/1563 [00:11<00:21, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  36%|███▌      | 560/1563 [00:11<00:21, 46.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  36%|███▌      | 565/1563 [00:12<00:21, 45.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  36%|███▋      | 570/1563 [00:12<00:21, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  37%|███▋      | 575/1563 [00:12<00:21, 46.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  37%|███▋      | 580/1563 [00:12<00:21, 46.37it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  37%|███▋      | 585/1563 [00:12<00:21, 46.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  38%|███▊      | 590/1563 [00:12<00:21, 46.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  38%|███▊      | 595/1563 [00:12<00:20, 46.72it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  38%|███▊      | 600/1563 [00:12<00:20, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  39%|███▊      | 605/1563 [00:12<00:20, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  39%|███▉      | 610/1563 [00:13<00:20, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  39%|███▉      | 615/1563 [00:13<00:20, 47.20it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  40%|███▉      | 620/1563 [00:13<00:19, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  40%|███▉      | 625/1563 [00:13<00:19, 47.44it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  40%|████      | 630/1563 [00:13<00:19, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  41%|████      | 635/1563 [00:13<00:19, 47.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  41%|████      | 640/1563 [00:13<00:19, 47.36it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  41%|████▏     | 645/1563 [00:13<00:19, 46.99it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  42%|████▏     | 650/1563 [00:13<00:19, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  42%|████▏     | 655/1563 [00:13<00:19, 47.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  42%|████▏     | 660/1563 [00:14<00:19, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  43%|████▎     | 665/1563 [00:14<00:19, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  43%|████▎     | 670/1563 [00:14<00:19, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  43%|████▎     | 675/1563 [00:14<00:19, 45.98it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  44%|████▎     | 680/1563 [00:14<00:19, 46.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  44%|████▍     | 685/1563 [00:14<00:18, 46.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  44%|████▍     | 690/1563 [00:14<00:18, 46.35it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  44%|████▍     | 695/1563 [00:14<00:18, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  45%|████▍     | 700/1563 [00:14<00:18, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  45%|████▌     | 705/1563 [00:15<00:18, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  45%|████▌     | 710/1563 [00:15<00:17, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  46%|████▌     | 715/1563 [00:15<00:17, 47.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  46%|████▌     | 720/1563 [00:15<00:17, 47.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  46%|████▋     | 725/1563 [00:15<00:17, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  47%|████▋     | 730/1563 [00:15<00:17, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  47%|████▋     | 735/1563 [00:15<00:17, 47.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  47%|████▋     | 740/1563 [00:15<00:17, 47.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  48%|████▊     | 745/1563 [00:15<00:17, 47.49it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  48%|████▊     | 750/1563 [00:15<00:17, 47.21it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  48%|████▊     | 755/1563 [00:16<00:17, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  49%|████▊     | 760/1563 [00:16<00:16, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  49%|████▉     | 765/1563 [00:16<00:16, 47.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  49%|████▉     | 770/1563 [00:16<00:16, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  50%|████▉     | 775/1563 [00:16<00:16, 47.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  50%|████▉     | 780/1563 [00:16<00:16, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  50%|█████     | 785/1563 [00:16<00:16, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  51%|█████     | 790/1563 [00:16<00:16, 46.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  51%|█████     | 795/1563 [00:16<00:16, 46.30it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  51%|█████     | 800/1563 [00:17<00:16, 45.97it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 805/1563 [00:17<00:16, 46.26it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 810/1563 [00:17<00:16, 45.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 815/1563 [00:17<00:16, 46.32it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  52%|█████▏    | 820/1563 [00:17<00:16, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 825/1563 [00:17<00:15, 46.56it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 830/1563 [00:17<00:15, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  53%|█████▎    | 835/1563 [00:17<00:15, 46.80it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  54%|█████▎    | 840/1563 [00:17<00:15, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  54%|█████▍    | 845/1563 [00:18<00:15, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  54%|█████▍    | 850/1563 [00:18<00:15, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  55%|█████▍    | 855/1563 [00:18<00:14, 47.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  55%|█████▌    | 860/1563 [00:18<00:14, 47.42it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  55%|█████▌    | 865/1563 [00:18<00:14, 47.43it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  56%|█████▌    | 870/1563 [00:18<00:14, 47.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  56%|█████▌    | 875/1563 [00:18<00:14, 47.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  56%|█████▋    | 880/1563 [00:18<00:14, 47.63it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  57%|█████▋    | 885/1563 [00:18<00:14, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  57%|█████▋    | 890/1563 [00:18<00:14, 47.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  57%|█████▋    | 895/1563 [00:19<00:14, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 900/1563 [00:19<00:14, 46.47it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 905/1563 [00:19<00:14, 46.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  58%|█████▊    | 910/1563 [00:19<00:13, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  59%|█████▊    | 915/1563 [00:19<00:13, 46.82it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  59%|█████▉    | 920/1563 [00:19<00:13, 46.98it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  59%|█████▉    | 925/1563 [00:19<00:13, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  60%|█████▉    | 930/1563 [00:19<00:13, 47.23it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  60%|█████▉    | 935/1563 [00:19<00:13, 47.19it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  60%|██████    | 940/1563 [00:20<00:13, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  60%|██████    | 945/1563 [00:20<00:13, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  61%|██████    | 950/1563 [00:20<00:13, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  61%|██████    | 955/1563 [00:20<00:12, 46.84it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  61%|██████▏   | 960/1563 [00:20<00:12, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 965/1563 [00:20<00:12, 46.67it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 970/1563 [00:20<00:12, 46.86it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  62%|██████▏   | 975/1563 [00:20<00:12, 46.69it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 980/1563 [00:20<00:12, 46.64it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 985/1563 [00:20<00:12, 46.89it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  63%|██████▎   | 990/1563 [00:21<00:12, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  64%|██████▎   | 995/1563 [00:21<00:12, 47.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  64%|██████▍   | 1000/1563 [00:21<00:11, 47.40it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  64%|██████▍   | 1005/1563 [00:21<00:11, 47.14it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  65%|██████▍   | 1010/1563 [00:21<00:11, 46.13it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  65%|██████▍   | 1015/1563 [00:21<00:11, 45.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  65%|██████▌   | 1020/1563 [00:21<00:11, 46.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1025/1563 [00:21<00:11, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1030/1563 [00:21<00:11, 47.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  66%|██████▌   | 1035/1563 [00:22<00:11, 47.07it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1040/1563 [00:22<00:11, 47.15it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1045/1563 [00:22<00:11, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1050/1563 [00:22<00:10, 46.76it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  67%|██████▋   | 1055/1563 [00:22<00:10, 46.78it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1060/1563 [00:22<00:10, 47.00it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1065/1563 [00:22<00:10, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  68%|██████▊   | 1070/1563 [00:22<00:10, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  69%|██████▉   | 1075/1563 [00:22<00:10, 46.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  69%|██████▉   | 1080/1563 [00:23<00:10, 46.94it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  69%|██████▉   | 1085/1563 [00:23<00:10, 46.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  70%|██████▉   | 1090/1563 [00:23<00:10, 47.05it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  70%|███████   | 1095/1563 [00:23<00:10, 46.77it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  70%|███████   | 1100/1563 [00:23<00:09, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  71%|███████   | 1105/1563 [00:23<00:09, 47.04it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  71%|███████   | 1110/1563 [00:23<00:09, 46.81it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  71%|███████▏  | 1115/1563 [00:23<00:09, 46.61it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1120/1563 [00:23<00:09, 46.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1125/1563 [00:23<00:09, 46.33it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  72%|███████▏  | 1130/1563 [00:24<00:09, 46.34it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1135/1563 [00:24<00:09, 46.38it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1140/1563 [00:24<00:08, 47.03it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  73%|███████▎  | 1145/1563 [00:24<00:08, 47.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  74%|███████▎  | 1150/1563 [00:24<00:08, 47.85it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  74%|███████▍  | 1155/1563 [00:24<00:08, 47.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  74%|███████▍  | 1160/1563 [00:24<00:08, 47.96it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  75%|███████▍  | 1165/1563 [00:24<00:08, 47.66it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  75%|███████▍  | 1170/1563 [00:24<00:08, 47.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  75%|███████▌  | 1175/1563 [00:25<00:08, 47.50it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  75%|███████▌  | 1180/1563 [00:25<00:08, 47.57it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  76%|███████▌  | 1185/1563 [00:25<00:07, 47.46it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  76%|███████▌  | 1190/1563 [00:25<00:07, 46.88it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  76%|███████▋  | 1195/1563 [00:25<00:07, 47.28it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1200/1563 [00:25<00:07, 46.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1205/1563 [00:25<00:07, 47.08it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  77%|███████▋  | 1210/1563 [00:25<00:07, 46.65it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1215/1563 [00:25<00:07, 46.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1220/1563 [00:25<00:07, 46.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  78%|███████▊  | 1225/1563 [00:26<00:07, 46.55it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  79%|███████▊  | 1230/1563 [00:26<00:07, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  79%|███████▉  | 1235/1563 [00:26<00:07, 46.39it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  79%|███████▉  | 1240/1563 [00:26<00:06, 46.29it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  80%|███████▉  | 1245/1563 [00:26<00:06, 46.75it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  80%|███████▉  | 1250/1563 [00:26<00:06, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  80%|████████  | 1255/1563 [00:26<00:06, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  81%|████████  | 1260/1563 [00:26<00:06, 47.11it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  81%|████████  | 1265/1563 [00:26<00:06, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  81%|████████▏ | 1270/1563 [00:27<00:06, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1275/1563 [00:27<00:06, 47.17it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1280/1563 [00:27<00:05, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  82%|████████▏ | 1285/1563 [00:27<00:05, 47.22it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1290/1563 [00:27<00:05, 46.91it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1295/1563 [00:27<00:05, 47.01it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1300/1563 [00:27<00:05, 47.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  83%|████████▎ | 1305/1563 [00:27<00:05, 47.48it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1310/1563 [00:27<00:05, 47.24it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1315/1563 [00:27<00:05, 47.41it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  84%|████████▍ | 1320/1563 [00:28<00:05, 47.62it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  85%|████████▍ | 1325/1563 [00:28<00:05, 47.18it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  85%|████████▌ | 1330/1563 [00:28<00:04, 47.06it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  85%|████████▌ | 1335/1563 [00:28<00:04, 47.45it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  86%|████████▌ | 1340/1563 [00:28<00:04, 47.68it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  86%|████████▌ | 1345/1563 [00:28<00:04, 47.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  86%|████████▋ | 1350/1563 [00:28<00:04, 47.60it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1355/1563 [00:28<00:04, 47.02it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1360/1563 [00:28<00:04, 46.93it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  87%|████████▋ | 1365/1563 [00:29<00:04, 46.83it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  92%|█████████▏| 1442/1563 [00:29<00:00, 237.92it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  94%|█████████▎| 1464/1563 [00:29<00:00, 113.27it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  95%|█████████▍| 1481/1563 [00:30<00:00, 85.39it/s] [A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  96%|█████████▌| 1495/1563 [00:30<00:00, 72.87it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  96%|█████████▋| 1506/1563 [00:30<00:00, 66.12it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  97%|█████████▋| 1515/1563 [00:30<00:00, 61.70it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  97%|█████████▋| 1523/1563 [00:30<00:00, 58.16it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  98%|█████████▊| 1530/1563 [00:31<00:00, 55.52it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  98%|█████████▊| 1537/1563 [00:31<00:00, 52.58it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  99%|█████████▊| 1543/1563 [00:31<00:00, 50.79it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  99%|█████████▉| 1549/1563 [00:31<00:00, 49.95it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4:  99%|█████████▉| 1555/1563 [00:31<00:00, 48.90it/s][A
+decay tau=0.3 gamma=0.5 bs=32 seed=0 pass4: 100%|█████████▉| 1560/1563 [00:31<00:00, 48.26it/s][A
+                                                                                               [Adecay tau=0.3 gamma=0.5 bs=32 seed=0: 100%|██████████| 4/4 [03:08<00:00, 47.35s/it]                                                                                   [done] /home/user/workspace/ASAI_SVRG_programs/programs_review/outputs/_verify/ex023/ASA_SVRG_monitored_decay/inner_snapshot_lr0.001_bs32_lambda0.0005_tau0.3_gamma0.5_epochs4/0
+全ての学習が終了しました．
+	Command being timed: "../../.venv_pytorch/bin/python ex023_cifar10_alexnet_monitored_lr_decay/train.py --targets bs32 --taus 0.3 --gammas 0.5 --seeds 0 --epochs 4 --output-root ../outputs/_verify/ex023"
+	User time (seconds): 186.74
+	System time (seconds): 36.95
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:33.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1526916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 337
+	Minor (reclaiming a frame) page faults: 574098
+	Voluntary context switches: 44875
+	Involuntary context switches: 1279
+	Swaps: 0
+	File system inputs: 2419346
+	File system outputs: 168720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

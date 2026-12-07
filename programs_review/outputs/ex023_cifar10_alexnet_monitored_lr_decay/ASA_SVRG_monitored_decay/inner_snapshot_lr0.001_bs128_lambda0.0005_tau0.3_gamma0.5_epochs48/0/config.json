@@ -1,0 +1,32 @@
+{
+    "experiment": "ex023_cifar10_alexnet_monitored_lr_decay",
+    "target": "bs128",
+    "method": "ASA_SVRG_monitored_decay",
+    "tau": 0.3,
+    "gamma": 0.5,
+    "seed": 0,
+    "inner_start": "snapshot",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 48,
+    "reg_lambda": 0.0005,
+    "dataset": "CIFAR-10",
+    "model": "AlexNetCIFARNorm",
+    "norm_type": "layernorm",
+    "evaluation_point": "snapshot z_s",
+    "sampling": "random_reshuffle",
+    "learning_rate_meaning": "初期学習率．r_s > tau の外側ループの後に gamma 倍する",
+    "terminated": false,
+    "recorded_epochs": 48,
+    "num_decays": 1,
+    "final_lr": 0.0005,
+    "N_train": 50000,
+    "environment": {
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128",
+        "cuda": "12.8",
+        "cudnn": 91900,
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+        "pillow": "13.0.0"
+    }
+}
