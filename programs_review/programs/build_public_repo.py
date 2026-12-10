@@ -10,6 +10,7 @@
   `config.json` の提案手法の名前（開発時の `ASAI_SVRG`）は `ASA_SVRG` に置き換える（公開版の名前の統一）．
   重み（`*.pth`），図（`*.png`），作業記録（`*.md`，`*.log`）はコピーしない．
 - 内部の検証用スクリプト（旧リポジトリの結果との比較）と，作業記録の README はコピーしない．
+- Mushroom は seed 0 を ex006，seed 1〜4 を ex018（seed ごとの定数．order_087）から取る（最終版の論文．order_095）．
 - 論文の図表を作るモジュール（論文のリポジトリの `programs/` と `analysis_e10.py`・`analysis_e11.py`）を `paper/` にコピーし，
   モジュール名，結果のパス，実験名を公開版に合わせて書き換える．
 
@@ -37,6 +38,11 @@ _REVIEW_OUTPUTS = os.path.join(_REPO_ROOT, "programs_review", "outputs")
 EXPERIMENTS = [
     ("programs_review/programs/ex006_e1_mushroom_rho_sampling", "programs_review/outputs/ex006_e1_mushroom_rho_sampling",
      "mushroom/rho_sampling", False),
+    # 最終版の論文の Mushroom（図1，表V〜VII）は seed ごとの定数（E13，order_087）による．seed 0 は ex006 と同じ計算のため
+    # ex006 の試行を使い，seed 1〜4 は ex018 の試行を使う（ex006 の seed 1〜4 は EXCLUDED_RUNS で除く）．
+    # 公開版の train.py は ex018 と同じ seed ごとの定数の形に直接編集してある（--code では ex018 のプログラムで上書きされる）
+    ("programs_review/programs/ex018_e13_mushroom_per_seed_constants",
+     "programs_review/outputs/ex018_e13_mushroom_per_seed_constants", "mushroom/rho_sampling", False),
     ("programs_review/programs/ex008_e4_a9a", "programs_review/outputs/ex008_e4_a9a", "a9a/main", False),
     ("programs_review/programs/ex014_e8_a9a_supplement", "programs_review/outputs/ex014_e8_a9a_supplement",
      "a9a/supplement", False),
@@ -253,6 +259,9 @@ RESULT_KINDS = {
 # 論文で使った組と重複するため並べ替え後に残さない試行：(元の実験, 判定の関数)．
 # 値が同じ重複（ビット一致または先頭部分）と，論文で使っていない別の実行（別の GPU）を除く．
 EXCLUDED_RUNS = [
+    # Mushroom の seed 1〜4：seed 0 の定数を全 seed に使った ex006 の試行を除き，seed ごとの定数の ex018 の試行を使う
+    ("mushroom/rho_sampling",
+     lambda c: c.get("experiment") == "ex006_e1_mushroom_rho_sampling" and int(c["seed"]) != 0),
     # random スナップショット・reset：reset_continue_bs128 の試行を使う（こちらは RTX 3090 での別の実行）
     ("cifar10/snapshot_factorial_bs128", lambda c: c["method"] in ("SVRG", "NFG_SVRG", "ASAI_SVRG")),
     # ミニバッチ128 の分散縮小法（continue）：reset_continue_bs128 の試行とビット一致
@@ -299,7 +308,8 @@ def new_run_path(relative: str, run_rel: str, config: dict) -> str:
     dataset = relative.split("/")[0]
     if kind == "mushroom":
         label = method_label(*CONVEX_METHODS[config["method"]], config["inner_start"])
-        cond = f"{config['sampling']}_rho{config['target_rho']}_eta{config['eta']:.6e}"
+        # η は seed ごとに異なるため，条件名には含めない（値は config.json にある）
+        cond = f"{config['sampling']}_rho{config['target_rho']}"
         return f"mushroom/{cond}/{label}/{config['seed']}"
     if kind == "a9a":
         label = method_label(*CONVEX_METHODS[config["method"]], config["inner_start"])
